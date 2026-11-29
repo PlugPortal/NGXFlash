@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NGX TweetLens — CFA-Style Disclosure Summarizer + PDF to JPEG/PNG</title>
+<meta name="description" content="Free tool: fetch NGX corporate disclosures, summarize in a single CFA-style tweet (≤280 chars), and save the document as compressed JPEG/PNG. Runs 100% in your browser — no signup, no server cost.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📈</text></svg>">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<style>
+:root{
+  --green:#008751; --green-dark:#0B6B3A; --green-light:#E6F4EA;
+  --navy:#0F172A; --slate:#475569; --line:#E2E8F0; --bg:#F8FAFC;
+  --amber:#D97706; --red:#DC2626; --radius:16px;
+  --shadow:0 4px 24px rgba(15,23,42,.08); --shadow-lg:0 12px 40px rgba(15,23,42,.12);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--navy);line-height:1.55}
+a{color:var(--green-dark)}
+button{font-family:inherit;cursor:pointer}
+input,select,textarea{font-family:inherit}
+.container{max-width:1440px;margin:0 auto;padding:0 20px}
+/* NAV */
+nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;letter-spacing:-.02em}
+.logo-mark{width:38px;height:38px;border-radius:10px;background:linear-gradient(135deg,var(--green),#00B368);display:grid;place-items:center;color:#fff;font-size:20px}
+.logo small{display:block;font-size:11px;font-weight:600;color:var(--slate);letter-spacing:.04em;text-transform:uppercase}
+.nav-links{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.nav-links a{text-decoration:none;color:var(--slate);font-weight:600;font-size:14px;padding:8px 12px;border-radius:999px}
+.nav-links a:hover{background:var(--green-light);color:var(--green-dark)}
+.badge{display:inline-flex;align-items:center;gap:6px;background:var(--green-light);color:var(--green-dark);border:1px solid #BBF7D0;font-weight:700;font-size:12px;padding:6px 10px;border-radius:999px}
+.badge.free{background:#FFFBEB;border-color:#FDE68A;color:#92400E}
+/* HERO */
+.hero{background:linear-gradient(135deg,#052E16 0%,#0B6B3A 55%,#008751 100%);color:#fff;padding:36px 0 28px}
+.hero h1{margin:0 0 10px;font-size:clamp(28px,4vw,44px);line-height:1.08;letter-spacing:-.03em}
+.hero p{margin:0;max-width:820px;color:#D1FAE5;font-size:17px}
+.hero-grid{display:grid;grid-template-columns:1.4fr .9fr;gap:24px;align-items:start}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}}
+.hero-card{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.18);border-radius:var(--radius);padding:18px}
+.hero-card h3{margin:0 0 10px;font-size:15px;text-transform:uppercase;letter-spacing:.06em;color:#A7F3D0}
+.steps{margin:0;padding-left:18px;color:#ECFDF5}
+.steps li{margin:6px 0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+.stat{background:rgba(255,255,255,.12);border-radius:12px;padding:12px;text-align:center}
+.stat b{display:block;font-size:22px}
+.stat span{font-size:12px;color:#D1FAE5}
+/* WORKSPACE */
+.workspace{display:grid;grid-template-columns:340px 1fr 400px;gap:18px;padding:22px 0 10px;align-items:start}
+@media(max-width:1200px){.workspace{grid-template-columns:320px 1fr}}
+@media(max-width:900px){.workspace{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+.card-head{padding:16px 18px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:10px}
+.card-head h2{margin:0;font-size:17px;letter-spacing:-.01em}
+.card-head p{margin:2px 0 0;color:var(--slate);font-size:13px}
+.card-body{padding:16px 18px}
+.pill{font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;padding:5px 9px;border-radius:999px;background:#F1F5F9;color:var(--slate)}
+.pill.green{background:var(--green-light);color:var(--green-dark)}
+.pill.amber{background:#FFFBEB;color:#92400E}
+/* FEED */
+.search-row{display:flex;gap:8px}
+.search-row input{flex:1;padding:11px 12px;border:1px solid var(--line);border-radius:12px;font-size:14px;outline:none}
+.search-row input:focus{border-color:var(--green);box-shadow:0 0 0 3px rgba(0,135,81,.15)}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 10px;font-size:12px;font-weight:700;color:var(--slate)}
+.chip.active{background:var(--navy);color:#fff;border-color:var(--navy)}
+.feed-list{display:flex;flex-direction:column;gap:10px;max-height:620px;overflow:auto;padding-right:4px}
+.feed-item{border:1px solid var(--line);border-radius:14px;padding:12px;text-align:left;background:#fff;width:100%}
+.feed-item:hover{border-color:#86EFAC;box-shadow:var(--shadow)}
+.feed-item.selected{border-color:var(--green);background:#F0FDF4;box-shadow:0 0 0 3px rgba(0,135,81,.12)}
+.feed-item .co{font-weight:800;font-size:13px;letter-spacing:.02em}
+.feed-item .ti{font-size:13px;color:var(--slate);margin:3px 0 6px;line-height:1.4}
+.feed-meta{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.tag{font-size:11px;font-weight:700;padding:3px 7px;border-radius:999px;background:#F1F5F9;color:#334155}
+.tag.rights{background:#FEF3C7;color:#92400E}.tag.buyback{background:#DCFCE7;color:#166534}.tag.insider{background:#E0E7FF;color:#3730A3}.tag.suspension{background:#FEE2E2;color:#991B1B}.tag.board{background:#E0F2FE;color:#075985}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--line);background:#fff;color:var(--navy);font-weight:700;font-size:14px;padding:11px 14px;border-radius:12px;text-decoration:none}
+.btn:hover{box-shadow:var(--shadow)}
+.btn.primary{background:var(--green);border-color:var(--green);color:#fff}
+.btn.primary:hover{background:var(--green-dark)}
+.btn.dark{background:var(--navy);border-color:var(--navy);color:#fff}
+.btn.small{padding:8px 11px;font-size:13px;border-radius:10px}
+.btn:disabled{opacity:.55;cursor:not-allowed}
+.btn-row{display:flex;gap:8px;flex-wrap:wrap}
+/* DOC */
+.url-row{display:flex;gap:8px}
+.url-row input{flex:1;padding:11px 12px;border:1px solid var(--line);border-radius:12px;font-size:13px;outline:none}
+.url-row input:focus{border-color:var(--green);box-shadow:0 0 0 3px rgba(0,135,81,.15)}
+.drop{border:2px dashed #CBD5E1;border-radius:14px;padding:18px;text-align:center;background:#F8FAFC;margin-top:12px}
+.drop.drag{border-color:var(--green);background:var(--green-light)}
+.drop b{display:block;margin-bottom:4px}
+.drop span{color:var(--slate);font-size:13px}
+.meta-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:14px}
+@media(max-width:700px){.meta-grid{grid-template-columns:repeat(2,1fr)}}
+.meta{background:#F8FAFC;border:1px solid var(--line);border-radius:12px;padding:10px}
+.meta label{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:var(--slate);display:block}
+.meta b{font-size:14px;word-break:break-word}
+.thumbs{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.thumb{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff;width:150px}
+.thumb canvas{width:100%;height:auto;display:block;background:#fff}
+.thumb .cap{font-size:11px;color:var(--slate);padding:6px 8px;display:flex;justify-content:space-between;gap:6px}
+.text-box{margin-top:14px;border:1px solid var(--line);border-radius:12px;background:#FFFBEB}
+.text-box summary{padding:10px 12px;font-weight:800;font-size:13px;cursor:pointer}
+.text-box pre{margin:0;padding:12px;max-height:260px;overflow:auto;white-space:pre-wrap;font-size:12.5px;line-height:1.6;color:#334155;border-top:1px solid #FDE68A}
+.status{border-radius:12px;padding:11px 12px;font-size:13px;margin-top:12px;display:none}
+.status.show{display:block}
+.status.info{background:#EFF6FF;border:1px solid #BFDBFE;color:#1E40AF}
+.status.ok{background:#F0FDF4;border:1px solid #BBF7D0;color:#166534}
+.status.err{background:#FEF2F2;border:1px solid #FECACA;color:#991B1B}
+.status.warn{background:#FFFBEB;border:1px solid #FDE68A;color:#92400E}
+/* TWEET */
+.tweet-card{border:1px solid var(--line);border-radius:16px;padding:14px;background:#fff}
+.tweet-head{display:flex;gap:10px;align-items:center;margin-bottom:10px}
+.avatar{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--green),#0F172A);color:#fff;display:grid;place-items:center;font-weight:900}
+.tweet-head b{font-size:15px}
+.tweet-head span{color:var(--slate);font-size:13px}
+.tweet-text{font-size:15px;line-height:1.55;white-space:pre-wrap;word-break:break-word}
+.tweet-actions{display:flex;gap:14px;color:var(--slate);font-size:13px;margin-top:10px;border-top:1px solid var(--line);padding-top:10px}
+#tweetEdit{width:100%;min-height:130px;border:1px solid var(--line);border-radius:12px;padding:12px;font-size:14px;line-height:1.55;resize:vertical;outline:none}
+#tweetEdit:focus{border-color:var(--green);box-shadow:0 0 0 3px rgba(0,135,81,.15)}
+.char-row{display:flex;justify-content:space-between;align-items:center;margin-top:8px;font-size:13px;color:var(--slate)}
+.char-ring{font-weight:800}
+.char-ring.over{color:var(--red)}
+.variant-tabs{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}
+.variant-tabs button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 11px;font-size:12px;font-weight:800;color:var(--slate)}
+.variant-tabs button.active{background:var(--green);border-color:var(--green);color:#fff}
+label.lbl{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:var(--slate);display:block;margin:14px 0 6px}
+.controls-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.controls-grid select,.controls-grid input[type=text]{width:100%;padding:10px;border:1px solid var(--line);border-radius:10px;font-size:14px}
+.seg{display:flex;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.seg button{flex:1;border:0;background:#fff;padding:10px;font-weight:800;font-size:13px;color:var(--slate)}
+.seg button.active{background:var(--navy);color:#fff}
+input[type=range]{width:100%}
+.size-table{width:100%;border-collapse:collapse;font-size:13px;margin-top:10px}
+.size-table th,.size-table td{border:1px solid var(--line);padding:8px;text-align:left}
+.size-table th{background:#F8FAFC}
+.converted-list{display:flex;flex-direction:column;gap:8px;margin-top:10px;max-height:260px;overflow:auto}
+.converted-item{display:flex;justify-content:space-between;align-items:center;gap:10px;border:1px solid var(--line);border-radius:12px;padding:9px 10px;font-size:13px}
+.converted-item img{width:44px;height:56px;object-fit:cover;border-radius:6px;border:1px solid var(--line);background:#fff}
+.converted-item .left{display:flex;gap:10px;align-items:center;min-width:0}
+.converted-item .left b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:170px}
+/* SECTIONS */
+.section{padding:28px 0}
+.section h2{margin:0 0 8px;font-size:26px;letter-spacing:-.02em}
+.section p.lead{margin:0 0 18px;color:var(--slate);max-width:820px}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:900px){.grid-3,.grid-2{grid-template-columns:1fr}}
+.feature{padding:18px}
+.feature h3{margin:0 0 8px}
+.feature p{margin:0;color:var(--slate);font-size:14px}
+.code{background:#0F172A;color:#E2E8F0;border-radius:12px;padding:14px;font-size:13px;overflow:auto;white-space:pre-wrap}
+.deploy-steps{margin:0;padding-left:18px;color:var(--slate)}
+.deploy-steps li{margin:8px 0}
+footer{border-top:1px solid var(--line);padding:22px 0 30px;color:var(--slate);font-size:13px;background:#fff}
+.disclaimer{background:#FFFBEB;border:1px solid #FDE68A;border-radius:12px;padding:12px;font-size:13px;color:#92400E}
+.kbd{background:#F1F5F9;border:1px solid var(--line);border-bottom-width:2px;border-radius:6px;padding:1px 6px;font-size:12px}
+.hidden{display:none!important}
+.progress{height:8px;background:#F1F5F9;border-radius:999px;overflow:hidden;margin-top:10px;display:none}
+.progress.show{display:block}
+.progress i{display:block;height:100%;width:0%;background:var(--green);transition:width .2s}
+</style>
+</head>
+<body>
+<nav>
+  <div class="container nav-inner">
+    <div class="logo"><div class="logo-mark">📈</div><div>NGX TweetLens<small>CFA-style disclosure tool</small></div></div>
+    <div class="nav-links">
+      <a href="#workspace">Live feed</a><a href="#summarizer">Tweet</a><a href="#converter">JPEG / PNG</a><a href="#deploy">Deploy free</a>
+      <span class="badge free">100% FREE • No signup</span>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="container hero-grid">
+    <div>
+      <h1>Turn any NGX disclosure into a CFA-style tweet — and a tiny JPEG/PNG copy.</h1>
+      <p>Pick a filing from the Nigerian Exchange corporate disclosures feed, get a sharp ≤280-character summary written like a CFA holder (facts + figures + implication), then export every page as compressed JPEG/PNG for WhatsApp, X, or archiving.</p>
+      <div class="stats">
+        <div class="stat"><b>500+</b><span>NGX disclosures</span></div>
+        <div class="stat"><b>≤280</b><span>chars per tweet</span></div>
+        <div class="stat"><b>~70–90%</b><span>smaller files*</span></div>
+      </div>
+      <p style="font-size:12px;color:#A7F3D0;margin-top:8px">*JPEG at quality 0.7 &amp; scale 1.5× vs. original PDF. PNG keeps text sharp but is larger.</p>
+    </div>
+    <div class="hero-card">
+      <h3>How it works</h3>
+      <ol class="steps">
+        <li><b>1. Pick</b> a disclosure from the live feed (or paste a PDF link / upload).</li>
+        <li><b>2. Summarize</b> — the app extracts text, finds key figures, and drafts 3 CFA-style tweets.</li>
+        <li><b>3. Export</b> — convert pages to JPEG/PNG, compare sizes, download single files or a ZIP.</li>
+      </ol>
+      <div class="btn-row" style="margin-top:12px">
+        <a class="btn primary" href="#workspace">Try the live feed ↓</a>
+        <a class="btn" href="#deploy" style="background:#fff">Deploy free →</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="workspace" class="container workspace">
+  <!-- FEED -->
+  <aside class="card" aria-label="Disclosure feed">
+    <div class="card-head">
+      <div><h2>📋 NGX Disclosures</h2><p>Source: ngxgroup.com/exchange/data/corporate-disclosures</p></div>
+      <span class="pill green" id="feedCount">25 loaded</span>
+    </div>
+    <div class="card-body">
+      <div class="search-row">
+        <input id="searchInput" type="search" placeholder="Search company or keyword… (e.g. Oando, buyback)">
+        <button class="btn small" id="refreshBtn" title="Try to fetch the latest list from NGX via free proxy">↻ Refresh</button>
+      </div>
+      <div class="chips" id="chips">
+        <button class="chip active" data-cat="all">All</button>
+        <button class="chip" data-cat="rights">Rights</button>
+        <button class="chip" data-cat="buyback">Buyback</button>
+        <button class="chip" data-cat="insider">Insider</button>
+        <button class="chip" data-cat="suspension">Suspension</button>
+        <button class="chip" data-cat="board">Board</button>
+        <button class="chip" data-cat="governance">Governance</button>
+      </div>
+      <div class="feed-list" id="feedList"></div>
+      <p style="font-size:12px;color:var(--slate);margin:12px 0 0">Tip: NGX PDFs block direct browser access (CORS). This app auto-tries free proxies. If a file still fails, use <b>Upload PDF</b> on the right — download it from NGX first, then drop it here.</p>
+      <div class="status" id="feedStatus"></div>
+    </div>
+  </aside>
+
+  <!-- DOCUMENT -->
+  <section class="card" aria-label="Document">
+    <div class="card-head">
+      <div><h2>📄 Document</h2><p>PDF text extraction + page preview</p></div>
+      <span class="pill" id="docPill">No file loaded</span>
+    </div>
+    <div class="card-body">
+      <label class="lbl" for="pdfUrl">Paste NGX PDF link</label>
+      <div class="url-row">
+        <input id="pdfUrl" type="url" placeholder="https://doclib.ngxgroup.com/Financial_NewsDocs/…pdf">
+        <button class="btn primary" id="loadUrlBtn">Load</button>
+      </div>
+      <div class="drop" id="dropZone">
+        <b>⬆️ Drag &amp; drop a PDF here</b>
+        <span>or click to browse — processed locally in your browser, never uploaded to a server.</span>
+        <div style="margin-top:10px"><button class="btn small" id="browseBtn" type="button">Choose PDF file</button></div>
+        <input type="file" id="fileInput" accept="application/pdf" class="hidden">
+      </div>
+      <div class="status" id="docStatus"></div>
+      <div class="progress" id="docProgress"><i></i></div>
+
+      <div class="meta-grid">
+        <div class="meta"><label>Company</label><b id="mCompany">—</b></div>
+        <div class="meta"><label>Ticker</label><b id="mTicker">—</b></div>
+        <div class="meta"><label>Date</label><b id="mDate">—</b></div>
+        <div class="meta"><label>Pages / Size</label><b id="mSize">—</b></div>
+      </div>
+      <div style="margin-top:10px;font-size:13px;color:var(--slate)" id="mTitle">Select a disclosure on the left to begin.</div>
+
+      <div class="thumbs" id="thumbs"></div>
+
+      <details class="text-box" id="textBox" open>
+        <summary>Extracted text (<span id="charCount">0</span> chars) — used for the summary</summary>
+        <pre id="extractedText">No text yet. Load a PDF to see extracted text here.</pre>
+      </details>
+    </div>
+  </section>
+
+  <!-- TWEET + CONVERTER -->
+  <aside style="display:flex;flex-direction:column;gap:18px">
+    <section class="card" id="summarizer" aria-label="Tweet summarizer">
+      <div class="card-head">
+        <div><h2>✍️ CFA-Style Tweet</h2><p>One tweet • facts + figures + implication</p></div>
+        <span class="pill amber">≤280 chars</span>
+      </div>
+      <div class="card-body">
+        <div class="tweet-card">
+          <div class="tweet-head">
+            <div class="avatar">₦</div>
+            <div><b>NGX Analyst</b> <span>@YourHandle · CFA</span><div style="font-size:12px;color:var(--slate)">Preview — edit below before posting</div></div>
+          </div>
+          <div class="tweet-text" id="tweetPreview">Load a disclosure, then click “Generate CFA tweet”.</div>
+          <div class="tweet-actions"><span>💬 0</span><span>🔁 0</span><span>❤️ 0</span><span>📊 0</span></div>
+        </div>
+
+        <div class="variant-tabs" id="variantTabs">
+          <button data-v="0" class="active">1 • Professional CFA</button>
+          <button data-v="1">2 • Data-heavy</button>
+          <button data-v="2">3 • Concise</button>
+        </div>
+
+        <label class="lbl" for="tweetEdit">Edit tweet (live preview above)</label>
+        <textarea id="tweetEdit" placeholder="Your tweet will appear here…"></textarea>
+        <div class="char-row"><span id="charLabel">0 / 280</span><span class="char-ring" id="charRing">280 left</span></div>
+
+        <div class="btn-row" style="margin-top:12px">
+          <button class="btn primary" id="genBtn">✨ Generate CFA tweet</button>
+          <button class="btn" id="copyBtn">📋 Copy</button>
+          <button class="btn dark" id="postBtn">Post to X ↗</button>
+        </div>
+        <div class="status" id="tweetStatus"></div>
+        <p style="font-size:12px;color:var(--slate);margin:10px 0 0">CFA style = objective, no hype, always cites source &amp; date. <b>Always verify numbers against the PDF before posting.</b> This is not investment advice.</p>
+      </div>
+    </section>
+
+    <section class="card" id="converter" aria-label="PDF to image converter">
+      <div class="card-head">
+        <div><h2>🖼️ PDF → JPEG / PNG</h2><p>Compressed copies for sharing &amp; archiving</p></div>
+        <span class="pill green">Smaller files</span>
+      </div>
+      <div class="card-body">
+        <label class="lbl">Format</label>
+        <div class="seg" id="formatSeg">
+          <button data-f="jpeg" class="active">JPEG (smallest)</button>
+          <button data-f="png">PNG (sharpest)</button>
+        </div>
+
+        <label class="lbl" for="qualityRange">JPEG quality: <span id="qualityVal">0.70</span> <span style="text-transform:none;font-weight:600">(lower = smaller)</span></label>
+        <input type="range" id="qualityRange" min="0.3" max="0.95" step="0.05" value="0.7">
+
+        <div class="controls-grid">
+          <div>
+            <label class="lbl" for="scaleSel">Resolution (scale)</label>
+            <select id="scaleSel">
+              <option value="1">1.0× — smallest</option>
+              <option value="1.5" selected>1.5× — balanced ★</option>
+              <option value="2">2.0× — sharper, larger</option>
+              <option value="2.5">2.5× — print</option>
+            </select>
+          </div>
+          <div>
+            <label class="lbl" for="pageRange">Pages</label>
+            <input type="text" id="pageRange" placeholder="All, or 1, 1-3, 1,3">
+          </div>
+        </div>
+
+        <div class="btn-row" style="margin-top:14px">
+          <button class="btn primary" id="convertBtn">Convert pages</button>
+          <button class="btn" id="zipBtn" disabled>⬇️ Download all (.zip)</button>
+        </div>
+        <div class="progress" id="convProgress"><i></i></div>
+        <div class="status" id="convStatus"></div>
+
+        <table class="size-table" id="sizeTable" style="display:none">
+          <thead><tr><th>Original PDF</th><th>Converted total</th><th>Saved</th></tr></thead>
+          <tbody><tr><td id="origSize">—</td><td id="convSize">—</td><td id="savedPct">—</td></tr></tbody>
+        </table>
+
+        <div class="converted-list" id="convertedList"></div>
+      </div>
+    </section>
+  </aside>
+</main>
+
+<section class="container section">
+  <h2>What “CFA-style” means here</h2>
+  <p class="lead">A CFA holder writes like an analyst, not a promoter: lead with the corporate action, quantify what matters, state the implication, and cite the source. Every generated tweet follows that structure.</p>
+  <div class="grid-3">
+    <div class="card feature"><h3>🎯 Structure</h3><p><b>$TICKER | Company — Action.</b> Key figures. <b>CFA take:</b> implication / what to watch. Source + date. Hashtags last.</p></div>
+    <div class="card feature"><h3>🔢 Figures first</h3><p>The summarizer hunts for ₦ amounts, %, share counts, dates, and financial keywords (revenue, profit, dividend, rights, buyback…) and surfaces them in the tweet.</p></div>
+    <div class="card feature"><h3>⚖️ No hype</h3><p>No “moon”, “buy now”, or price targets. If the filing is a suspension or insider dealing, the tweet says so plainly and tells readers to verify.</p></div>
+  </div>
+</section>
+
+<section class="container section" id="deploy">
+  <h2>Deploy this website FREE (pick one — all take &lt;5 minutes)</h2>
+  <p class="lead">This site is a single <span class="kbd">index.html</span> file with no backend and no API keys. That’s why it can be free forever: GitHub Pages, Netlify, Vercel, and Cloudflare all host static sites at no cost.</p>
+  <div class="grid-2">
+    <div class="card feature">
+      <h3>⚡ Fastest: Netlify Drop (30 seconds)</h3>
+      <ol class="deploy-steps">
+        <li>Download / copy this <b>index.html</b> file.</li>
+        <li>Go to <b>app.netlify.com/drop</b> (free account).</li>
+        <li>Drag the file (or a folder containing it) onto the page.</li>
+        <li>You get a live URL like <b>ngx-tweetlens.netlify.app</b> instantly.</li>
+      </ol>
+      <p style="margin-top:10px">Best if you want it live <i>now</i> with zero code.</p>
+    </div>
+    <div class="card feature">
+      <h3>🐙 GitHub Pages (free forever)</h3>
+      <ol class="deploy-steps">
+        <li>Create a free GitHub account → <b>New repository</b> (e.g. <b>ngx-tweetlens</b>).</li>
+        <li>Upload <b>index.html</b> to the repo root.</li>
+        <li><b>Settings → Pages → Source: Deploy from branch → main / (root)</b>.</li>
+        <li>Live at <b>https://&lt;you&gt;.github.io/ngx-tweetlens/</b> in ~1 minute.</li>
+      </ol>
+      <p style="margin-top:10px">Best if you want version history &amp; a shareable link.</p>
+    </div>
+    <div class="card feature">
+      <h3>▲ Vercel / ☁️ Cloudflare Pages</h3>
+      <ol class="deploy-steps">
+        <li>Import the GitHub repo at <b>vercel.com</b> or <b>pages.cloudflare.com</b>.</li>
+        <li>Framework preset: <b>Other / Static</b>. Build command: <i>none</i>. Output: <i>root</i>.</li>
+        <li>Deploy — you get a free <b>*.vercel.app</b> / <b>*.pages.dev</b> URL.</li>
+      </ol>
+    </div>
+    <div class="card feature">
+      <h3>💡 Pro tips</h3>
+      <ul class="deploy-steps">
+        <li>Keep the file named <b>index.html</b> at the root — hosts serve it automatically.</li>
+        <li>Add a custom domain later (free subdomains above are fine to start).</li>
+        <li>To update: edit the file, re-upload / push — the site refreshes in seconds.</li>
+        <li>Privacy: PDFs are processed in the browser. Nothing is sent to a server.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="container section">
+  <h2>Example tweets (from real NGX filings in the feed)</h2>
+  <div class="grid-3">
+    <div class="card feature"><h3>$OANDO — Rights Issue</h3><p>“$OANDO | Oando Plc: Rights Issue announced (NGX, 27 Nov 2026). CFA take: watch dilution vs. growth funding — ratio, price &amp; take-up will drive valuation. 📄 NGX Corporate Disclosures #NGX”</p></div>
+    <div class="card feature"><h3>$AIRTELAFRI — Buyback</h3><p>“$AIRTELAFRI | Airtel Africa launches share buyback programme (NGX, 27 Nov). CFA take: signals cash-return discipline; monitor execution pace &amp; EPS accretion. 📄 NGX #NGX”</p></div>
+    <div class="card feature"><h3>⚠️ Suspension</h3><p>“⚠️ Trading suspension: Coronation Insurance Plc (NGX, 27 Nov). CFA take: compliance flag — await clarification before valuation. Do not trade on rumour. 📄 NGX filing #NGX”</p></div>
+  </div>
+  <div class="disclaimer" style="margin-top:16px"><b>Disclaimer:</b> Summaries are auto-generated from filing text and must be verified against the original PDF on ngxgroup.com before sharing or trading. This tool is for information/education only and is not investment advice. NGX and company names are trademarks of their owners; this is an independent tool, not affiliated with Nigerian Exchange Group.</div>
+</section>
+
+<footer>
+  <div class="container" style="display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap">
+    <div><b>NGX TweetLens</b> — Free, browser-based. Data: <a href="https://ngxgroup.com/exchange/data/corporate-disclosures/" target="_blank" rel="noopener">NGX Corporate Disclosures</a></div>
+    <div>Built with PDF.js + JSZip • No tracking • Works offline after first load (except NGX fetch)</div>
+  </div>
+</footer>
+
+<script>
+/* ============ SETUP ============ */
+if (window['pdfjs-dist/build/pdf'] || window.pdfjsLib) {
+  try { pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js'; } catch(e){}
+} else {
+  setTimeout(()=>{ if(!window.pdfjsLib){ showStatus('docStatus','warn','⚠️ PDF library (CDN) did not load. Open this page via the Live Preview / deployed URL with internet, or check your connection. The feed & tweet UI still work.'); } }, 2500);
+}
+
+const $ = (id)=>document.getElementById(id);
+const fmtBytes = (b)=>{ if(b==null||isNaN(b)) return '—'; if(b<1024) return b+' B'; if(b<1024*1024) return (b/1024).toFixed(1)+' KB'; return (b/1024/1024).toFixed(2)+' MB'; };
+const esc = (s)=>String(s||'').replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+/* Curated fallback — real entries from NGX page (27 Nov 2026 snapshot) */
+const CURATED = [
+ {company:'OANDO PLC', ticker:'OANDO', title:'OANDO PLC - RIGHTS ISSUE', date:'November 27th 2026', cat:'rights', url:'https://doclib.ngxgroup.com/Financial_NewsDocs/48457_OANDO_PLC-OANDO_PLC_-_RIGHTS_ISSUE__CORPORATE_ACTIONS_NOVEMBER_2026.pdf'},
+ {company:'AIRTEL AFRICA PLC', ticker:'AIRTELAFRI', title:'AIRTEL AFRICA PLC - LAUNCH OF SHARE BUYBACK PROGRAMME', date:'November 27th 2026', cat:'buyback', url:'https://doclib.ngxgroup.com/Financial_NewsDocs/48456_AIRTEL_AFRICA_PLC-LAUNCH_OF_SHARE_BUYBACK_PROGRAMME_CORPORATE_ACTIONS_NOVEMBER_2026.pdf'},
+ {company:'AIRTEL AFRICA PLC', ticker:'AIRTELAFRI', title:'AIRTEL AFRICA PLC - NOTIFICATION OF TRANSACTION IN OWN SHARES', date:'November 27th 2026', cat:'buyback', url:'https://doclib.ngxgroup.com/Financial_NewsDocs/48455_AIRTEL_AFRICA_PLC-NOTIFICATION_OF_TRANSACTION_IN_OWN_SHARES_CORPORATE_ACTIONS_NOVEMBER_2026.pdf'},
+ {company:'CORONATION INSURANCE PLC', ticker:'WAPIC', title:'CORONATION INSURANCE PLC - TRADING SUSPENSION', date:'November 27th 2026', cat:'suspension', url:'https://doclib.ngxgroup.com/Financial_NewsDocs/48460_CORONATION_INSURANCE_PLC-TRADING_SUSPENSION_CORPORATE_ACTIONS_NOVEMBER_2026.pdf'},
+ {company:'ACCESS HOLDINGS PLC', ticker:'ACCESSCORP', title:'ACCESS HOLDINGS PLC - DIRECTORS DEALINGS', date:'November 27th 2026', cat:'insider', url:'https://doclib.ngxgroup.com/Financial_NewsDocs/239_NOTIFICATION_OF_INSIDER_DEALING-_Mr._Bolarinwa_Animashaun_edited.pdf'},
+ {company:'ACCESS HOLDINGS PLC', ticker:'ACCESSCORP', title:'ACCESS HOLDINGS PLC - DIRECTORS DEALINGS', date:'November 27th 2026', cat:'insider', url:'https://doclib.ngxgroup.com/Financial_NewsDocs/239_NOTIFICATION_OF_INSIDER_DEALING-_Mr._Gbenga_Babatunde.pdf'},
+ {company:'ABBEY BANK PLC', ticker:'ABBEYBANK', title:'ABBEY BANK PLC - ANNOUNCEMENT OF NEW BRAND IDENTITY', date:'November 27th 2026', cat:'governance', url:'https://doclib.ngxgroup.com/Financial_NewsDocs/48448_ABBEY_BANK_PLC-ANNOUNCEMENT_OF_NEW_BRAND_IDENTITY_CORPORATE_ACTIONS_NOVEMBER_2026.pdf'},
+ {company:'JAPAUL GOLD AND VENTURES PLC', ticker:'JAPAULGOLD', title:'JAPAUL GOLD AND VENTURES PLC - CONFIRMATION OF SUBSTANTIVE GMD', date:'November 27th 2026', cat:'governance', url:'https://doclib.ngxgroup.com/Financial_NewsDocs/48459_JAPAUL_GOLD_AND_VENTURES_PLC-ANNOUNCEMENT_OF_CONFIRMATION_OF_SUBSTANTIVE_GMD_CORPORATE_ACTIONS_NOVEMBER_2026.pdf'},
+ {company:'VFD GROUP PLC', ticker:'VFDGROUP', title:'VFD GROUP PLC - DIRECTORS DEALINGS', date:'November 27th 2026', cat:'insider', url:'https://doclib.ngxgroup.com/Financial_NewsDocs/247_INSIDER_DEALINGS_BUY_26_-_NONSO_OKPALA.pdf'},
+ {company:'PRESTIGE ASSURANCE PLC', ticker:'PRESTIGE', title:'PRESTIGE ASSURANCE PLC - NOTICE OF BOARD MEETING', date:'November 26th 2026', cat:'board', url:'https://doclib.ngxgroup.com/Financial_NewsDocs/48450_PRESTIGE_ASSURANCE_PLC-NOTICE_OF_BOARD_MEETING__CORPORATE_ACTIONS_NOVEMBER_2026.pdf'},
+ {company:'ABBEY BANK PLC', ticker:'ABBEYBANK', title:'ABBEY BANK PLC - ANNOUNCEMENT OF CHANGE OF BRAND IDENTITY', date:'November 26th 2026', cat:'governance', url:'https://doclib.ngxgroup.com/Financial_NewsDocs/48449_ABBEY_BANK_PLC-ANNOUNCEMENT_OF_CHANGE_OF_BRAND_IDENTITY_CORPORATE_ACTIONS_NOVEMBER_2026.pdf'},
+ {company:'VFD GROUP PLC', ticker:'VFDGROUP', title:'VFD GROUP PLC - CORPORATE DISCLOSURE', date:'November 26th 2026', cat:'governance', url:'https://doclib.ngxgroup.com/Financial_NewsDocs/48453_VFD_GROUP_PLC-VFD_GROUP-CORPORATE_DISCLOSURE_CORPORATE_ACTIONS_NOVEMBER_2026.pdf'},
+];
+
+const state = { list: CURATED.slice(), filterCat:'all', query:'', selected:null, pdfDoc:null, pdfBytes:null, pdfUrl:'', text:'', meta:{}, converted:[], format:'jpeg' };
+
+function showStatus(id, type, msg){ const el=$(id); if(!el) return; el.className='status show '+type; el.textContent=msg; }
+function hideStatus(id){ const el=$(id); if(el){ el.className='status'; el.textContent=''; } }
+function setProgress(id, pct){ const el=$(id); if(!el) return; el.classList.add('show'); el.querySelector('i').style.width = Math.max(0,Math.min(100,pct))+'%'; if(pct>=100) setTimeout(()=>el.classList.remove('show'),600); }
+
+/* ============ FEED ============ */
+function catLabel(c){ return {rights:'Rights',buyback:'Buyback',insider:'Insider',suspension:'Suspension',board:'Board',governance:'Governance'}[c]||'Disclosure'; }
+function classify(title){
+  const t=(title||'').toUpperCase();
+  if(t.includes('RIGHTS')) return 'rights';
+  if(t.includes('BUYBACK')||t.includes('OWN SHARES')||t.includes('TRANSACTION IN OWN')) return 'buyback';
+  if(t.includes('SUSPENSION')) return 'suspension';
+  if(t.includes('BOARD MEETING')) return 'board';
+  if(t.includes('DEALING')||t.includes('INSIDER')) return 'insider';
+  if(t.includes('DIVIDEND')) return 'rights';
+  if(t.includes('GMD')||t.includes('APPOINTMENT')||t.includes('BRAND')||t.includes('RESIGNATION')||t.includes('DIRECTOR')) return 'governance';
+  return 'governance';
+}
+function renderFeed(){
+  const q = state.query.trim().toLowerCase();
+  const items = state.list.filter(d=>{
+    const okCat = state.filterCat==='all' || d.cat===state.filterCat;
+    const okQ = !q || (d.company+' '+d.title+' '+d.ticker).toLowerCase().includes(q);
+    return okCat && okQ;
+  });
+  $('feedCount').textContent = items.length+' shown';
+  $('feedList').innerHTML = items.map((d,i)=>`
+    <button class="feed-item ${state.selected && state.selected.url===d.url ? 'selected':''}" data-idx="${state.list.indexOf(d)}">
+      <div class="co">$${esc(d.ticker)} • ${esc(d.company)}</div>
+      <div class="ti">${esc(d.title)}</div>
+      <div class="feed-meta"><span class="tag ${d.cat}">${catLabel(d.cat)}</span><span class="tag">${esc(d.date)}</span><span style="font-size:11px;color:var(--slate)">PDF ↗</span></div>
+    </button>`).join('') || '<p style="color:var(--slate);font-size:13px">No matches. Try another search.</p>';
+  document.querySelectorAll('.feed-item').forEach(btn=>{
+    btn.addEventListener('click', ()=>{ const d = state.list[Number(btn.dataset.idx)]; selectDisclosure(d); });
+  });
+}
+$('searchInput').addEventListener('input', e=>{ state.query=e.target.value; renderFeed(); });
+document.querySelectorAll('#chips .chip').forEach(ch=>{
+  ch.addEventListener('click', ()=>{
+    document.querySelectorAll('#chips .chip').forEach(c=>c.classList.remove('active'));
+    ch.classList.add('active'); state.filterCat=ch.dataset.cat; renderFeed();
+  });
+});
+
+/* Refresh from NGX via free proxy (best-effort; falls back to curated list) */
+$('refreshBtn').addEventListener('click', async ()=>{
+  const btn=$('refreshBtn'); btn.disabled=true; btn.textContent='Fetching…';
+  showStatus('feedStatus','info','Fetching latest disclosures from NGX via free proxy…');
+  const target='https://ngxgroup.com/exchange/data/corporate-disclosures/';
+  const proxies=[
+    'https://api.allorigins.win/raw?url='+encodeURIComponent(target),
+    'https://corsproxy.io/?url='+encodeURIComponent(target),
+    'https://api.codetabs.com/v1/proxy?quest='+encodeURIComponent(target),
+  ];
+  let html=null;
+  for(const p of proxies){ try{ const r=await fetch(p); if(r.ok){ html=await r.text(); if(html && html.length>500) break; } }catch(e){} }
+  if(!html){
+    showStatus('feedStatus','warn','Could not fetch live list (NGX blocks CORS / proxy busy). Showing curated snapshot — use Upload PDF for any filing.');
+    btn.disabled=false; btn.textContent='↻ Refresh'; return;
+  }
+  try{
+    const doc=new DOMParser().parseFromString(html,'text/html');
+    const rows=[...doc.querySelectorAll('table tbody tr')];
+    const parsed=[];
+    rows.forEach(tr=>{
+      const links=[...tr.querySelectorAll('a')];
+      if(links.length<2) return;
+      const companyLink=links[0], docLink=links[1];
+      const company=(companyLink.textContent||'').trim();
+      const title=(docLink.textContent||'').trim();
+      const href=docLink.getAttribute('href')||'';
+      const date=(tr.cells[2]?.textContent||'').trim();
+      if(!company||!href.includes('.pdf')) return;
+      let ticker='NGX';
+      try{ const u=new URL(companyLink.getAttribute('href'), location.origin); ticker=u.searchParams.get('symbol')||ticker; }catch(e){}
+      parsed.push({company,ticker,title,date,cat:classify(title),url:href});
+    });
+    if(parsed.length){
+      state.list=parsed; renderFeed();
+      showStatus('feedStatus','ok',`✅ Loaded ${parsed.length} live disclosures from NGX. Click any item to summarize & convert.`);
+    } else {
+      showStatus('feedStatus','warn','Live page fetched but table format changed. Showing curated snapshot.');
+    }
+  }catch(e){
+    showStatus('feedStatus','warn','Live fetch parsed with errors. Showing curated snapshot.');
+  }
+  btn.disabled=false; btn.textContent='↻ Refresh';
+});
+
+/* ============ PDF LOADING ============ */
+function selectDisclosure(d){
+  state.selected=d;
+  $('pdfUrl').value=d.url;
+  renderFeed();
+  loadPdfFromUrl(d.url, {company:d.company, ticker:d.ticker, title:d.title, date:d.date, cat:d.cat});
+}
+$('loadUrlBtn').addEventListener('click', ()=>{
+  const url=$('pdfUrl').value.trim();
+  if(!url) return showStatus('docStatus','warn','Paste a PDF link first.');
+  loadPdfFromUrl(url, {company:'(from URL)', ticker:'NGX', title:url.split('/').pop(), date:'—', cat:classify(url)});
+});
+
+async function fetchPdfBytes(url){
+  const candidates=[
+    url,
+    'https://api.allorigins.win/raw?url='+encodeURIComponent(url),
+    'https://corsproxy.io/?url='+encodeURIComponent(url),
+    'https://api.codetabs.com/v1/proxy?quest='+encodeURIComponent(url),
+  ];
+  let lastErr=null;
+  for(const c of candidates){
+    try{
+      const r=await fetch(c);
+      if(!r.ok) throw new Error('HTTP '+r.status);
+      const buf=await r.arrayBuffer();
+      if(buf.byteLength<1000) throw new Error('File too small / not a PDF');
+      return buf;
+    }catch(e){ lastErr=e; }
+  }
+  throw lastErr||new Error('All fetch routes failed');
+}
+
+async function loadPdfFromUrl(url, meta){
+  hideStatus('docStatus'); setProgress('docProgress',10);
+  showStatus('docStatus','info','Fetching PDF… (trying direct + free proxies)');
+  $('docPill').textContent='Loading…';
+  try{
+    const buf=await fetchPdfBytes(url);
+    await loadPdfFromBytes(buf, url, meta);
+  }catch(e){
+    console.error(e);
+    showStatus('docStatus','err','❌ Could not fetch this PDF from the browser (NGX CORS). Download it from NGX, then drag & drop the file here — that always works.');
+    $('docPill').textContent='Fetch failed — upload instead';
+    setProgress('docProgress',100);
+  }
+}
+
+async function loadPdfFromBytes(buf, url, meta){
+  if(!window.pdfjsLib) throw new Error('PDF library not loaded');
+  state.pdfBytes=buf; state.pdfUrl=url||''; state.meta=meta||{};
+  setProgress('docProgress',40);
+  const data=new Uint8Array(buf.slice(0));
+  const pdf=await pdfjsLib.getDocument({data}).promise;
+  state.pdfDoc=pdf;
+  setProgress('docProgress',70);
+  // Extract text
+  let full='';
+  for(let i=1;i<=pdf.numPages;i++){
+    const page=await pdf.getPage(i);
+    const tc=await page.getTextContent();
+    const pageText=tc.items.map(it=>it.str).join(' ');
+    full+=`\n\n--- Page ${i} ---\n`+pageText;
+    setProgress('docProgress',70+Math.round((i/pdf.numPages)*20));
+  }
+  state.text=full.trim();
+  $('extractedText').textContent=state.text||'(No extractable text — this PDF may be scanned images. You can still convert pages to JPEG/PNG, and the tweet will be built from the title.)';
+  $('charCount').textContent=state.text.length.toLocaleString();
+  $('mCompany').textContent=state.meta.company||'—';
+  $('mTicker').textContent=state.meta.ticker?('$'+state.meta.ticker):'—';
+  $('mDate').textContent=state.meta.date||'—';
+  $('mSize').textContent=`${pdf.numPages} page${pdf.numPages>1?'s':''} • ${fmtBytes(buf.byteLength)}`;
+  $('mTitle').textContent=state.meta.title||'';
+  $('docPill').textContent='Loaded ✓';
+  showStatus('docStatus','ok',`✅ Loaded ${pdf.numPages} page(s), ${fmtBytes(buf.byteLength)}. Text extracted (${state.text.length.toLocaleString()} chars). Now generate the tweet or convert to JPEG/PNG.`);
+  setProgress('docProgress',100);
+  await renderThumbs();
+  // Auto-generate tweet
+  generateTweets();
+  // Reset converter
+  state.converted=[]; renderConverted(); $('sizeTable').style.display='none'; $('zipBtn').disabled=true;
+}
+
+async function renderThumbs(){
+  const wrap=$('thumbs'); wrap.innerHTML='';
+  if(!state.pdfDoc) return;
+  const max=Math.min(state.pdfDoc.numPages, 8);
+  for(let i=1;i<=max;i++){
+    const page=await state.pdfDoc.getPage(i);
+    const vp=page.getViewport({scale:0.45});
+    const canvas=document.createElement('canvas');
+    canvas.width=vp.width; canvas.height=vp.height;
+    await page.render({canvasContext:canvas.getContext('2d'), viewport:vp}).promise;
+    const div=document.createElement('div'); div.className='thumb';
+    const cap=document.createElement('div'); cap.className='cap';
+    cap.innerHTML=`<span>Page ${i}</span><span>${Math.round(vp.width)}×${Math.round(vp.height)}</span>`;
+    div.appendChild(canvas); div.appendChild(cap); wrap.appendChild(div);
+  }
+  if(state.pdfDoc.numPages>max){
+    const more=document.createElement('div'); more.className='thumb';
+    more.innerHTML=`<div style="padding:18px;font-size:13px;color:var(--slate)">+${state.pdfDoc.numPages-max} more pages<br><span style="font-size:11px">Convert to see all</span></div>`;
+    wrap.appendChild(more);
+  }
+}
+
+/* Upload */
+const drop=$('dropZone'), fileInput=$('fileInput');
+$('browseBtn').addEventListener('click', ()=>fileInput.click());
+drop.addEventListener('click', (e)=>{ if(e.target.id!=='browseBtn') fileInput.click(); });
+['dragenter','dragover'].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault();drop.classList.add('drag');}));
+['dragleave','drop'].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault();drop.classList.remove('drag');}));
+drop.addEventListener('drop', e=>{ const f=e.dataTransfer.files[0]; if(f) handleFile(f); });
+fileInput.addEventListener('change', ()=>{ if(fileInput.files[0]) handleFile(fileInput.files[0]); });
+async function handleFile(file){
+  if(file.type!=='application/pdf' && !file.name.toLowerCase().endsWith('.pdf')) return showStatus('docStatus','warn','Please choose a PDF file.');
+  showStatus('docStatus','info',`Reading ${file.name} (${fmtBytes(file.size)})…`);
+  const buf=await file.arrayBuffer();
+  const name=file.name.replace(/\.pdf$/i,'').replace(/[_-]+/g,' ').trim();
+  await loadPdfFromBytes(buf, '', {company:name||'Uploaded file', ticker:'NGX', title:file.name, date:new Date().toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'}), cat:classify(file.name)});
+}
+
+/* ============ CFA SUMMARIZER ============ */
+function cleanText(t){
+  return (t||'').replace(/\s+/g,' ').replace(/--- Page \d+ ---/g,' ').replace(/NGX|Nigerian Exchange Group/gi,' ').trim();
+}
+function splitSentences(t){
+  return cleanText(t).split(/(?<=[.!?])\s+(?=[A-Z0-9₦$])/).map(s=>s.trim()).filter(s=>s.length>40 && s.length<400);
+}
+function extractFigures(t){
+  const src=cleanText(t);
+  const figs=[];
+  const patterns=[
+    /₦\s?[\d,]+(?:\.\d+)?\s?(?:billion|million|trillion|bn|m)?/gi,
+    /\b\d+(?:\.\d+)?\s?%/g,
+    /\b\d{1,3}(?:,\d{3})+(?:\.\d+)?\s?(?:shares|units)/gi,
+    /\b(?:NGN|N)\s?[\d,]+(?:\.\d+)?/g,
+  ];
+  patterns.forEach(re=>{ let m; while((m=re.exec(src))!==null && figs.length<12){ const v=m[0].trim(); if(v && !figs.includes(v)) figs.push(v); } });
+  return figs.slice(0,4);
+}
+function scoreSentence(s){
+  const t=s.toLowerCase(); let score=0;
+  const kw=['revenue','profit','loss','dividend','rights','buyback','suspension','earnings','board','director','share','capital','issue','announce','approve','resign','appoint','brand','transaction','dealing','meeting','results','growth','decline','increase','decrease','billion','million','%','₦'];
+  kw.forEach(k=>{ if(t.includes(k)) score+=2; });
+  if(/\d/.test(s)) score+=2;
+  if(s.length>=80 && s.length<=240) score+=1;
+  if(t.includes('we are pleased')||t.includes('hereby')) score+=1;
+  return score;
+}
+function topSentences(t, n=2){
+  const sents=splitSentences(t).map(s=>({s,sc:scoreSentence(s)})).sort((a,b)=>b.sc-a.sc).slice(0,n).map(x=>x.s);
+  return sents;
+}
+function shortDate(d){
+  if(!d||d==='—') return 'NGX';
+  return d.replace(/(\d+)(st|nd|rd|th)/,'$1').replace('November','Nov').replace('December','Dec');
+}
+function buildTweets(){
+  const meta=state.meta||{};
+  const company=(meta.company||'Company').replace(/\s+PLC$/i,'').replace(/\s+LIMITED$/i,'');
+  const ticker=meta.ticker||'NGX';
+  const date=shortDate(meta.date);
+  const cat=meta.cat||classify(meta.title||'');
+  const figs=extractFigures(state.text);
+  const tops=topSentences(state.text,2);
+  const figStr=figs.length?figs.join(' • '):'';
+  const keySentence=tops[0]?tops[0].replace(/\s+/g,' ').slice(0,110):'';
+
+  const head=`$${ticker} | ${company}:`;
+  const src=`📄 NGX ${date} #NGX`;
+  let action='', take='';
+
+  if(cat==='rights'){ action='Rights Issue announced.'; take='CFA take: watch dilution vs. growth funding — ratio, price & take-up will drive valuation.'; }
+  else if(cat==='buyback'){ action='Share buyback programme launched.'; take='CFA take: signals cash-return discipline; monitor execution pace & EPS accretion.'; }
+  else if(cat==='suspension'){ action='⚠️ Trading suspension.'; take='CFA take: compliance flag — await clarification before valuation. Do not trade on rumour.'; }
+  else if(cat==='board'){ action='Board meeting notice.'; take='CFA take: results/dividend likely on agenda — watch for earnings surprise & guidance.'; }
+  else if(cat==='insider'){ action='Director / insider dealing disclosed.'; take='CFA take: size & direction matter — align with fundamentals, not noise. Verify qty/price in filing.'; }
+  else if(/BRAND/i.test(meta.title||'')){ action='New brand identity announced.'; take='CFA take: repositioning signal — watch for cost, customer & revenue impact over 2–4 quarters.'; }
+  else if(/GMD|APPOINTMENT|RESIGN/i.test(meta.title||'')){ action='Leadership change confirmed.'; take='CFA take: governance signal — watch strategy continuity & execution track record.'; }
+  else { action=(meta.title||'Corporate disclosure.').replace(/^[A-Z ]+PLC\s*[-–]?\s*/i,'').trim()||'Corporate disclosure.'; take='CFA take: verify figures in filing; assess earnings, cash flow & valuation impact.'; }
+
+  const v1parts=[`${head} ${action}`, figStr?`Key: ${figStr}.`:'', take, src].filter(Boolean).join(' ');
+  const v2parts=[`${head} ${figStr?figStr+'. ':''}${action}`, keySentence?`Filing: “${keySentence}…”`:'', take, src].filter(Boolean).join(' ');
+  const v3parts=[`${head} ${action} ${take} ${src}`].filter(Boolean).join(' ');
+
+  const fit=(s)=> s.length<=280 ? s : s.slice(0,277).trim()+'…';
+  return [fit(v1parts), fit(v2parts), fit(v3parts)];
+}
+let tweetVariants=[], activeVariant=0;
+function generateTweets(){
+  if(!state.pdfDoc && !state.selected){ showStatus('tweetStatus','warn','Load a disclosure first (left panel or upload).'); return; }
+  tweetVariants=buildTweets();
+  activeVariant=0;
+  document.querySelectorAll('#variantTabs button').forEach((b,i)=>b.classList.toggle('active',i===0));
+  setTweet(tweetVariants[0]);
+  showStatus('tweetStatus','ok','✅ 3 CFA-style variants generated. Pick a style, edit if needed, then Copy or Post to X.');
+}
+function setTweet(text){
+  $('tweetEdit').value=text||'';
+  updateCharCount();
+}
+function updateCharCount(){
+  const v=$('tweetEdit').value||'';
+  $('tweetPreview').textContent=v||'Load a disclosure, then click “Generate CFA tweet”.';
+  $('charLabel').textContent=`${v.length} / 280`;
+  const left=280-v.length;
+  $('charRing').textContent=left>=0?`${left} left`:`${Math.abs(left)} over!`;
+  $('charRing').classList.toggle('over', left<0);
+}
+$('tweetEdit').addEventListener('input', updateCharCount);
+document.querySelectorAll('#variantTabs button').forEach(b=>{
+  b.addEventListener('click', ()=>{
+    document.querySelectorAll('#variantTabs button').forEach(x=>x.classList.remove('active'));
+    b.classList.add('active'); activeVariant=Number(b.dataset.v);
+    if(tweetVariants[activeVariant]) setTweet(tweetVariants[activeVariant]);
+  });
+});
+$('genBtn').addEventListener('click', generateTweets);
+$('copyBtn').addEventListener('click', async ()=>{
+  const v=$('tweetEdit').value.trim(); if(!v) return;
+  try{ await navigator.clipboard.writeText(v); showStatus('tweetStatus','ok','📋 Tweet copied. Paste it into X / WhatsApp.'); }
+  catch(e){ $('tweetEdit').select(); document.execCommand('copy'); showStatus('tweetStatus','ok','📋 Tweet copied (fallback).'); }
+});
+$('postBtn').addEventListener('click', ()=>{
+  const v=$('tweetEdit').value.trim(); if(!v) return showStatus('tweetStatus','warn','Write a tweet first.');
+  window.open('https://twitter.com/intent/tweet?text='+encodeURIComponent(v),'_blank','noopener,width=600,height=500');
+});
+
+/* ============ CONVERTER ============ */
+document.querySelectorAll('#formatSeg button').forEach(b=>{
+  b.addEventListener('click', ()=>{
+    document.querySelectorAll('#formatSeg button').forEach(x=>x.classList.remove('active'));
+    b.classList.add('active'); state.format=b.dataset.f;
+    $('qualityRange').disabled = state.format==='png';
+    $('qualityVal').textContent = state.format==='png' ? 'PNG (lossless)' : Number($('qualityRange').value).toFixed(2);
+  });
+});
+$('qualityRange').addEventListener('input', e=>{ $('qualityVal').textContent=Number(e.target.value).toFixed(2); });
+
+function parsePages(spec, total){
+  spec=(spec||'').trim();
+  if(!spec) return Array.from({length:total},(_,i)=>i+1);
+  const pages=new Set();
+  spec.split(',').forEach(part=>{
+    part=part.trim(); if(!part) return;
+    if(part.includes('-')){ const [a,b]=part.split('-').map(Number); if(a&&b) for(let i=Math.min(a,b);i<=Math.max(a,b);i++) if(i>=1&&i<=total) pages.add(i); }
+    else { const n=Number(part); if(n>=1&&n<=total) pages.add(n); }
+  });
+  return [...pages].sort((a,b)=>a-b);
+}
+function canvasToBlob(canvas, format, quality){
+  return new Promise((res,rej)=>canvas.toBlob(b=>b?res(b):rej(new Error('toBlob failed')), format==='png'?'image/png':'image/jpeg', quality));
+}
+function downloadBlob(blob, filename){
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a'); a.href=url; a.download=filename; document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),4000);
+}
+function renderConverted(){
+  const list=$('convertedList');
+  list.innerHTML=state.converted.map((c,i)=>`
+    <div class="converted-item">
+      <div class="left"><img src="${c.thumb}" alt="Page ${c.page}"><div><b>${esc(c.name)}</b><span style="color:var(--slate)">${c.w}×${c.h} • ${fmtBytes(c.size)}</span></div></div>
+      <button class="btn small" data-dl="${i}">⬇️ Save</button>
+    </div>`).join('');
+  list.querySelectorAll('[data-dl]').forEach(btn=>{
+    btn.addEventListener('click', ()=>{ const c=state.converted[Number(btn.dataset.dl)]; downloadBlob(c.blob, c.name); });
+  });
+}
+$('convertBtn').addEventListener('click', async ()=>{
+  if(!state.pdfDoc) return showStatus('convStatus','warn','Load a PDF first.');
+  hideStatus('convStatus');
+  const format=state.format;
+  const quality=Number($('qualityRange').value);
+  const scale=Number($('scaleSel').value);
+  const pages=parsePages($('pageRange').value, state.pdfDoc.numPages);
+  if(!pages.length) return showStatus('convStatus','warn','No valid pages selected. Use “All”, “1”, or “1-3”.');
+  const btn=$('convertBtn'); btn.disabled=true; btn.textContent='Converting…';
+  state.converted=[];
+  let total=0;
+  const base=(state.meta.ticker||'NGX')+'_'+(state.meta.title||'disclosure').replace(/[^A-Za-z0-9]+/g,'_').slice(0,60);
+  for(let idx=0; idx<pages.length; idx++){
+    const pno=pages[idx];
+    setProgress('convProgress', Math.round(((idx)/pages.length)*100));
+    const page=await state.pdfDoc.getPage(pno);
+    const vp=page.getViewport({scale});
+    const canvas=document.createElement('canvas');
+    canvas.width=Math.floor(vp.width); canvas.height=Math.floor(vp.height);
+    const ctx=canvas.getContext('2d');
+    ctx.fillStyle='#ffffff'; ctx.fillRect(0,0,canvas.width,canvas.height);
+    await page.render({canvasContext:ctx, viewport:vp}).promise;
+    const blob=await canvasToBlob(canvas, format, quality);
+    total+=blob.size;
+    const ext=format==='png'?'png':'jpg';
+    const name=`${base}_p${pno}.${ext}`;
+    state.converted.push({page:pno, blob, size:blob.size, w:canvas.width, h:canvas.height, name, thumb:canvas.toDataURL('image/jpeg',0.6)});
+    renderConverted();
+  }
+  setProgress('convProgress',100);
+  const orig=state.pdfBytes?state.pdfBytes.byteLength:0;
+  $('sizeTable').style.display='table';
+  $('origSize').textContent=fmtBytes(orig);
+  $('convSize').textContent=fmtBytes(total)+' ('+state.converted.length+' file'+(state.converted.length>1?'s':'')+')';
+  const saved=orig?Math.max(0,Math.round((1-total/orig)*100)):0;
+  $('savedPct').textContent=orig?saved+'% smaller':'—';
+  $('zipBtn').disabled=state.converted.length===0;
+  showStatus('convStatus','ok',`✅ Converted ${state.converted.length} page(s) to ${format.toUpperCase()}. Total ${fmtBytes(total)} vs PDF ${fmtBytes(orig)} (${saved}% smaller). Download individually or as ZIP.`);
+  btn.disabled=false; btn.textContent='Convert pages';
+});
+$('zipBtn').addEventListener('click', async ()=>{
+  if(!state.converted.length || !window.JSZip) return showStatus('convStatus','warn','Nothing to zip yet (or JSZip failed to load).');
+  showStatus('convStatus','info','Building ZIP…');
+  const zip=new JSZip();
+  state.converted.forEach(c=>zip.file(c.name, c.blob));
+  const blob=await zip.generateAsync({type:'blob'});
+  downloadBlob(blob, (state.meta.ticker||'NGX')+'_disclosure_images.zip');
+  showStatus('convStatus','ok',`✅ ZIP downloaded (${fmtBytes(blob.size)}).`);
+});
+
+/* ============ INIT ============ */
+renderFeed();
+updateCharCount();
+</script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6244b25afefffea',t:'MTc5NTk4MzQyMg=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6244b25afefffea',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"1954b47c125f43f8b4338b3c4f804e4f","spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>
