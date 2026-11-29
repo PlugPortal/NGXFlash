@@ -41,7 +41,7 @@ HEADERS = {
 }
 
 
-def http_get(url, accept=None, retries=3):
+def http_get(url, accept=None, retries=3, meta=None):
     h = dict(HEADERS)
     if accept:
         h["Accept"] = accept
@@ -50,6 +50,8 @@ def http_get(url, accept=None, retries=3):
         try:
             req = urllib.request.Request(url, headers=h)
             with urllib.request.urlopen(req, timeout=60) as r:
+                if meta is not None:
+                    meta["status"], meta["type"] = r.status, r.headers.get("Content-Type", "")
                 return r.read()
         except Exception as e:  # noqa: BLE001
             last = e
@@ -136,8 +138,27 @@ def normalise(raw):
     return out
 
 
+def fetch_list():
+    """SharePoint answers in different JSON flavours depending on the Accept header; try each."""
+    url = LIST_API.format(top=LIST_SIZE)
+    for accept in ("application/json;odata=nometadata", "application/json;odata=verbose", "application/json"):
+        meta = {}
+        try:
+            body = http_get(url, accept=accept, meta=meta)
+        except Exception as e:  # noqa: BLE001
+            print(f"[{accept}] request failed: {e}", file=sys.stderr)
+            continue
+        text = body.decode("utf-8", "replace").lstrip("\ufeff").strip()
+        try:
+            return json.loads(text)
+        except ValueError:
+            print(f"[{accept}] HTTP {meta.get('status')} {meta.get('type')} - not JSON, "
+                  f"{len(body)} bytes, starts: {text[:200]!r}", file=sys.stderr)
+    raise SystemExit("Could not read the NGX disclosures list (see messages above).")
+
+
 def main():
-    raw = json.loads(http_get(LIST_API.format(top=LIST_SIZE)).decode("utf-8"))
+    raw = fetch_list()
     items = normalise(raw)
     if not items:
         print("No disclosures returned; leaving existing data untouched.", file=sys.stderr)
