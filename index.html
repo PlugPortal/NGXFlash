@@ -222,7 +222,7 @@ footer{border-top:1px solid var(--line);padding:22px 0 30px;color:var(--slate);f
         <button class="chip" data-cat="governance">Governance</button>
       </div>
       <div class="feed-list" id="feedList"></div>
-      <p style="font-size:12px;color:var(--slate);margin:12px 0 0">Tip: NGX PDFs block direct browser access (CORS). This app auto-tries free proxies. If a file still fails, use <b>Upload PDF</b> on the right — download it from NGX first, then drop it here.</p>
+      <p style="font-size:12px;color:var(--slate);margin:12px 0 0">The list is pulled from NGX every 30 minutes on weekdays, and the newest filings are saved with the site so they open instantly. Older filings are fetched from NGX through free proxies; if one fails, download it from NGX and use <b>Upload PDF</b> on the right.</p>
       <div class="status" id="feedStatus"></div>
     </div>
   </aside>
@@ -496,6 +496,7 @@ function renderFeed(){
     btn.addEventListener('click', ()=>{ const d = state.list[Number(btn.dataset.idx)]; selectDisclosure(d); });
   });
 }
+loadRepoData(false);
 $('searchInput').addEventListener('input', e=>{ state.query=e.target.value; renderFeed(); });
 document.querySelectorAll('#chips .chip').forEach(ch=>{
   ch.addEventListener('click', ()=>{
@@ -504,9 +505,30 @@ document.querySelectorAll('#chips .chip').forEach(ch=>{
   });
 });
 
-/* Refresh from NGX via free proxy (best-effort; falls back to curated list) */
+/* Primary source: data/disclosures.json, pulled from NGX by the GitHub Action */
+async function loadRepoData(silent){
+  try{
+    const r=await fetch('data/disclosures.json?t='+Date.now(),{cache:'no-store'});
+    if(!r.ok) throw new Error('HTTP '+r.status);
+    const j=await r.json();
+    const items=(j.items||[]).filter(d=>d&&d.url);
+    if(!items.length) throw new Error('empty');
+    state.list=items.map(d=>({company:d.company||'', ticker:d.ticker||'NGX', title:d.title||'', date:d.date||'', cat:d.cat||classify(d.title), url:d.url, local:d.local||'', isin:d.isin||''}));
+    state.dataSource='repo'; renderFeed();
+    const when=j.fetched_at?new Date(j.fetched_at).toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}):'';
+    const saved=state.list.filter(d=>d.local).length;
+    showStatus('feedStatus','ok',`✅ ${state.list.length} disclosures from NGX${when?' (updated '+when+')':''}. ${saved} newest filings open instantly; older ones are fetched from NGX.`);
+    return true;
+  }catch(e){
+    if(!silent) showStatus('feedStatus','warn','Could not read data/disclosures.json — showing the saved snapshot. (It is created by the “Fetch NGX disclosures” GitHub Action.)');
+    return false;
+  }
+}
+
+/* Refresh: re-read the repo data; if that fails, try NGX via free proxy (best-effort) */
 $('refreshBtn').addEventListener('click', async ()=>{
   const btn=$('refreshBtn'); btn.disabled=true; btn.textContent='Fetching…';
+  if(await loadRepoData(true)){ btn.disabled=false; btn.textContent='↻ Refresh'; return; }
   showStatus('feedStatus','info','Fetching latest disclosures from NGX via free proxy…');
   const target='https://ngxgroup.com/exchange/data/corporate-disclosures/';
   const proxies=[
@@ -554,7 +576,7 @@ function selectDisclosure(d){
   state.selected=d;
   $('pdfUrl').value=d.url;
   renderFeed();
-  loadPdfFromUrl(d.url, {company:d.company, ticker:d.ticker, title:d.title, date:d.date, cat:d.cat});
+  loadPdfFromUrl(d.url, {company:d.company, ticker:d.ticker, title:d.title, date:d.date, cat:d.cat, isin:d.isin||''}, d.local);
 }
 $('loadUrlBtn').addEventListener('click', ()=>{
   const url=$('pdfUrl').value.trim();
@@ -562,8 +584,9 @@ $('loadUrlBtn').addEventListener('click', ()=>{
   loadPdfFromUrl(url, {company:'(from URL)', ticker:'NGX', title:url.split('/').pop(), date:'—', cat:classify(url)});
 });
 
-async function fetchPdfBytes(url){
+async function fetchPdfBytes(url, local){
   const candidates=[
+    ...(local?[local]:[]),
     url,
     'https://api.allorigins.win/raw?url='+encodeURIComponent(url),
     'https://corsproxy.io/?url='+encodeURIComponent(url),
@@ -582,12 +605,12 @@ async function fetchPdfBytes(url){
   throw lastErr||new Error('All fetch routes failed');
 }
 
-async function loadPdfFromUrl(url, meta){
+async function loadPdfFromUrl(url, meta, local){
   hideStatus('docStatus'); setProgress('docProgress',10);
-  showStatus('docStatus','info','Fetching PDF… (trying direct + free proxies)');
+  showStatus('docStatus','info', local?'Opening saved copy…':'Fetching PDF from NGX… (trying direct + free proxies)');
   $('docPill').textContent='Loading…';
   try{
-    const buf=await fetchPdfBytes(url);
+    const buf=await fetchPdfBytes(url, local);
     await loadPdfFromBytes(buf, url, meta);
   }catch(e){
     console.error(e);
@@ -758,7 +781,7 @@ function buildTweets(){
   const ticker=(meta.ticker&&meta.ticker!=='NGX')?meta.ticker:'';
   const date=fmtDate(meta.date);
   const isinM=cleanText(raw).match(/\bNG[A-Z0-9]{9}\d\b/);
-  const isin=isinM?isinM[0]:'';
+  const isin=isinM?isinM[0]:(meta.isin||'');
   let tag=CAT_TAG[cat]||'#CorporateDisclosure';
   if(cat==='rights' && /dividend/i.test(meta.title||'')) tag='#Dividend';
   const cTag=companyTag(meta.company);

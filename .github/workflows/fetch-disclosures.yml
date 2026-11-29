@@ -1,0 +1,46 @@
+name: Fetch NGX disclosures
+
+# Pulls https://ngxgroup.com/exchange/data/corporate-disclosures/ into data/disclosures.json
+# and copies the newest PDFs into pdfs/, so the website can open them directly.
+on:
+  schedule:
+    # Every 30 min, Mon–Fri, 07:00–20:30 Lagos time (06:00–19:30 UTC)
+    - cron: "*/30 6-19 * * 1-5"
+  workflow_dispatch: {}
+  push:
+    paths:
+      - scripts/fetch_disclosures.py
+      - .github/workflows/fetch-disclosures.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-disclosures
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch disclosures
+        run: python scripts/fetch_disclosures.py
+
+      - name: Commit if changed
+        run: |
+          git add data pdfs
+          if git diff --cached --quiet; then
+            echo "Nothing new."
+            exit 0
+          fi
+          git config user.name "ngxflash-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update NGX disclosures ($(date -u +%Y-%m-%dT%H:%MZ))"
+          git push

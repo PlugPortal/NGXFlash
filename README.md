@@ -10,10 +10,26 @@ Data source: [NGX Corporate Disclosures](https://ngxgroup.com/exchange/data/corp
 
 | Feature | How it works |
 |---|---|
-| Disclosure feed | Shows recent NGX filings. **↻ Refresh** tries to pull the live list through free CORS proxies; a saved snapshot is the fallback. |
+| Disclosure feed | Newest 500 NGX filings, pulled from the NGX corporate disclosures page by a GitHub Action (see below). A saved snapshot is the fallback. |
 | Load a PDF | Click a filing, paste a doclib.ngxgroup.com link, or drag and drop a downloaded PDF. NGX blocks direct browser downloads (CORS), so the app tries free proxies. **Upload always works.** |
 | #NGXFlash post | Reads the PDF text and states what the document says: no opinion, no "take". Three versions: **Full NGXFlash**, **Compact (≤280)** and **Headline**. |
 | JPEG/PNG export | Renders each page at 1.0×–2.5×, exports JPEG (quality 0.30–0.95) or PNG, shows the size saved, and downloads single pages or a ZIP. |
+
+## Where the data comes from
+
+Documents are pulled from **[ngxgroup.com/exchange/data/corporate-disclosures](https://ngxgroup.com/exchange/data/corporate-disclosures/)**. That page loads its table from NGX's public document library on doclib.ngxgroup.com, which also gives each company's symbol and ISIN.
+
+NGX doesn't let other websites read that list or the PDFs from a visitor's browser. So a GitHub Action, `.github/workflows/fetch-disclosures.yml`, does the pulling instead:
+
+- It runs every **30 minutes, Monday to Friday, 07:00–20:30 Lagos time**. You can also run it any time from **Actions → Fetch NGX disclosures → Run workflow**.
+- It runs `scripts/fetch_disclosures.py`, which saves:
+  - `data/disclosures.json`: the newest 500 filings (company, symbol, ISIN, title, date, NGX link)
+  - `pdfs/`: copies of the newest 60 PDFs, so they open on the site straight away. Older copies are deleted automatically to keep the repo small.
+- It commits only when something has changed.
+
+The site reads `data/disclosures.json` when it opens. Filings with a saved copy open from the repo. Older ones are fetched from NGX through free proxies, and you can upload the PDF if that fails. The ISIN comes from the PDF if it is printed there, otherwise from NGX's list.
+
+You can change the counts with the `NGX_LIST_SIZE` and `NGX_PDF_KEEP` environment variables in the workflow.
 
 ## Post format (Directors' dealings)
 
