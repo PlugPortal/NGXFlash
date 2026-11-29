@@ -22,12 +22,12 @@ Documents are pulled from **[ngxgroup.com/exchange/data/corporate-disclosures](h
 NGX doesn't let other websites read that list or the PDFs from a visitor's browser. So a GitHub Action, `.github/workflows/fetch-disclosures.yml`, does the pulling instead:
 
 - It runs every **30 minutes, Monday to Friday, 07:00–20:30 Lagos time**. You can also run it any time from **Actions → Fetch NGX disclosures → Run workflow**.
-- It runs `scripts/fetch_disclosures.py`, which saves:
-  - `data/disclosures.json`: the newest 500 filings (company, symbol, ISIN, title, date, NGX link)
-  - `pdfs/`: copies of the newest 60 PDFs, so they open on the site straight away. Older copies are deleted automatically to keep the repo small.
-- It commits only when something has changed.
+- It runs `scripts/fetch_disclosures.py`, which:
+  - saves `data/disclosures.json`, the newest 500 filings (company, symbol, ISIN, title, date, NGX link), and commits it to the repo only when the list changes
+  - downloads the newest 60 PDFs into `pdfs/`. These are **not committed**, because PDFs would grow the repo by tens of MB a day. They're kept in the Actions cache and published with the website, and older copies are deleted automatically.
+- On `main`, it then publishes the site (`index.html` + `data/` + `pdfs/`) to **GitHub Pages**.
 
-The site reads `data/disclosures.json` when it opens. Filings with a saved copy open from the repo. Older ones are fetched from NGX through free proxies, and you can upload the PDF if that fails. The ISIN comes from the PDF if it is printed there, otherwise from NGX's list.
+The site reads `data/disclosures.json` when it opens. Filings with a saved copy open straight from the site. Older ones are fetched from NGX through free proxies, and you can upload the PDF if that fails. The ISIN comes from the PDF if it is printed there, otherwise from NGX's list.
 
 You can change the counts with the `NGX_LIST_SIZE` and `NGX_PDF_KEEP` environment variables in the workflow.
 
@@ -61,13 +61,21 @@ Other filings (rights issue, buyback, suspension, board meeting, other disclosur
 
 The **Full** post can run past 280 characters. That needs X Premium (long posts), the same as the sample. **Compact** fits a free X account.
 
-## Deploy free
+## Deploy free (GitHub Pages)
 
-The whole site is one `index.html` file.
+One-time setup: in the repo, go to **Settings → Pages → Build and deployment → Source** and choose **GitHub Actions**. Then open **Actions → Fetch NGX disclosures → Run workflow** once. The site goes live at **https://plugportal.github.io/NGXFlash/** and refreshes with every run.
 
-- **GitHub Pages:** go to repo **Settings → Pages → Deploy from branch → `main` / (root)**. The site goes live at `https://plugportal.github.io/NGXFlash/` (or similar).
-- **Netlify Drop:** drag `index.html` onto app.netlify.com/drop.
-- **Vercel / Cloudflare Pages:** import the repo, with no build command and the root as output.
+Netlify, Vercel or Cloudflare Pages can host `index.html` and `data/` from the repo too. Those hosts won't have the saved PDFs, though, so every filing would load through the free proxies.
+
+## Directors' dealings parsing (tested on real NGX filings)
+
+The generator reads the standard NGX notification form:
+- **BUY/SELL** comes from "Nature of the transaction".
+- **Who** is the stated Position/status, e.g. Group Managing Director, Substantial Shareholder or Related Party.
+- **Quantity and price** come from the **Aggregate information** block, so filings that list many separate trades give the total. If there's no aggregate block, the first "N shares at ₦X per share" line is used.
+- Numbers that PDF text splits apart (e.g. `N1 1. 60`) are joined back together (`₦11.60`).
+
+Scanned (image-only) filings have no text to read, so their figures are left out with a warning.
 
 ## Limitations
 

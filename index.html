@@ -735,38 +735,59 @@ function companyTag(name){
 const num=(s)=>Number(String(s).replace(/[,\s₦N]/g,''));
 const naira=(n,dp)=>'₦'+n.toLocaleString('en-US',{minimumFractionDigits:dp,maximumFractionDigits:dp});
 
-/* Parse a Directors' / Insider dealing notification */
+/* Parse a Directors' / Insider dealing notification (NGX standard form) */
+function squeezeNumbers(t){
+  // PDF.js often splits numbers: "N1 1. 60" -> "N11.60", "2 , 000,000" -> "2,000,000", "N 6.7 0" -> "N6.70"
+  const tok=cleanText(t).split(' ');
+  const out=[];
+  for(const b of tok){
+    const a=out.length?out[out.length-1]:'';
+    const aNum=/[\d.,]$/.test(a), bNum=/^[\d.,]/.test(b);
+    const aRun=(a.match(/[\d]+$/)||[''])[0], bRun=(b.match(/^[\d]+/)||[''])[0];
+    if(/^(?:₦|N|NGN)$/.test(a) && bNum){ out[out.length-1]=a+b; continue; }
+    if(aNum && bNum && (/[.,]$/.test(a) || /^[.,]/.test(b) || aRun.length===1 || bRun.length===1)){ out[out.length-1]=a+b; continue; }
+    out.push(b);
+  }
+  return out.join(' ').replace(/\bs hares\b/gi,'shares');
+}
 function parseDealing(raw){
-  const t=cleanText(raw);
-  const out={side:'',actor:'',qty:null,price:null,total:null};
-  // Side
-  if(/\b(purchase[d]?|buy|bought|acquisition|acquired)\b/i.test(t)) out.side='BUY';
-  if(/\b(sale|sold|sell|disposal|disposed)\b/i.test(t) && !/\b(purchase[d]?|buy|bought|acquisition)\b/i.test(t)) out.side='SELL';
-  const nat=t.match(/nature of (?:the )?transaction[^A-Za-z]{0,20}([A-Za-z ]{3,30})/i);
-  if(nat){ if(/purchas|buy|acqui/i.test(nat[1])) out.side='BUY'; else if(/sal|sell|dispos/i.test(nat[1])) out.side='SELL'; }
-  // Actor
-  if(/substantial shareholder/i.test(t)) out.actor='Substantial Shareholder';
-  else if(/person closely associated|\bPCA\b/i.test(t)) out.actor='Person Closely Associated';
+  const t=squeezeNumbers(raw);
+  const out={side:'',actor:'',qty:null,price:null,total:null,totalComputed:false};
+  const money='(?:₦|NGN|N)\\s?(\\d[\\d,]*(?:\\.\\d+)?)';
+  // Side: first "Nature of (the) transaction" whose value says buy/sell
+  const natRe=/[Nn]ature of (?:the )?[Tt]ransaction\S*\s+(.{0,40})/g; let m;
+  while((m=natRe.exec(t))){ const v=m[1];
+    if(/purchas|\bbuy|acqui/i.test(v)){ out.side='BUY'; break; }
+    if(/\bsal|\bsell|\bsold|dispos/i.test(v)){ out.side='SELL'; break; } }
+  if(!out.side){
+    const b=/\b(purchased?|bought|buy|acquisition|acquired)\b/i.test(t), s=/\b(sale|sold|sell|disposal|disposed)\b/i.test(t);
+    out.side=b&&!s?'BUY':(s&&!b?'SELL':'');
+  }
+  // Actor: the stated Position/status
+  const pos=t.match(/Position\s*\/\s*status\s+(.{3,80}?)\s+(?:b\)|\d\.|Initial|Amendment|3\b)/i);
+  let p=pos?pos[1].replace(/\s*\(.*?\)\s*/g,' ').replace(/\bRELAT\s+ED\b/gi,'Related').replace(/[^A-Za-z &\-\/]/g,'').replace(/\s+/g,' ').trim():'';
+  if(/substantial/i.test(p)||(!p&&/substantial shareholder/i.test(t))) out.actor='Substantial Shareholder';
+  else if(/closely associated|\bPCA\b/i.test(p)) out.actor='Person Closely Associated';
+  else if(p && p.length<=45) out.actor=p.replace(/\b\w+/g,w=>/^(SME|CEO|CFO|COO|GMD|MD|ED|HR|ICT|IT|PCA)$/.test(w)?w:(/^(of|and|the|for)$/i.test(w)?w.toLowerCase():w[0].toUpperCase()+w.slice(1).toLowerCase()));
   else if(/\bdirector\b/i.test(t)) out.actor='Director';
-  else if(/insider/i.test(t)) out.actor='Insider';
-  // Quantity
-  const qRes=[
-    /aggregated?\s+volume[^0-9]{0,40}([\d,]{3,})/i,
-    /volume\(?s?\)?[^0-9]{0,40}([\d,]{3,})/i,
-    /([\d,]{4,})\s*(?:ordinary\s+)?(?:shares|units)/i,
-  ];
-  for(const re of qRes){ const m=t.match(re); if(m){ const v=num(m[1]); if(v>0){ out.qty=v; break; } } }
-  // Price
-  const pRes=[
-    /(?:aggregated?\s+)?price[^0-9₦]{0,40}(?:₦|N|NGN)\s?([\d,]+(?:\.\d+)?)/i,
-    /(?:₦|NGN|N)\s?([\d,]+\.\d{1,4})\s*(?:per\s+(?:share|unit))/i,
-    /price\(?s?\)?[^0-9]{0,30}([\d,]+\.\d{1,4})/i,
-  ];
-  for(const re of pRes){ const m=t.match(re); if(m){ const v=num(m[1]); if(v>0){ out.price=v; break; } } }
-  // Total (only if stated; otherwise computed)
-  const tot=t.match(/(?:total\s+(?:value|amount|consideration)|value\s+of\s+(?:the\s+)?transaction)[^0-9₦]{0,30}(?:₦|N|NGN)?\s?([\d,]+(?:\.\d+)?)/i);
+  else out.actor='Insider';
+  // Aggregate block first (most filings list several trades, then the total)
+  const agg=(t.match(/[Aa]ggregat\w*\s+[Ii]nformation([\s\S]{0,220})/)||[])[1]||'';
+  let q=agg.match(/[Vv]olume[^0-9]{0,30}(\d[\d,]{2,})/);
+  if(q) out.qty=num(q[1]);
+  let pr=agg.match(new RegExp('[Pp]rice[^0-9₦]{0,40}?'+money)) || agg.match(new RegExp(money+'(?!\\d)'));
+  if(pr){ const v=num(pr[1]); if(v>0 && v<1e6) out.price=v; }
+  // Fallbacks: first "<qty> shares at N<price> per share"
+  if(!out.qty || !out.price){
+    const line=t.match(new RegExp('(\\d[\\d,]{2,})\\s*(?:ordinary\\s+)?(?:shares|units)\\s+at\\s+(?:an?\\s+average\\s+(?:price\\s+)?of\\s+)?'+money,'i'));
+    if(line){ if(!out.qty) out.qty=num(line[1]); if(!out.price) out.price=num(line[2]); }
+  }
+  if(!out.qty){ const v=t.match(/[Vv]olume\(?s?\)?[^0-9]{0,30}(\d[\d,]{2,})/); if(v) out.qty=num(v[1]); }
+  if(!out.price){ const v=t.match(new RegExp(money+'\\s*per\\s+(?:share|unit)','i')); if(v) out.price=num(v[1]); }
+  if(out.qty!=null && !(out.qty>0)) out.qty=null;
+  if(out.price!=null && !(out.price>0)) out.price=null;
+  const tot=t.match(new RegExp('(?:[Tt]otal\\s+(?:[Vv]alue|[Aa]mount|[Cc]onsideration)|[Vv]alue\\s+of\\s+(?:the\\s+)?[Tt]ransaction)[^0-9₦]{0,30}'+money));
   if(tot){ const v=num(tot[1]); if(v>0) out.total=v; }
-  out.totalComputed=false;
   if(!out.total && out.qty && out.price){ out.total=Math.round(out.qty*out.price*100)/100; out.totalComputed=true; }
   return out;
 }
@@ -780,7 +801,7 @@ function buildTweets(){
   const coName=titleCase(meta.company||'Company');
   const ticker=(meta.ticker&&meta.ticker!=='NGX')?meta.ticker:'';
   const date=fmtDate(meta.date);
-  const isinM=cleanText(raw).match(/\bNG[A-Z0-9]{9}\d\b/);
+  const isinM=cleanText(raw).match(/\bNG[A-Z0-9]{9}\d\b/) || cleanText(raw).replace(/(NG[A-Z0-9 ]{10,16})/g,m=>m.replace(/ /g,'')).match(/\bNG[A-Z0-9]{9}\d\b/);
   const isin=isinM?isinM[0]:(meta.isin||'');
   let tag=CAT_TAG[cat]||'#CorporateDisclosure';
   if(cat==='rights' && /dividend/i.test(meta.title||'')) tag='#Dividend';

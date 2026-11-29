@@ -7,7 +7,9 @@ Source: the list behind https://ngxgroup.com/exchange/data/corporate-disclosures
 Writes:
   data/disclosures.json      newest-first list the website reads
   pdfs/<file>.pdf            copies of the most recent filings, so the site can open
-                             them without CORS proxies (older copies are pruned)
+                             them without CORS proxies (older copies are pruned).
+                             pdfs/ is NOT committed (it would bloat git history); the
+                             workflow caches it and publishes it with the GitHub Pages site.
 
 Standard library only, so the GitHub Action needs no installs.
 """
@@ -85,17 +87,25 @@ def pretty_date(iso):
     return f"{d.strftime('%B')} {n}{suf} {d.year}"
 
 
+def tidy(t):
+    t = re.sub(r"\s+", " ", t).strip()
+    t = re.sub(r"DIRECTORSDEALINGS?", "DIRECTORS DEALINGS", t, flags=re.I)
+    t = re.sub(r"\b(PLC|LIMITED|LTD)\s*-\s*", r"\1 - ", t)
+    t = re.sub(r"\b(PLC|LIMITED|LTD) (?!- )(?=[A-Z])", r"\1 - ", t)
+    return t
+
+
 def title_from(url, desc, company):
     """Use the link text if SharePoint gives it, else rebuild a title from the file name."""
     if desc and desc.strip() and desc.strip() != url and not desc.lower().startswith("http"):
-        return re.sub(r"\s+", " ", desc).strip()
+        return tidy(desc)
     name = urllib.parse.unquote(url.rsplit("/", 1)[-1])
     name = re.sub(r"\.pdf$", "", name, flags=re.I)
     name = re.sub(r"^\d+_", "", name)
     name = re.sub(r"_?CORPORATE_ACTIONS?_[A-Z]+_\d{4}$", "", name, flags=re.I)
     name = re.sub(r"[_]+", " ", name).strip()
     name = re.sub(r"^(.+?)\s*-\s*\1\b", r"\1", name, flags=re.I)  # "OANDO PLC-OANDO PLC - X" -> "OANDO PLC - X"
-    return name.upper() or (company or "DISCLOSURE")
+    return tidy(name.upper() or (company or "DISCLOSURE"))
 
 
 def safe_name(url):
@@ -141,7 +151,7 @@ def normalise(raw):
 def fetch_list():
     """SharePoint answers in different JSON flavours depending on the Accept header; try each."""
     url = LIST_API.format(top=LIST_SIZE)
-    for accept in ("application/json;odata=nometadata", "application/json;odata=verbose", "application/json"):
+    for accept in ("application/json;odata=verbose", "application/json;odata=nometadata", "application/json"):
         meta = {}
         try:
             body = http_get(url, accept=accept, meta=meta)
