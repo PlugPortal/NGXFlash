@@ -1,0 +1,91 @@
+name: Fetch NGX disclosures
+
+# Pulls https://ngxgroup.com/exchange/data/corporate-disclosures/ :
+#   - data/disclosures.json  -> committed to the repo (small list, commits only when it changes)
+#   - pdfs/                  -> newest PDFs, kept in the Actions cache and published with the
+#                               GitHub Pages site (never committed, so the repo stays small)
+on:
+  schedule:
+    # Every 30 min, Mon–Fri, 07:00–20:30 Lagos time (06:00–19:30 UTC)
+    - cron: "*/30 6-19 * * 1-5"
+  workflow_dispatch: {}
+  push:
+    paths:
+      - index.html
+      - scripts/fetch_disclosures.py
+      - .github/workflows/fetch-disclosures.yml
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: fetch-disclosures-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Restore saved PDFs
+        uses: actions/cache/restore@v4
+        with:
+          path: pdfs
+          key: ngx-pdfs-${{ github.run_id }}
+          restore-keys: ngx-pdfs-
+
+      - name: Fetch disclosures
+        run: python scripts/fetch_disclosures.py
+
+      - name: Save PDFs for next run
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: pdfs
+          key: ngx-pdfs-${{ github.run_id }}
+
+      - name: Commit list if changed
+        run: |
+          git add data
+          if git diff --cached --quiet; then
+            echo "List unchanged."
+            exit 0
+          fi
+          git config user.name "ngxflash-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update NGX disclosures ($(date -u +%Y-%m-%dT%H:%MZ))"
+          git pull --rebase --quiet origin "${GITHUB_REF_NAME}" || true
+          git push
+
+      - name: Build site
+        run: |
+          mkdir -p _site
+          cp index.html _site/
+          cp -r data pdfs _site/
+          touch _site/.nojekyll
+          echo "Site: $(ls _site/pdfs | wc -l) PDFs, $(du -sh _site | cut -f1)"
+
+      - name: Upload site
+        if: github.ref == 'refs/heads/main'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: fetch
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
