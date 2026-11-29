@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>NGX TweetLens — CFA-Style Disclosure Summarizer + PDF to JPEG/PNG</title>
-<meta name="description" content="Free tool: fetch NGX corporate disclosures, summarize in a single CFA-style tweet (≤280 chars), and save the document as compressed JPEG/PNG. Runs 100% in your browser — no signup, no server cost.">
+<title>#NGXFlash — NGX Disclosure Flash Posts + PDF to JPEG/PNG</title>
+<meta name="description" content="#NGXFlash: free tool that turns NGX corporate disclosures into fact-only flash posts for X and saves the document as compressed JPEG/PNG. Runs 100% in your browser — no signup, no server cost.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📈</text></svg>">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
@@ -165,7 +165,7 @@ footer{border-top:1px solid var(--line);padding:22px 0 30px;color:var(--slate);f
 <body>
 <nav>
   <div class="container nav-inner">
-    <div class="logo"><div class="logo-mark">📈</div><div>NGX TweetLens<small>CFA-style disclosure tool</small></div></div>
+    <div class="logo"><div class="logo-mark">⚡</div><div>#NGXFlash<small>NGX disclosure flash posts</small></div></div>
     <div class="nav-links">
       <a href="#workspace">Live feed</a><a href="#summarizer">Tweet</a><a href="#converter">JPEG / PNG</a><a href="#deploy">Deploy free</a>
       <span class="badge free">100% FREE • No signup</span>
@@ -176,11 +176,11 @@ footer{border-top:1px solid var(--line);padding:22px 0 30px;color:var(--slate);f
 <header class="hero">
   <div class="container hero-grid">
     <div>
-      <h1>Turn any NGX disclosure into a CFA-style tweet — and a tiny JPEG/PNG copy.</h1>
-      <p>Pick a filing from the Nigerian Exchange corporate disclosures feed, get a sharp ≤280-character summary written like a CFA holder (facts + figures + implication), then export every page as compressed JPEG/PNG for WhatsApp, X, or archiving.</p>
+      <h1>⚡ #NGXFlash — turn any NGX disclosure into a fact-only flash post, plus a tiny JPEG/PNG copy.</h1>
+      <p>Pick a filing from the Nigerian Exchange corporate disclosures feed, get a post that states exactly what the document says — who, what, how many, at what price, total value — with no opinion added, then export every page as compressed JPEG/PNG for WhatsApp, X, or archiving.</p>
       <div class="stats">
         <div class="stat"><b>500+</b><span>NGX disclosures</span></div>
-        <div class="stat"><b>≤280</b><span>chars per tweet</span></div>
+        <div class="stat"><b>3</b><span>post formats</span></div>
         <div class="stat"><b>~70–90%</b><span>smaller files*</span></div>
       </div>
       <p style="font-size:12px;color:#A7F3D0;margin-top:8px">*JPEG at quality 0.7 &amp; scale 1.5× vs. original PDF. PNG keeps text sharp but is larger.</p>
@@ -189,7 +189,7 @@ footer{border-top:1px solid var(--line);padding:22px 0 30px;color:var(--slate);f
       <h3>How it works</h3>
       <ol class="steps">
         <li><b>1. Pick</b> a disclosure from the live feed (or paste a PDF link / upload).</li>
-        <li><b>2. Summarize</b> — the app extracts text, finds key figures, and drafts 3 CFA-style tweets.</li>
+        <li><b>2. Summarize</b> — the app extracts text, finds key figures, and drafts the #NGXFlash post (Full, Compact ≤280, Headline).</li>
         <li><b>3. Export</b> — convert pages to JPEG/PNG, compare sizes, download single files or a ZIP.</li>
       </ol>
       <div class="btn-row" style="margin-top:12px">
@@ -269,36 +269,36 @@ footer{border-top:1px solid var(--line);padding:22px 0 30px;color:var(--slate);f
   <aside style="display:flex;flex-direction:column;gap:18px">
     <section class="card" id="summarizer" aria-label="Tweet summarizer">
       <div class="card-head">
-        <div><h2>✍️ CFA-Style Tweet</h2><p>One tweet • facts + figures + implication</p></div>
-        <span class="pill amber">≤280 chars</span>
+        <div><h2>⚡ #NGXFlash Post</h2><p>Facts only • what the document says</p></div>
+        <span class="pill amber">Fact-only</span>
       </div>
       <div class="card-body">
         <div class="tweet-card">
           <div class="tweet-head">
-            <div class="avatar">₦</div>
-            <div><b>NGX Analyst</b> <span>@YourHandle · CFA</span><div style="font-size:12px;color:var(--slate)">Preview — edit below before posting</div></div>
+            <div class="avatar">⚡</div>
+            <div><b>NGXFlash</b> <span>@NGXFlash</span><div style="font-size:12px;color:var(--slate)">Preview — edit below before posting</div></div>
           </div>
-          <div class="tweet-text" id="tweetPreview">Load a disclosure, then click “Generate CFA tweet”.</div>
+          <div class="tweet-text" id="tweetPreview">Load a disclosure, then click “Generate post”.</div>
           <div class="tweet-actions"><span>💬 0</span><span>🔁 0</span><span>❤️ 0</span><span>📊 0</span></div>
         </div>
 
         <div class="variant-tabs" id="variantTabs">
-          <button data-v="0" class="active">1 • Professional CFA</button>
-          <button data-v="1">2 • Data-heavy</button>
-          <button data-v="2">3 • Concise</button>
+          <button data-v="0" class="active">1 • Full NGXFlash</button>
+          <button data-v="1">2 • Compact (≤280)</button>
+          <button data-v="2">3 • Headline</button>
         </div>
 
-        <label class="lbl" for="tweetEdit">Edit tweet (live preview above)</label>
-        <textarea id="tweetEdit" placeholder="Your tweet will appear here…"></textarea>
+        <label class="lbl" for="tweetEdit">Edit post (live preview above)</label>
+        <textarea id="tweetEdit" placeholder="Your #NGXFlash post will appear here…"></textarea>
         <div class="char-row"><span id="charLabel">0 / 280</span><span class="char-ring" id="charRing">280 left</span></div>
 
         <div class="btn-row" style="margin-top:12px">
-          <button class="btn primary" id="genBtn">✨ Generate CFA tweet</button>
+          <button class="btn primary" id="genBtn">⚡ Generate post</button>
           <button class="btn" id="copyBtn">📋 Copy</button>
           <button class="btn dark" id="postBtn">Post to X ↗</button>
         </div>
         <div class="status" id="tweetStatus"></div>
-        <p style="font-size:12px;color:var(--slate);margin:10px 0 0">CFA style = objective, no hype, always cites source &amp; date. <b>Always verify numbers against the PDF before posting.</b> This is not investment advice.</p>
+        <p style="font-size:12px;color:var(--slate);margin:10px 0 0">Facts only — no opinion or analysis. <b>Full</b> may exceed 280 characters (needs X Premium / long post); <b>Compact</b> fits free X. <b>Always verify numbers against the PDF before posting.</b> Not investment advice.</p>
       </div>
     </section>
 
@@ -352,12 +352,12 @@ footer{border-top:1px solid var(--line);padding:22px 0 30px;color:var(--slate);f
 </main>
 
 <section class="container section">
-  <h2>What “CFA-style” means here</h2>
-  <p class="lead">A CFA holder writes like an analyst, not a promoter: lead with the corporate action, quantify what matters, state the implication, and cite the source. Every generated tweet follows that structure.</p>
+  <h2>The #NGXFlash format</h2>
+  <p class="lead">Every post states what happened in the document — nothing more. No opinion, no “take”, no price targets.</p>
   <div class="grid-3">
-    <div class="card feature"><h3>🎯 Structure</h3><p><b>$TICKER | Company — Action.</b> Key figures. <b>CFA take:</b> implication / what to watch. Source + date. Hashtags last.</p></div>
-    <div class="card feature"><h3>🔢 Figures first</h3><p>The summarizer hunts for ₦ amounts, %, share counts, dates, and financial keywords (revenue, profit, dividend, rights, buyback…) and surfaces them in the tweet.</p></div>
-    <div class="card feature"><h3>⚖️ No hype</h3><p>No “moon”, “buy now”, or price targets. If the filing is a suspension or insider dealing, the tweet says so plainly and tells readers to verify.</p></div>
+    <div class="card feature"><h3>🏷️ Header</h3><p>Filing hashtag (e.g. <b>#DirectorsDealing</b>) and <b>BUY</b> / <b>SELL</b> where it applies, then a block with <b>Company $TICKER</b>, date, <b>NGX</b> and <b>ISIN</b> (only if it is in the PDF).</p></div>
+    <div class="card feature"><h3>🔢 What happened</h3><p>One line saying who did what, e.g. “Substantial Shareholder buys 3778018 units at ₦6.71 per share”, then <b>Purchased / Sold</b>, <b>Price</b> and <b>Total Value</b> lines pulled from the filing.</p></div>
+    <div class="card feature"><h3>#️⃣ Hashtags last</h3><p>Filing tag + <b>#NGX</b> + company tag + <b>#MarketDisclosure #NigeriaEquities</b>. If a figure is missing from the PDF it is left out — never guessed.</p></div>
   </div>
 </section>
 
@@ -371,17 +371,17 @@ footer{border-top:1px solid var(--line);padding:22px 0 30px;color:var(--slate);f
         <li>Download / copy this <b>index.html</b> file.</li>
         <li>Go to <b>app.netlify.com/drop</b> (free account).</li>
         <li>Drag the file (or a folder containing it) onto the page.</li>
-        <li>You get a live URL like <b>ngx-tweetlens.netlify.app</b> instantly.</li>
+        <li>You get a live URL like <b>ngxflash.netlify.app</b> instantly.</li>
       </ol>
       <p style="margin-top:10px">Best if you want it live <i>now</i> with zero code.</p>
     </div>
     <div class="card feature">
       <h3>🐙 GitHub Pages (free forever)</h3>
       <ol class="deploy-steps">
-        <li>Create a free GitHub account → <b>New repository</b> (e.g. <b>ngx-tweetlens</b>).</li>
+        <li>Create a free GitHub account → <b>New repository</b> (e.g. <b>ngxflash</b>).</li>
         <li>Upload <b>index.html</b> to the repo root.</li>
         <li><b>Settings → Pages → Source: Deploy from branch → main / (root)</b>.</li>
-        <li>Live at <b>https://&lt;you&gt;.github.io/ngx-tweetlens/</b> in ~1 minute.</li>
+        <li>Live at <b>https://&lt;you&gt;.github.io/ngxflash/</b> in ~1 minute.</li>
       </ol>
       <p style="margin-top:10px">Best if you want version history &amp; a shareable link.</p>
     </div>
@@ -406,18 +406,27 @@ footer{border-top:1px solid var(--line);padding:22px 0 30px;color:var(--slate);f
 </section>
 
 <section class="container section">
-  <h2>Example tweets (from real NGX filings in the feed)</h2>
-  <div class="grid-3">
-    <div class="card feature"><h3>$OANDO — Rights Issue</h3><p>“$OANDO | Oando Plc: Rights Issue announced (NGX, 27 Nov 2026). CFA take: watch dilution vs. growth funding — ratio, price &amp; take-up will drive valuation. 📄 NGX Corporate Disclosures #NGX”</p></div>
-    <div class="card feature"><h3>$AIRTELAFRI — Buyback</h3><p>“$AIRTELAFRI | Airtel Africa launches share buyback programme (NGX, 27 Nov). CFA take: signals cash-return discipline; monitor execution pace &amp; EPS accretion. 📄 NGX #NGX”</p></div>
-    <div class="card feature"><h3>⚠️ Suspension</h3><p>“⚠️ Trading suspension: Coronation Insurance Plc (NGX, 27 Nov). CFA take: compliance flag — await clarification before valuation. Do not trade on rumour. 📄 NGX filing #NGX”</p></div>
-  </div>
+  <h2>Example #NGXFlash post</h2>
+  <div class="card feature" style="max-width:560px"><h3>#DirectorsDealing — Abbey Bank Plc</h3><pre style="white-space:pre-wrap;font-family:inherit;font-size:14px;margin:0">#DirectorsDealing
+BUY
+
+Abbey Bank Plc $ABBEYBANK |
+25 Nov 2026 |
+NGX |
+ISIN: NGABBEY00001 |
+
+Substantial Shareholder buys 3778018 units at ₦6.71 per share
+
+Purchased: 3778018 ordinary shares
+Price: ₦6.71 per share
+Total Value: ₦25,350,500.78
+#DirectorsDealing #NGX #AbbeyBank #MarketDisclosure #NigeriaEquities</pre></div>
   <div class="disclaimer" style="margin-top:16px"><b>Disclaimer:</b> Summaries are auto-generated from filing text and must be verified against the original PDF on ngxgroup.com before sharing or trading. This tool is for information/education only and is not investment advice. NGX and company names are trademarks of their owners; this is an independent tool, not affiliated with Nigerian Exchange Group.</div>
 </section>
 
 <footer>
   <div class="container" style="display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap">
-    <div><b>NGX TweetLens</b> — Free, browser-based. Data: <a href="https://ngxgroup.com/exchange/data/corporate-disclosures/" target="_blank" rel="noopener">NGX Corporate Disclosures</a></div>
+    <div><b>#NGXFlash</b> — Free, browser-based. Data: <a href="https://ngxgroup.com/exchange/data/corporate-disclosures/" target="_blank" rel="noopener">NGX Corporate Disclosures</a></div>
     <div>Built with PDF.js + JSZip • No tracking • Works offline after first load (except NGX fetch)</div>
   </div>
 </footer>
@@ -661,72 +670,137 @@ async function handleFile(file){
   await loadPdfFromBytes(buf, '', {company:name||'Uploaded file', ticker:'NGX', title:file.name, date:new Date().toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'}), cat:classify(file.name)});
 }
 
-/* ============ CFA SUMMARIZER ============ */
+/* ============ #NGXFLASH POST GENERATOR (facts only) ============ */
 function cleanText(t){
-  return (t||'').replace(/\s+/g,' ').replace(/--- Page \d+ ---/g,' ').replace(/NGX|Nigerian Exchange Group/gi,' ').trim();
+  return (t||'').replace(/--- Page \d+ ---/g,' ').replace(/\s+/g,' ').trim();
 }
 function splitSentences(t){
-  return cleanText(t).split(/(?<=[.!?])\s+(?=[A-Z0-9₦$])/).map(s=>s.trim()).filter(s=>s.length>40 && s.length<400);
-}
-function extractFigures(t){
-  const src=cleanText(t);
-  const figs=[];
-  const patterns=[
-    /₦\s?[\d,]+(?:\.\d+)?\s?(?:billion|million|trillion|bn|m)?/gi,
-    /\b\d+(?:\.\d+)?\s?%/g,
-    /\b\d{1,3}(?:,\d{3})+(?:\.\d+)?\s?(?:shares|units)/gi,
-    /\b(?:NGN|N)\s?[\d,]+(?:\.\d+)?/g,
-  ];
-  patterns.forEach(re=>{ let m; while((m=re.exec(src))!==null && figs.length<12){ const v=m[0].trim(); if(v && !figs.includes(v)) figs.push(v); } });
-  return figs.slice(0,4);
+  return cleanText(t).split(/(?<=[.!?])\s+(?=[A-Z0-9₦$])/).map(s=>s.trim()).filter(s=>s.length>40 && s.length<300);
 }
 function scoreSentence(s){
   const t=s.toLowerCase(); let score=0;
-  const kw=['revenue','profit','loss','dividend','rights','buyback','suspension','earnings','board','director','share','capital','issue','announce','approve','resign','appoint','brand','transaction','dealing','meeting','results','growth','decline','increase','decrease','billion','million','%','₦'];
-  kw.forEach(k=>{ if(t.includes(k)) score+=2; });
+  ['dividend','rights','buyback','suspension','board','director','shares','capital','issue','approve','resign','appoint','brand','transaction','meeting','results','₦','%'].forEach(k=>{ if(t.includes(k)) score+=2; });
   if(/\d/.test(s)) score+=2;
-  if(s.length>=80 && s.length<=240) score+=1;
-  if(t.includes('we are pleased')||t.includes('hereby')) score+=1;
+  if(/hereby|pleased to (announce|inform)|wishes to (announce|inform)|notif/i.test(s)) score+=2;
   return score;
 }
-function topSentences(t, n=2){
-  const sents=splitSentences(t).map(s=>({s,sc:scoreSentence(s)})).sort((a,b)=>b.sc-a.sc).slice(0,n).map(x=>x.s);
-  return sents;
+function topSentence(t){
+  const s=splitSentences(t).map(s=>({s,sc:scoreSentence(s)})).sort((a,b)=>b.sc-a.sc)[0];
+  return s?s.s:'';
 }
-function shortDate(d){
-  if(!d||d==='—') return 'NGX';
-  return d.replace(/(\d+)(st|nd|rd|th)/,'$1').replace('November','Nov').replace('December','Dec');
+const MONTHS=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+function fmtDate(d){
+  if(!d||d==='—') return '';
+  const m=String(d).match(/(\d{1,2})(?:st|nd|rd|th)?\s+([A-Za-z]+)\,?\s+(\d{4})/) || null;
+  if(m){ const mi=MONTHS.findIndex(x=>m[2].toLowerCase().startsWith(x.toLowerCase())); if(mi>=0) return `${Number(m[1])} ${MONTHS[mi]} ${m[3]}`; }
+  const m2=String(d).match(/([A-Za-z]+)\s+(\d{1,2})(?:st|nd|rd|th)?\,?\s+(\d{4})/);
+  if(m2){ const mi=MONTHS.findIndex(x=>m2[1].toLowerCase().startsWith(x.toLowerCase())); if(mi>=0) return `${Number(m2[2])} ${MONTHS[mi]} ${m2[3]}`; }
+  const m3=String(d).match(/(\d{1,2})[\/\-.](\d{1,2})[\/\-.](\d{4})/);
+  if(m3){ const mi=Number(m3[2])-1; if(mi>=0&&mi<12) return `${Number(m3[1])} ${MONTHS[mi]} ${m3[3]}`; }
+  return String(d);
 }
+function titleCase(s){
+  return String(s||'').split(/\s+/).filter(Boolean).map(w=>{
+    if(/^plc$/i.test(w)) return 'Plc';
+    if(/^[A-Z0-9&]{2,3}$/.test(w) && !/^(AND|OF|THE|FOR)$/.test(w)) return w; // keep acronyms like VFD, UBA
+    return w.charAt(0).toUpperCase()+w.slice(1).toLowerCase();
+  }).join(' ');
+}
+function companyTag(name){
+  return '#'+String(name||'').replace(/\b(plc|limited|ltd|group|holdings?|nigeria)\b/gi,'').replace(/[^A-Za-z0-9 ]/g,'').split(/\s+/).filter(Boolean).map(w=>/^[A-Z0-9]{2,3}$/.test(w)?w:w[0].toUpperCase()+w.slice(1).toLowerCase()).join('');
+}
+const num=(s)=>Number(String(s).replace(/[,\s₦N]/g,''));
+const naira=(n,dp)=>'₦'+n.toLocaleString('en-US',{minimumFractionDigits:dp,maximumFractionDigits:dp});
+
+/* Parse a Directors' / Insider dealing notification */
+function parseDealing(raw){
+  const t=cleanText(raw);
+  const out={side:'',actor:'',qty:null,price:null,total:null};
+  // Side
+  if(/\b(purchase[d]?|buy|bought|acquisition|acquired)\b/i.test(t)) out.side='BUY';
+  if(/\b(sale|sold|sell|disposal|disposed)\b/i.test(t) && !/\b(purchase[d]?|buy|bought|acquisition)\b/i.test(t)) out.side='SELL';
+  const nat=t.match(/nature of (?:the )?transaction[^A-Za-z]{0,20}([A-Za-z ]{3,30})/i);
+  if(nat){ if(/purchas|buy|acqui/i.test(nat[1])) out.side='BUY'; else if(/sal|sell|dispos/i.test(nat[1])) out.side='SELL'; }
+  // Actor
+  if(/substantial shareholder/i.test(t)) out.actor='Substantial Shareholder';
+  else if(/person closely associated|\bPCA\b/i.test(t)) out.actor='Person Closely Associated';
+  else if(/\bdirector\b/i.test(t)) out.actor='Director';
+  else if(/insider/i.test(t)) out.actor='Insider';
+  // Quantity
+  const qRes=[
+    /aggregated?\s+volume[^0-9]{0,40}([\d,]{3,})/i,
+    /volume\(?s?\)?[^0-9]{0,40}([\d,]{3,})/i,
+    /([\d,]{4,})\s*(?:ordinary\s+)?(?:shares|units)/i,
+  ];
+  for(const re of qRes){ const m=t.match(re); if(m){ const v=num(m[1]); if(v>0){ out.qty=v; break; } } }
+  // Price
+  const pRes=[
+    /(?:aggregated?\s+)?price[^0-9₦]{0,40}(?:₦|N|NGN)\s?([\d,]+(?:\.\d+)?)/i,
+    /(?:₦|NGN|N)\s?([\d,]+\.\d{1,4})\s*(?:per\s+(?:share|unit))/i,
+    /price\(?s?\)?[^0-9]{0,30}([\d,]+\.\d{1,4})/i,
+  ];
+  for(const re of pRes){ const m=t.match(re); if(m){ const v=num(m[1]); if(v>0){ out.price=v; break; } } }
+  // Total (only if stated; otherwise computed)
+  const tot=t.match(/(?:total\s+(?:value|amount|consideration)|value\s+of\s+(?:the\s+)?transaction)[^0-9₦]{0,30}(?:₦|N|NGN)?\s?([\d,]+(?:\.\d+)?)/i);
+  if(tot){ const v=num(tot[1]); if(v>0) out.total=v; }
+  out.totalComputed=false;
+  if(!out.total && out.qty && out.price){ out.total=Math.round(out.qty*out.price*100)/100; out.totalComputed=true; }
+  return out;
+}
+
+const CAT_TAG={insider:'#DirectorsDealing',rights:'#RightsIssue',buyback:'#ShareBuyback',suspension:'#TradingSuspension',board:'#BoardMeeting',governance:'#CorporateDisclosure'};
+
 function buildTweets(){
   const meta=state.meta||{};
-  const company=(meta.company||'Company').replace(/\s+PLC$/i,'').replace(/\s+LIMITED$/i,'');
-  const ticker=meta.ticker||'NGX';
-  const date=shortDate(meta.date);
+  const raw=state.text||'';
   const cat=meta.cat||classify(meta.title||'');
-  const figs=extractFigures(state.text);
-  const tops=topSentences(state.text,2);
-  const figStr=figs.length?figs.join(' • '):'';
-  const keySentence=tops[0]?tops[0].replace(/\s+/g,' ').slice(0,110):'';
+  const coName=titleCase(meta.company||'Company');
+  const ticker=(meta.ticker&&meta.ticker!=='NGX')?meta.ticker:'';
+  const date=fmtDate(meta.date);
+  const isinM=cleanText(raw).match(/\bNG[A-Z0-9]{9}\d\b/);
+  const isin=isinM?isinM[0]:'';
+  let tag=CAT_TAG[cat]||'#CorporateDisclosure';
+  if(cat==='rights' && /dividend/i.test(meta.title||'')) tag='#Dividend';
+  const cTag=companyTag(meta.company);
+  const hashtags=[tag,'#NGX',cTag,'#MarketDisclosure','#NigeriaEquities'].filter((h,i,a)=>h&&h!=='#'&&a.indexOf(h)===i).join(' ');
 
-  const head=`$${ticker} | ${company}:`;
-  const src=`📄 NGX ${date} #NGX`;
-  let action='', take='';
+  const headerLines=[`${coName}${ticker?' $'+ticker:''} |`, date?`${date} |`:'', 'NGX |', isin?`ISIN: ${isin} |`:''].filter(Boolean);
 
-  if(cat==='rights'){ action='Rights Issue announced.'; take='CFA take: watch dilution vs. growth funding — ratio, price & take-up will drive valuation.'; }
-  else if(cat==='buyback'){ action='Share buyback programme launched.'; take='CFA take: signals cash-return discipline; monitor execution pace & EPS accretion.'; }
-  else if(cat==='suspension'){ action='⚠️ Trading suspension.'; take='CFA take: compliance flag — await clarification before valuation. Do not trade on rumour.'; }
-  else if(cat==='board'){ action='Board meeting notice.'; take='CFA take: results/dividend likely on agenda — watch for earnings surprise & guidance.'; }
-  else if(cat==='insider'){ action='Director / insider dealing disclosed.'; take='CFA take: size & direction matter — align with fundamentals, not noise. Verify qty/price in filing.'; }
-  else if(/BRAND/i.test(meta.title||'')){ action='New brand identity announced.'; take='CFA take: repositioning signal — watch for cost, customer & revenue impact over 2–4 quarters.'; }
-  else if(/GMD|APPOINTMENT|RESIGN/i.test(meta.title||'')){ action='Leadership change confirmed.'; take='CFA take: governance signal — watch strategy continuity & execution track record.'; }
-  else { action=(meta.title||'Corporate disclosure.').replace(/^[A-Z ]+PLC\s*[-–]?\s*/i,'').trim()||'Corporate disclosure.'; take='CFA take: verify figures in filing; assess earnings, cash flow & valuation impact.'; }
+  let sideLine='', what='', detail=[], headline='', compactCore='';
 
-  const v1parts=[`${head} ${action}`, figStr?`Key: ${figStr}.`:'', take, src].filter(Boolean).join(' ');
-  const v2parts=[`${head} ${figStr?figStr+'. ':''}${action}`, keySentence?`Filing: “${keySentence}…”`:'', take, src].filter(Boolean).join(' ');
-  const v3parts=[`${head} ${action} ${take} ${src}`].filter(Boolean).join(' ');
+  if(cat==='insider'){
+    const d=parseDealing(raw);
+    sideLine=d.side;
+    const verb=d.side==='SELL'?'sells':'buys';
+    const actor=d.actor||'Insider';
+    if(d.qty && d.price) what=`${actor} ${verb} ${d.qty} units at ${naira(d.price,2)} per share`;
+    else if(d.qty) what=`${actor} ${verb} ${d.qty} units`;
+    else what=`${actor} dealing disclosed`;
+    if(d.qty) detail.push(`${d.side==='SELL'?'Sold':'Purchased'}: ${d.qty} ordinary shares`);
+    if(d.price) detail.push(`Price: ${naira(d.price,2)} per share`);
+    if(d.total) detail.push(`Total Value: ${naira(d.total,2)}`);
+    headline=`${tag} ${d.side?d.side+' ':''}| ${coName}${ticker?' $'+ticker:''}: ${what}${d.total?' (Total '+naira(d.total,2)+')':''}`;
+    compactCore=`${what}${d.total?'. Total Value: '+naira(d.total,2):''}`;
+    state.lastDealing=d;
+  } else {
+    const titleAction=(meta.title||'Corporate disclosure').replace(/^.*?\bPLC\b\s*[-–]?\s*/i,'').trim()||'Corporate disclosure';
+    what=titleCase(titleAction);
+    const sent=topSentence(raw);
+    if(sent) detail.push(sent.length>240?sent.slice(0,237).trim()+'…':sent);
+    headline=`${tag} | ${coName}${ticker?' $'+ticker:''}: ${what}`;
+    compactCore=what+(sent?'. '+(sent.length>120?sent.slice(0,117).trim()+'…':sent):'');
+  }
 
-  const fit=(s)=> s.length<=280 ? s : s.slice(0,277).trim()+'…';
-  return [fit(v1parts), fit(v2parts), fit(v3parts)];
+  const full=[tag, sideLine, '', ...headerLines, '', what, '', ...detail, hashtags]
+    .join('\n').replace(/\n{3,}/g,'\n\n').replace(/^\n+/,'');
+  const compactHead=`${tag}${sideLine?' '+sideLine:''} | ${coName}${ticker?' $'+ticker:''} | ${date?date+' | ':''}NGX`;
+  const compactTags=`${tag} #NGX ${cTag}`.trim();
+  let compact=`${compactHead}\n\n${compactCore}\n\n${compactTags}`;
+  if(compact.length>280){
+    const room=280-(compactHead.length+compactTags.length+4)-1;
+    compact=`${compactHead}\n\n${compactCore.slice(0,Math.max(room,20)).trim()}…\n\n${compactTags}`;
+  }
+  return [full, compact, headline.length>280?headline.slice(0,279)+'…':headline];
 }
 let tweetVariants=[], activeVariant=0;
 function generateTweets(){
@@ -735,7 +809,11 @@ function generateTweets(){
   activeVariant=0;
   document.querySelectorAll('#variantTabs button').forEach((b,i)=>b.classList.toggle('active',i===0));
   setTweet(tweetVariants[0]);
-  showStatus('tweetStatus','ok','✅ 3 CFA-style variants generated. Pick a style, edit if needed, then Copy or Post to X.');
+  const d=state.lastDealing; state.lastDealing=null;
+  let note='✅ #NGXFlash post generated (Full / Compact / Headline). Verify every figure against the PDF, then Copy or Post to X.';
+  if(d && (!d.qty||!d.price)) note='⚠️ Some figures (quantity/price) were not found in the PDF text — they are left out. Check the PDF and add them before posting.';
+  else if(d && d.totalComputed) note+=' Total Value was calculated as quantity × price (not stated in the PDF).';
+  showStatus('tweetStatus', d&&(!d.qty||!d.price)?'warn':'ok', note);
 }
 function setTweet(text){
   $('tweetEdit').value=text||'';
@@ -743,8 +821,8 @@ function setTweet(text){
 }
 function updateCharCount(){
   const v=$('tweetEdit').value||'';
-  $('tweetPreview').textContent=v||'Load a disclosure, then click “Generate CFA tweet”.';
-  $('charLabel').textContent=`${v.length} / 280`;
+  $('tweetPreview').textContent=v||'Load a disclosure, then click “Generate post”.';
+  $('charLabel').textContent=`${v.length} / 280${v.length>280?' (long post — X Premium)':''}`;
   const left=280-v.length;
   $('charRing').textContent=left>=0?`${left} left`:`${Math.abs(left)} over!`;
   $('charRing').classList.toggle('over', left<0);
@@ -760,8 +838,8 @@ document.querySelectorAll('#variantTabs button').forEach(b=>{
 $('genBtn').addEventListener('click', generateTweets);
 $('copyBtn').addEventListener('click', async ()=>{
   const v=$('tweetEdit').value.trim(); if(!v) return;
-  try{ await navigator.clipboard.writeText(v); showStatus('tweetStatus','ok','📋 Tweet copied. Paste it into X / WhatsApp.'); }
-  catch(e){ $('tweetEdit').select(); document.execCommand('copy'); showStatus('tweetStatus','ok','📋 Tweet copied (fallback).'); }
+  try{ await navigator.clipboard.writeText(v); showStatus('tweetStatus','ok','📋 Post copied. Paste it into X / WhatsApp.'); }
+  catch(e){ $('tweetEdit').select(); document.execCommand('copy'); showStatus('tweetStatus','ok','📋 Post copied (fallback).'); }
 });
 $('postBtn').addEventListener('click', ()=>{
   const v=$('tweetEdit').value.trim(); if(!v) return showStatus('tweetStatus','warn','Write a tweet first.');
@@ -863,6 +941,5 @@ $('zipBtn').addEventListener('click', async ()=>{
 renderFeed();
 updateCharCount();
 </script>
-<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6244b25afefffea',t:'MTc5NTk4MzQyMg=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6244b25afefffea',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"1954b47c125f43f8b4338b3c4f804e4f","spa":2}' crossorigin="anonymous"></script>
 </body>
 </html>
