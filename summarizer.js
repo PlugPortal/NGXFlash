@@ -322,7 +322,7 @@
       const virtual = /virtual|hybrid|zoom|livestream|live stream/i.test(t);
       head = `${ord[1] ? ord[1] + ' ' : ''}${type}${when ? ' on ' + when : ''}${time ? ', ' + time : ''}`;
       F('📍', 'Venue', venue ? cut(venue.replace(/\s+,/g, ','), 70) : '');
-      F('💻', 'Format', virtual ? (/hybrid/i.test(t) ? 'Hybrid' : 'Virtual / streamed') : '');
+      F('💻', 'Format', virtual ? (/hybrid/i.test(t) ? 'Hybrid' : venue ? 'In person + live stream' : 'Virtual') : '');
       F('💰', 'Dividend to be proposed', dps ? dps + '/share' : '');
       const fs = (t.match(new RegExp('Financial Statements for the (?:financial )?year ended\\s+(?:the\\s+)?(' + DATE_SRC + ')', 'i')) || [])[1];
       F('📊', 'Accounts', fs ? 'year ended ' + (fmtD(parseDate(fs)) || fs) : '');
@@ -471,7 +471,11 @@
       const lastBlank = L.lastIndexOf('');
       let idx = -1;
       for (let i = L.length - 1; i > 2; i--) if (L[i] !== '') { idx = i; break; }
-      if (idx > 2) { L.splice(idx, 1); continue; }
+      if (idx > 2) {
+        const over = join(L).length - 280;
+        if (L[idx].length - over - 1 >= 60) { L[idx] = cut(L[idx], L[idx].length - over - 1); continue; }
+        L.splice(idx, 1); continue;
+      }
       // only header + lead left: shorten lead
       const li = L.findIndex((x, i) => i > 0 && x);
       const room = 280 - (join(L).length - L[li].length);
