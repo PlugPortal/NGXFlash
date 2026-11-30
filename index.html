@@ -8,6 +8,7 @@
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📈</text></svg>">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<script src="summarizer.js"></script>
 <style>
 :root{
   --green:#008751; --green-dark:#0B6B3A; --green-light:#E6F4EA;
@@ -74,7 +75,7 @@ nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-f
 .feed-item .ti{font-size:13px;color:var(--slate);margin:3px 0 6px;line-height:1.4}
 .feed-meta{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
 .tag{font-size:11px;font-weight:700;padding:3px 7px;border-radius:999px;background:#F1F5F9;color:#334155}
-.tag.rights{background:#FEF3C7;color:#92400E}.tag.buyback{background:#DCFCE7;color:#166534}.tag.insider{background:#E0E7FF;color:#3730A3}.tag.suspension{background:#FEE2E2;color:#991B1B}.tag.board{background:#E0F2FE;color:#075985}
+.tag.today{background:#DCFCE7;color:#166534}.tag.rights{background:#FEF3C7;color:#92400E}.tag.buyback{background:#DCFCE7;color:#166534}.tag.insider{background:#E0E7FF;color:#3730A3}.tag.suspension{background:#FEE2E2;color:#991B1B}.tag.board{background:#E0F2FE;color:#075985}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--line);background:#fff;color:var(--navy);font-weight:700;font-size:14px;padding:11px 14px;border-radius:12px;text-decoration:none}
 .btn:hover{box-shadow:var(--shadow)}
 .btn.primary{background:var(--green);border-color:var(--green);color:#fff}
@@ -189,7 +190,7 @@ footer{border-top:1px solid var(--line);padding:22px 0 30px;color:var(--slate);f
       <h3>How it works</h3>
       <ol class="steps">
         <li><b>1. Pick</b> a disclosure from the live feed (or paste a PDF link / upload).</li>
-        <li><b>2. Summarize</b> — the app extracts text, finds key figures, and drafts the #NGXFlash post (Full, Compact ≤280, Headline).</li>
+        <li><b>2. Summarize</b> — the app extracts text, finds key figures, and drafts the #NGXFlash post (Full, Under 280, Headline).</li>
         <li><b>3. Export</b> — convert pages to JPEG/PNG, compare sizes, download single files or a ZIP.</li>
       </ol>
       <div class="btn-row" style="margin-top:12px">
@@ -283,8 +284,8 @@ footer{border-top:1px solid var(--line);padding:22px 0 30px;color:var(--slate);f
         </div>
 
         <div class="variant-tabs" id="variantTabs">
-          <button data-v="0" class="active">1 • Full NGXFlash</button>
-          <button data-v="1">2 • Compact (≤280)</button>
+          <button data-v="0" class="active">1 • Full</button>
+          <button data-v="1">2 • Under 280</button>
           <button data-v="2">3 • Headline</button>
         </div>
 
@@ -298,7 +299,7 @@ footer{border-top:1px solid var(--line);padding:22px 0 30px;color:var(--slate);f
           <button class="btn dark" id="postBtn">Post to X ↗</button>
         </div>
         <div class="status" id="tweetStatus"></div>
-        <p style="font-size:12px;color:var(--slate);margin:10px 0 0">Facts only — no opinion or analysis. <b>Full</b> may exceed 280 characters (needs X Premium / long post); <b>Compact</b> fits free X. <b>Always verify numbers against the PDF before posting.</b> Not investment advice.</p>
+        <p style="font-size:12px;color:var(--slate);margin:10px 0 0">Facts only — no opinion or analysis. <b>Full</b> may run past 280 characters (X Premium long post); <b>Under 280</b> always fits free X; <b>Headline</b> is a one-liner. <b>Always verify numbers against the PDF before posting.</b> Not investment advice.</p>
       </div>
     </section>
 
@@ -353,11 +354,11 @@ footer{border-top:1px solid var(--line);padding:22px 0 30px;color:var(--slate);f
 
 <section class="container section">
   <h2>The #NGXFlash format</h2>
-  <p class="lead">Every post states what happened in the document — nothing more. No opinion, no “take”, no price targets.</p>
+  <p class="lead">Short, emoji-led posts that say what the filing says — nothing more. No opinion, no “take”, no price targets, and one hashtag instead of a block of them.</p>
   <div class="grid-3">
-    <div class="card feature"><h3>🏷️ Header</h3><p>Filing hashtag (e.g. <b>#DirectorsDealing</b>) and <b>BUY</b> / <b>SELL</b> where it applies, then a block with <b>Company $TICKER</b>, date, <b>NGX</b> and <b>ISIN</b> (only if it is in the PDF).</p></div>
-    <div class="card feature"><h3>🔢 What happened</h3><p>One line saying who did what, e.g. “Substantial Shareholder buys 3778018 units at ₦6.71 per share”, then <b>Purchased / Sold</b>, <b>Price</b> and <b>Total Value</b> lines pulled from the filing.</p></div>
-    <div class="card feature"><h3>#️⃣ Hashtags last</h3><p>Filing tag + <b>#NGX</b> + company tag + <b>#MarketDisclosure #NigeriaEquities</b>. If a figure is missing from the PDF it is left out — never guessed.</p></div>
+    <div class="card feature"><h3>⚡ One-line lead</h3><p><b>#NGXFlash</b> on top, then <b>Company $TICKER: what happened</b> with the key number (dividend per share, rights price, scheme consideration, meeting date…).</p></div>
+    <div class="card feature"><h3>🔹 Key facts</h3><p>Emoji lines for the figures and dates the document states — 💰 amounts, 📅 qualification / closure dates, 💳 payment date, 📍 venue. Anything not in the PDF is left out, never guessed.</p></div>
+    <div class="card feature"><h3>🧾 Dealings keep their layout</h3><p>Directors’ / insider dealings use the <b>#DirectorsDealing 🚨 BUY 🟢 / SELL 🔴</b> layout with company, date, ISIN, volume, price and total value.</p></div>
   </div>
 </section>
 
@@ -406,21 +407,33 @@ footer{border-top:1px solid var(--line);padding:22px 0 30px;color:var(--slate);f
 </section>
 
 <section class="container section">
-  <h2>Example #NGXFlash post</h2>
-  <div class="card feature" style="max-width:560px"><h3>#DirectorsDealing — Abbey Bank Plc</h3><pre style="white-space:pre-wrap;font-family:inherit;font-size:14px;margin:0">#DirectorsDealing
-BUY
+  <h2>Example #NGXFlash posts</h2>
+  <div class="grid-2">
+  <div class="card feature"><h3>Corporate action</h3><pre style="white-space:pre-wrap;font-family:inherit;font-size:14px;margin:0">#NGXFlash
 
-Abbey Bank Plc $ABBEYBANK |
-25 Nov 2026 |
-NGX |
-ISIN: NGABBEY00001 |
+🏁 Coronation Insurance Plc $WAPIC: Delisting from NGX under Scheme of Arrangement; Scheme Consideration of ₦2.88/share payable from Nov 30, 2026.
 
-Substantial Shareholder buys 3778018 units at ₦6.71 per share
+💰 Scheme Consideration: ₦2.88/share
+📅 Eligibility Date: Nov 26, 2026
+💳 Payment starts: Nov 30, 2026
+⚖️ Court sanction: Nov 10, 2026
+🚫 Trading suspended: Nov 27, 2026
 
-Purchased: 3778018 ordinary shares
-Price: ₦6.71 per share
-Total Value: ₦25,350,500.78
-#DirectorsDealing #NGX #AbbeyBank #MarketDisclosure #NigeriaEquities</pre></div>
+Shareholders without a mandated bank account should contact Coronation Registrars Limited.</pre></div>
+  <div class="card feature"><h3>Directors’ dealing</h3><pre style="white-space:pre-wrap;font-family:inherit;font-size:14px;margin:0">#DirectorsDealing 🚨
+BUY 🟢
+
+🏢 Abbey Bank Plc $ABBEYBANK |
+🗓️ 25 Nov 2026 |
+📍 NGX |
+🧾 ISIN: NGABBEY00001 |
+
+🧍 Substantial Shareholder buys 3778018 units at ₦6.71 per share
+
+💼 Purchased: 3778018 ordinary shares
+💰 Price: ₦6.71 per share
+📦 Total Value: ₦25,350,500.78</pre></div>
+  </div>
   <div class="disclaimer" style="margin-top:16px"><b>Disclaimer:</b> Summaries are auto-generated from filing text and must be verified against the original PDF on ngxgroup.com before sharing or trading. This tool is for information/education only and is not investment advice. NGX and company names are trademarks of their owners; this is an independent tool, not affiliated with Nigerian Exchange Group.</div>
 </section>
 
@@ -466,6 +479,9 @@ function hideStatus(id){ const el=$(id); if(el){ el.className='status'; el.textC
 function setProgress(id, pct){ const el=$(id); if(!el) return; el.classList.add('show'); el.querySelector('i').style.width = Math.max(0,Math.min(100,pct))+'%'; if(pct>=100) setTimeout(()=>el.classList.remove('show'),600); }
 
 /* ============ FEED ============ */
+function tidyTitle(t){ return String(t||'').replace(/^(.{3,80}?)\.?\s*-\s*\1\.?(?:\s*-\s*|\s+|$)/i,'$1 - ').replace(/[\s-]+$/,''); }
+function lagosDay(iso){ const d=new Date(Date.parse(iso)+3600e3); return isNaN(d)?'':d.toISOString().slice(0,10); }
+function isToday(iso){ return !!iso && lagosDay(iso)===lagosDay(new Date().toISOString()); }
 function catLabel(c){ return {rights:'Rights',buyback:'Buyback',insider:'Insider',suspension:'Suspension',board:'Board',governance:'Governance'}[c]||'Disclosure'; }
 function classify(title){
   const t=(title||'').toUpperCase();
@@ -490,7 +506,7 @@ function renderFeed(){
     <button class="feed-item ${state.selected && state.selected.url===d.url ? 'selected':''}" data-idx="${state.list.indexOf(d)}">
       <div class="co">$${esc(d.ticker)} • ${esc(d.company)}</div>
       <div class="ti">${esc(d.title)}</div>
-      <div class="feed-meta"><span class="tag ${d.cat}">${catLabel(d.cat)}</span><span class="tag">${esc(d.date)}</span><span style="font-size:11px;color:var(--slate)">PDF ↗</span></div>
+      <div class="feed-meta"><span class="tag ${d.cat}">${catLabel(d.cat)}</span>${isToday(d.created)?'<span class="tag today">🆕 Today</span>':''}<span class="tag">${esc(d.date)}</span><span style="font-size:11px;color:var(--slate)">PDF ↗</span></div>
     </button>`).join('') || '<p style="color:var(--slate);font-size:13px">No matches. Try another search.</p>';
   document.querySelectorAll('.feed-item').forEach(btn=>{
     btn.addEventListener('click', ()=>{ const d = state.list[Number(btn.dataset.idx)]; selectDisclosure(d); });
@@ -513,11 +529,15 @@ async function loadRepoData(silent){
     const j=await r.json();
     const items=(j.items||[]).filter(d=>d&&d.url);
     if(!items.length) throw new Error('empty');
-    state.list=items.map(d=>({company:d.company||'', ticker:d.ticker||'NGX', title:d.title||'', date:d.date||'', cat:d.cat||classify(d.title), url:d.url, local:d.local||'', isin:d.isin||''}));
+    state.list=items.map(d=>({company:d.company||'', ticker:d.ticker||'NGX', title:tidyTitle(d.title||''), date:d.date||'', created:d.created||'', cat:d.cat||classify(d.title), url:d.url, local:d.local||'', isin:d.isin||''}));
     state.dataSource='repo'; renderFeed();
     const when=j.fetched_at?new Date(j.fetched_at).toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}):'';
     const saved=state.list.filter(d=>d.local).length;
-    showStatus('feedStatus','ok',`✅ ${state.list.length} disclosures from NGX${when?' (updated '+when+')':''}. ${saved} newest filings open instantly; older ones are fetched from NGX.`);
+    const today=state.list.filter(d=>isToday(d.created)).length;
+    const ageH=j.fetched_at?(Date.now()-Date.parse(j.fetched_at))/36e5:99;
+    const lagos=new Date(Date.now()+3600e3), wd=lagos.getUTCDay(), hr=lagos.getUTCHours();
+    const stale=ageH>2 && wd>=1 && wd<=5 && hr>=9 && hr<=19;
+    showStatus('feedStatus', stale?'warn':'ok', `${stale?'⚠️':'✅'} ${state.list.length} disclosures from NGX${when?' (updated '+when+')':''} — ${today} filed today (Lagos). ${saved} newest filings open instantly.`+(stale?' The list is over 2 hours old: the GitHub Action may be delayed. Run “Fetch NGX disclosures” from the repo’s Actions tab, or upload today’s PDF on the right.':''));
     return true;
   }catch(e){
     if(!silent) showStatus('feedStatus','warn','Could not read data/disclosures.json — showing the saved snapshot. (It is created by the “Fetch NGX disclosures” GitHub Action.)');
@@ -685,166 +705,33 @@ drop.addEventListener('click', (e)=>{ if(e.target.id!=='browseBtn') fileInput.cl
 ['dragleave','drop'].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault();drop.classList.remove('drag');}));
 drop.addEventListener('drop', e=>{ const f=e.dataTransfer.files[0]; if(f) handleFile(f); });
 fileInput.addEventListener('change', ()=>{ if(fileInput.files[0]) handleFile(fileInput.files[0]); });
+/* NGX file names look like 48465_CORONATION_INSURANCE_PLC-DELISTING_AND_..._CORPORATE_ACTIONS_NOVEMBER_2026.pdf */
+function metaFromFileName(fname){
+  const base=fname.replace(/\.pdf$/i,'');
+  const key=base.replace(/^[0-9a-f]{8}-/i,'').replace(/[^A-Za-z0-9]/g,'').toUpperCase();
+  const hit=state.list.find(d=>d.url && d.url.split('/').pop().replace(/\.pdf$/i,'').replace(/[^A-Za-z0-9]/g,'').toUpperCase()===key) ||
+            state.list.find(d=>{ const k=(d.url||'').split('/').pop().replace(/\.pdf$/i,'').replace(/[^A-Za-z0-9]/g,'').toUpperCase(); return k && (key.endsWith(k)||k.endsWith(key)); });
+  if(hit) return {company:hit.company, ticker:hit.ticker, title:hit.title, date:hit.date, cat:hit.cat, isin:hit.isin||''};
+  let n=base.replace(/^[0-9a-f]{8}-/i,'').replace(/^\d+_/,'').replace(/_?CORPORATE_ACTIONS?_[A-Z]+_\d{4}$/i,'').replace(/_+/g,' ').trim();
+  const m=n.match(/^(.+?\b(?:PLC|LIMITED|LTD|FUND|TRUST))\.?\s*-\s*(.+)$/i);
+  const company=m?m[1].trim():'', title=m?`${company} - ${m[2].trim()}`:n;
+  const byCo=company && state.list.find(d=>d.company && d.company.toUpperCase().replace(/\W/g,'')===company.toUpperCase().replace(/\W/g,''));
+  const today=new Date().toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});
+  return {company:company||n||'Uploaded file', ticker:byCo?byCo.ticker:'NGX', isin:byCo?(byCo.isin||''):'', title:title.toUpperCase(), date:today, cat:classify(title)};
+}
 async function handleFile(file){
   if(file.type!=='application/pdf' && !file.name.toLowerCase().endsWith('.pdf')) return showStatus('docStatus','warn','Please choose a PDF file.');
   showStatus('docStatus','info',`Reading ${file.name} (${fmtBytes(file.size)})…`);
   const buf=await file.arrayBuffer();
-  const name=file.name.replace(/\.pdf$/i,'').replace(/[_-]+/g,' ').trim();
-  await loadPdfFromBytes(buf, '', {company:name||'Uploaded file', ticker:'NGX', title:file.name, date:new Date().toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'}), cat:classify(file.name)});
+  await loadPdfFromBytes(buf, '', metaFromFileName(file.name));
 }
 
-/* ============ #NGXFLASH POST GENERATOR (facts only) ============ */
-function cleanText(t){
-  return (t||'').replace(/--- Page \d+ ---/g,' ').replace(/\s+/g,' ').trim();
-}
-function splitSentences(t){
-  return cleanText(t).split(/(?<=[.!?])\s+(?=[A-Z0-9₦$])/).map(s=>s.trim()).filter(s=>s.length>40 && s.length<300);
-}
-function scoreSentence(s){
-  const t=s.toLowerCase(); let score=0;
-  ['dividend','rights','buyback','suspension','board','director','shares','capital','issue','approve','resign','appoint','brand','transaction','meeting','results','₦','%'].forEach(k=>{ if(t.includes(k)) score+=2; });
-  if(/\d/.test(s)) score+=2;
-  if(/hereby|pleased to (announce|inform)|wishes to (announce|inform)|notif/i.test(s)) score+=2;
-  return score;
-}
-function topSentence(t){
-  const s=splitSentences(t).map(s=>({s,sc:scoreSentence(s)})).sort((a,b)=>b.sc-a.sc)[0];
-  return s?s.s:'';
-}
-const MONTHS=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
-function fmtDate(d){
-  if(!d||d==='—') return '';
-  const m=String(d).match(/(\d{1,2})(?:st|nd|rd|th)?\s+([A-Za-z]+)\,?\s+(\d{4})/) || null;
-  if(m){ const mi=MONTHS.findIndex(x=>m[2].toLowerCase().startsWith(x.toLowerCase())); if(mi>=0) return `${Number(m[1])} ${MONTHS[mi]} ${m[3]}`; }
-  const m2=String(d).match(/([A-Za-z]+)\s+(\d{1,2})(?:st|nd|rd|th)?\,?\s+(\d{4})/);
-  if(m2){ const mi=MONTHS.findIndex(x=>m2[1].toLowerCase().startsWith(x.toLowerCase())); if(mi>=0) return `${Number(m2[2])} ${MONTHS[mi]} ${m2[3]}`; }
-  const m3=String(d).match(/(\d{1,2})[\/\-.](\d{1,2})[\/\-.](\d{4})/);
-  if(m3){ const mi=Number(m3[2])-1; if(mi>=0&&mi<12) return `${Number(m3[1])} ${MONTHS[mi]} ${m3[3]}`; }
-  return String(d);
-}
-function titleCase(s){
-  return String(s||'').split(/\s+/).filter(Boolean).map(w=>{
-    if(/^plc$/i.test(w)) return 'Plc';
-    if(/^[A-Z0-9&]{2,3}$/.test(w) && !/^(AND|OF|THE|FOR)$/.test(w)) return w; // keep acronyms like VFD, UBA
-    return w.charAt(0).toUpperCase()+w.slice(1).toLowerCase();
-  }).join(' ');
-}
-function companyTag(name){
-  return '#'+String(name||'').replace(/\b(plc|limited|ltd|group|holdings?|nigeria)\b/gi,'').replace(/[^A-Za-z0-9 ]/g,'').split(/\s+/).filter(Boolean).map(w=>/^[A-Z0-9]{2,3}$/.test(w)?w:w[0].toUpperCase()+w.slice(1).toLowerCase()).join('');
-}
-const num=(s)=>Number(String(s).replace(/[,\s₦N]/g,''));
-const naira=(n,dp)=>'₦'+n.toLocaleString('en-US',{minimumFractionDigits:dp,maximumFractionDigits:dp});
-
-/* Parse a Directors' / Insider dealing notification (NGX standard form) */
-function squeezeNumbers(t){
-  // PDF.js often splits numbers: "N1 1. 60" -> "N11.60", "2 , 000,000" -> "2,000,000", "N 6.7 0" -> "N6.70"
-  const tok=cleanText(t).split(' ');
-  const out=[];
-  for(const b of tok){
-    const a=out.length?out[out.length-1]:'';
-    const aNum=/[\d.,]$/.test(a), bNum=/^[\d.,]/.test(b);
-    const aRun=(a.match(/[\d]+$/)||[''])[0], bRun=(b.match(/^[\d]+/)||[''])[0];
-    if(/^(?:₦|N|NGN)$/.test(a) && bNum){ out[out.length-1]=a+b; continue; }
-    if(aNum && bNum && (/[.,]$/.test(a) || /^[.,]/.test(b) || aRun.length===1 || bRun.length===1)){ out[out.length-1]=a+b; continue; }
-    out.push(b);
-  }
-  return out.join(' ').replace(/\bs hares\b/gi,'shares');
-}
-function parseDealing(raw){
-  const t=squeezeNumbers(raw);
-  const out={side:'',actor:'',qty:null,price:null,total:null,totalComputed:false};
-  const money='(?:₦|NGN|N)\\s?(\\d[\\d,]*(?:\\.\\d+)?)';
-  // Side: first "Nature of (the) transaction" whose value says buy/sell
-  const natRe=/[Nn]ature of (?:the )?[Tt]ransaction\S*\s+(.{0,40})/g; let m;
-  while((m=natRe.exec(t))){ const v=m[1];
-    if(/purchas|\bbuy|acqui/i.test(v)){ out.side='BUY'; break; }
-    if(/\bsal|\bsell|\bsold|dispos/i.test(v)){ out.side='SELL'; break; } }
-  if(!out.side){
-    const b=/\b(purchased?|bought|buy|acquisition|acquired)\b/i.test(t), s=/\b(sale|sold|sell|disposal|disposed)\b/i.test(t);
-    out.side=b&&!s?'BUY':(s&&!b?'SELL':'');
-  }
-  // Actor: the stated Position/status
-  const pos=t.match(/Position\s*\/\s*status\s+(.{3,80}?)\s+(?:b\)|\d\.|Initial|Amendment|3\b)/i);
-  let p=pos?pos[1].replace(/\s*\(.*?\)\s*/g,' ').replace(/\bRELAT\s+ED\b/gi,'Related').replace(/[^A-Za-z &\-\/]/g,'').replace(/\s+/g,' ').trim():'';
-  if(/substantial/i.test(p)||(!p&&/substantial shareholder/i.test(t))) out.actor='Substantial Shareholder';
-  else if(/closely associated|\bPCA\b/i.test(p)) out.actor='Person Closely Associated';
-  else if(p && p.length<=45) out.actor=p.replace(/\b\w+/g,w=>/^(SME|CEO|CFO|COO|GMD|MD|ED|HR|ICT|IT|PCA)$/.test(w)?w:(/^(of|and|the|for)$/i.test(w)?w.toLowerCase():w[0].toUpperCase()+w.slice(1).toLowerCase()));
-  else if(/\bdirector\b/i.test(t)) out.actor='Director';
-  else out.actor='Insider';
-  // Aggregate block first (most filings list several trades, then the total)
-  const agg=(t.match(/[Aa]ggregat\w*\s+[Ii]nformation([\s\S]{0,220})/)||[])[1]||'';
-  let q=agg.match(/[Vv]olume[^0-9]{0,30}(\d[\d,]{2,})/);
-  if(q) out.qty=num(q[1]);
-  let pr=agg.match(new RegExp('[Pp]rice[^0-9₦]{0,40}?'+money)) || agg.match(new RegExp(money+'(?!\\d)'));
-  if(pr){ const v=num(pr[1]); if(v>0 && v<1e6) out.price=v; }
-  // Fallbacks: first "<qty> shares at N<price> per share"
-  if(!out.qty || !out.price){
-    const line=t.match(new RegExp('(\\d[\\d,]{2,})\\s*(?:ordinary\\s+)?(?:shares|units)\\s+at\\s+(?:an?\\s+average\\s+(?:price\\s+)?of\\s+)?'+money,'i'));
-    if(line){ if(!out.qty) out.qty=num(line[1]); if(!out.price) out.price=num(line[2]); }
-  }
-  if(!out.qty){ const v=t.match(/[Vv]olume\(?s?\)?[^0-9]{0,30}(\d[\d,]{2,})/); if(v) out.qty=num(v[1]); }
-  if(!out.price){ const v=t.match(new RegExp(money+'\\s*per\\s+(?:share|unit)','i')); if(v) out.price=num(v[1]); }
-  if(out.qty!=null && !(out.qty>0)) out.qty=null;
-  if(out.price!=null && !(out.price>0)) out.price=null;
-  const tot=t.match(new RegExp('(?:[Tt]otal\\s+(?:[Vv]alue|[Aa]mount|[Cc]onsideration)|[Vv]alue\\s+of\\s+(?:the\\s+)?[Tt]ransaction)[^0-9₦]{0,30}'+money));
-  if(tot){ const v=num(tot[1]); if(v>0) out.total=v; }
-  if(!out.total && out.qty && out.price){ out.total=Math.round(out.qty*out.price*100)/100; out.totalComputed=true; }
-  return out;
-}
-
-const CAT_TAG={insider:'#DirectorsDealing',rights:'#RightsIssue',buyback:'#ShareBuyback',suspension:'#TradingSuspension',board:'#BoardMeeting',governance:'#CorporateDisclosure'};
-
+/* ============ #NGXFLASH POST GENERATOR (facts only) — logic lives in summarizer.js ============ */
+function cleanText(t){ return (t||'').replace(/--- Page \d+ ---/g,' ').replace(/\s+/g,' ').trim(); }
 function buildTweets(){
-  const meta=state.meta||{};
-  const raw=state.text||'';
-  const cat=meta.cat||classify(meta.title||'');
-  const coName=titleCase(meta.company||'Company');
-  const ticker=(meta.ticker&&meta.ticker!=='NGX')?meta.ticker:'';
-  const date=fmtDate(meta.date);
-  const isinM=cleanText(raw).match(/\bNG[A-Z0-9]{9}\d\b/) || cleanText(raw).replace(/(NG[A-Z0-9 ]{10,16})/g,m=>m.replace(/ /g,'')).match(/\bNG[A-Z0-9]{9}\d\b/);
-  const isin=isinM?isinM[0]:(meta.isin||'');
-  let tag=CAT_TAG[cat]||'#CorporateDisclosure';
-  if(cat==='rights' && /dividend/i.test(meta.title||'')) tag='#Dividend';
-  const cTag=companyTag(meta.company);
-  const hashtags=[tag,'#NGX',cTag,'#MarketDisclosure','#NigeriaEquities'].filter((h,i,a)=>h&&h!=='#'&&a.indexOf(h)===i).join(' ');
-
-  const headerLines=[`${coName}${ticker?' $'+ticker:''} |`, date?`${date} |`:'', 'NGX |', isin?`ISIN: ${isin} |`:''].filter(Boolean);
-
-  let sideLine='', what='', detail=[], headline='', compactCore='';
-
-  if(cat==='insider'){
-    const d=parseDealing(raw);
-    sideLine=d.side;
-    const verb=d.side==='SELL'?'sells':'buys';
-    const actor=d.actor||'Insider';
-    if(d.qty && d.price) what=`${actor} ${verb} ${d.qty} units at ${naira(d.price,2)} per share`;
-    else if(d.qty) what=`${actor} ${verb} ${d.qty} units`;
-    else what=`${actor} dealing disclosed`;
-    if(d.qty) detail.push(`${d.side==='SELL'?'Sold':'Purchased'}: ${d.qty} ordinary shares`);
-    if(d.price) detail.push(`Price: ${naira(d.price,2)} per share`);
-    if(d.total) detail.push(`Total Value: ${naira(d.total,2)}`);
-    headline=`${tag} ${d.side?d.side+' ':''}| ${coName}${ticker?' $'+ticker:''}: ${what}${d.total?' (Total '+naira(d.total,2)+')':''}`;
-    compactCore=`${what}${d.total?'. Total Value: '+naira(d.total,2):''}`;
-    state.lastDealing=d;
-  } else {
-    const titleAction=(meta.title||'Corporate disclosure').replace(/^.*?\bPLC\b\s*[-–]?\s*/i,'').trim()||'Corporate disclosure';
-    what=titleCase(titleAction);
-    const sent=topSentence(raw);
-    if(sent) detail.push(sent.length>240?sent.slice(0,237).trim()+'…':sent);
-    headline=`${tag} | ${coName}${ticker?' $'+ticker:''}: ${what}`;
-    compactCore=what+(sent?'. '+(sent.length>120?sent.slice(0,117).trim()+'…':sent):'');
-  }
-
-  const full=[tag, sideLine, '', ...headerLines, '', what, '', ...detail, hashtags]
-    .join('\n').replace(/\n{3,}/g,'\n\n').replace(/^\n+/,'');
-  const compactHead=`${tag}${sideLine?' '+sideLine:''} | ${coName}${ticker?' $'+ticker:''} | ${date?date+' | ':''}NGX`;
-  const compactTags=`${tag} #NGX ${cTag}`.trim();
-  let compact=`${compactHead}\n\n${compactCore}\n\n${compactTags}`;
-  if(compact.length>280){
-    const room=280-(compactHead.length+compactTags.length+4)-1;
-    compact=`${compactHead}\n\n${compactCore.slice(0,Math.max(room,20)).trim()}…\n\n${compactTags}`;
-  }
-  return [full, compact, headline.length>280?headline.slice(0,279)+'…':headline];
+  const r=NGXFlash.build(state.text||'', state.meta||{});
+  state.lastWarnings=r.warnings||[];
+  return [r.full, r.compact, r.headline];
 }
 let tweetVariants=[], activeVariant=0;
 function generateTweets(){
@@ -853,11 +740,9 @@ function generateTweets(){
   activeVariant=0;
   document.querySelectorAll('#variantTabs button').forEach((b,i)=>b.classList.toggle('active',i===0));
   setTweet(tweetVariants[0]);
-  const d=state.lastDealing; state.lastDealing=null;
-  let note='✅ #NGXFlash post generated (Full / Compact / Headline). Verify every figure against the PDF, then Copy or Post to X.';
-  if(d && (!d.qty||!d.price)) note='⚠️ Some figures (quantity/price) were not found in the PDF text — they are left out. Check the PDF and add them before posting.';
-  else if(d && d.totalComputed) note+=' Total Value was calculated as quantity × price (not stated in the PDF).';
-  showStatus('tweetStatus', d&&(!d.qty||!d.price)?'warn':'ok', note);
+  const w=state.lastWarnings||[];
+  const note='✅ #NGXFlash post ready (Full / Under 280 / Headline). Verify every figure against the PDF, then Copy or Post to X.'+(w.length?' ⚠️ '+w.join(' '):'');
+  showStatus('tweetStatus', w.length?'warn':'ok', note);
 }
 function setTweet(text){
   $('tweetEdit').value=text||'';
