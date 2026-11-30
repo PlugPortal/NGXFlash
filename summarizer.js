@@ -24,9 +24,9 @@
       if (/^(?:₦|N|NGN)$/.test(a) && bNum) { out[out.length - 1] = a + b; continue; }
       // "November 10, 2026": never glue a day to the year that follows it
       if (/^\d{1,2},$/.test(a) && /^(?:19|20)\d\d\b/.test(b)) { out.push(b); continue; }
-      if (aNum && bNum && /\d/.test(a) && (/[.,]$/.test(a) && /^\d/.test(b) || /^[.,]\d/.test(b) || (aRun.length === 1 && bRun.length >= 1 && /^\d+[.,]?$/.test(a)) || (bRun.length === 1 && /^\d[.,]?$/.test(b) && aRun.length <= 3 && !/[.,]\d+$/.test(a)))) {
-        // never glue "1." list numbers onto the next number, or two whole dates together
-        if (/^\d{4}$/.test(aRun) && aRun.length === a.length) { out.push(b); continue; }
+      if (aNum && bNum && (/[.,]$/.test(a) || /^[.,]/.test(b) || aRun.length === 1 || bRun.length === 1)) {
+        // keep whole years apart: "2025 2026", "1. 2026"
+        if (/^(?:19|20)\d\d$/.test(a) || /^(?:19|20)\d\d[.,]?$/.test(b) && !/[.,]$/.test(a)) { out.push(b); continue; }
         out[out.length - 1] = a + b; continue;
       }
       out.push(b);
@@ -49,6 +49,7 @@
     t = t.replace(/\s+([,.;:)])/g, '$1').replace(/\(\s+/g, '(').replace(/\s+'s\b/g, "'s");
     t = t.replace(/\bs hares\b/gi, 'shares').replace(/\bShort - Term\b/g, 'Short-Term').replace(/\bNon - Executive\b/gi, 'Non-Executive');
     t = t.replace(/(\w) - (\w)/g, (m, a, b) => /\d/.test(a + b) ? m : a + '-' + b);
+    t = t.replace(/\b(?:one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|fifteen|twenty(?:-?\s?four)?|thirty|forty-?\s?eight)\s*\((\d+)\)/gi, '$1');
     t = squeezeNumbers(t);
     return t;
   }
@@ -57,7 +58,7 @@
   function titleCase(s) {
     return String(s || '').replace(/\.$/, '').split(/\s+/).filter(Boolean).map(w => {
       if (/^plc\.?$/i.test(w)) return 'Plc';
-      if (/^[A-Z0-9&]{2,4}$/.test(w) && !/^(AND|OF|THE|FOR|BANK|FUND|OIL|GAS|LIFE|TRUST|GOLD|HOLD)$/.test(w)) return w;
+      if ((/^[A-Z0-9&]{2,3}$/.test(w) || /^[BCDFGHJKLMNPQRSTVWXZ0-9&]{4,5}$/.test(w) || /^(IBTC|NREIT|NAHCO|NASCON|GTCO|UACN|MTNN|CHAMS|NCR|SUNU)$/.test(w)) && !/^(AND|OF|THE|FOR|OIL|GAS)$/.test(w)) return w;
       if (/^(and|of|the|for)$/i.test(w)) return w.toLowerCase();
       return w.charAt(0).toUpperCase() + w.slice(1).toLowerCase();
     }).join(' ').replace(/^./, c => c.toUpperCase());
@@ -240,14 +241,14 @@
       F('🏦', 'Registrar', registrar(t));
     }
     else if (kind === 'rights') {
-      const amt = t.match(new RegExp('(?:raise|raising|size of|value of|amount of|offer of|issue of)[^.]{0,40}?' + MONEY_SRC, 'i'));
+      const amt = t.match(new RegExp(MONEY_SRC + '\\s+(?:\\w+\\s+)?rights issue', 'i')) || t.match(new RegExp('(?:gross proceeds|rights issue)[^.]{0,40}?' + MONEY_SRC, 'i')) || t.match(new RegExp('(?:raise|raising|size of|value of)[^.]{0,40}?' + MONEY_SRC, 'i'));
       const sh = t.match(/(\d[\d,.]*(?:\s?(?:billion|million))?)\s+(?:new\s+)?ordinary shares/i);
       const pr = perShare(t, 'at|price|offer');
       const ratio = t.match(/(\d+)\s+(?:new\s+)?(?:ordinary\s+)?shares?\s+for\s+(?:every\s+)?(\d+)\s+(?:existing\s+)?(?:ordinary\s+)?shares?/i) || t.match(/\b(\d+)[- ]for[- ](\d+)\b/i);
       const q = dateAfter(t, 'Qualification Date|close of business(?: on)?', 20);
       const open = dateAfter(t, '(?:Acceptance (?:List )?|offer |list )(?:opens|opening|open)[^.]{0,10}?(?:on)?', 25);
       const close = dateAfter(t, '(?:Acceptance (?:List )?|offer |list )(?:closes|closing|close)[^.]{0,10}?(?:on)?', 25);
-      head = 'Rights Issue' + (sh ? ` of ${sh[1]} shares` : '') + (pr ? ` at ${pr}/share` : '') + (ratio ? ` (${ratio[1]}-for-${ratio[2]})` : '');
+      head = (amt ? money(amt[1], amt[2], amt[3]) + ' ' : '') + 'Rights Issue' + (sh ? ` of ${sh[1]} shares` : '') + (pr ? ` at ${pr}/share` : '') + (ratio ? ` (${ratio[1]}-for-${ratio[2]})` : '');
       F('💰', 'Size', amt ? money(amt[1], amt[2], amt[3]) : '');
       F('🔹', 'Price', pr ? pr + '/share' : '');
       F('🔹', 'Ratio', ratio ? `${ratio[1]} new for every ${ratio[2]} held` : '');
