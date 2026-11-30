@@ -136,7 +136,7 @@
     x = x.replace(/\(\s*[“"‘'][^)]{0,80}?[”"’']\s*(?:or\s+(?:the\s+)?[“"‘'][^)]{0,40}?[”"’'])?\s*\)/g, ' ');   // ("the Company")
     x = x.replace(/\((?:the|hereinafter)[^)]{0,60}\)/gi, ' ');
     // "...hereby notifies NGX, its shareholders and the investing public of the appointment of Mr X" -> "Appointment of Mr X"
-    const ofM = x.match(/\b(?:hereby\s+)?(?:notifies|informs|announces|wishes to (?:notify|inform|announce))\b[^.]{0,160}?\bof\s+(?=the\s+(?:appointment|resignation|retirement|approval|completion|death|demise|passing|redeployment|exit|cessation|change|re-?designation|confirmation)\b)/i);
+    const ofM = x.match(/\b(?:(?:we\s+)?(?:write|wish(?:es)?|would like)\s+to\s+)?(?:hereby\s+)?(?:notif(?:y|ies)|informs?|announces?)\b[^.]{0,160}?\bof\s+(?=the\s+(?:appointment|resignation|retirement|approval|completion|death|demise|passing|redeployment|exit|cessation|change|re-?designation|confirmation)\b)/i);
     if (ofM) x = ' ' + x.slice(ofM.index + ofM[0].length).replace(/^the\s+/i, '');
     x = x.replace(/(?:\b(?:we|I)\s+)?\b(?:hereby\s+)?(?:wishes|wish|would like|is pleased|are pleased|writes?)\s+to\s+(?:notify|inform|announce|advise)[^.]{0,160}?\bthat\b/i, ' ');
     x = x.replace(/\bhereby\s+(?:notifies|informs|announces|advises|wishes to inform)(?:\s+(?:to\s+)?(?:its|the|all)\b[^.]{0,140}?)?\s+that\b/i, ' ');
