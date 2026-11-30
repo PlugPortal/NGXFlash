@@ -128,18 +128,24 @@
 
   function compress(s, company) {
     let x = ' ' + s + ' ';
+    // drop letterhead / date line / ALL-CAPS headings that PDF text puts in front of the first sentence
+    let hm, lastEnd = -1; const HEAD = /(?:RE:\s*)?\b[A-Z][A-Z0-9&'’(),.\-\/ ]{14,}[A-Z0-9)](?=\s+[A-Z][a-z]|\s+\d)/g;
+    while ((hm = HEAD.exec(x)) && hm.index < 260) lastEnd = hm.index + hm[0].length;
+    if (lastEnd > 0) x = ' ' + x.slice(lastEnd).replace(/^\s*\d{4},?\s*/, '');
+    x = x.replace(new RegExp('^\\s*(?:[A-Z][A-Za-z.]+(?:\\s[A-Z][a-z]+)?,?\\s+(?:Nigeria\\s*[-,]?\\s*)?)?' + DATE_SRC + '\\.?\\s*,?\\s*', 'i'), ' ');
     x = x.replace(/\(\s*[“"‘'][^)]{0,80}?[”"’']\s*(?:or\s+(?:the\s+)?[“"‘'][^)]{0,40}?[”"’'])?\s*\)/g, ' ');   // ("the Company")
     x = x.replace(/\((?:the|hereinafter)[^)]{0,60}\)/gi, ' ');
     // "...hereby notifies NGX, its shareholders and the investing public of the appointment of Mr X" -> "Appointment of Mr X"
     const ofM = x.match(/\b(?:hereby\s+)?(?:notifies|informs|announces|wishes to (?:notify|inform|announce))\b[^.]{0,160}?\bof\s+(?=the\s+(?:appointment|resignation|retirement|approval|completion|death|demise|passing|redeployment|exit|cessation|change|re-?designation|confirmation)\b)/i);
     if (ofM) x = ' ' + x.slice(ofM.index + ofM[0].length).replace(/^the\s+/i, '');
-    x = x.replace(/\b(?:hereby\s+)?(?:wishes|wish|would like|is pleased|are pleased|writes?)\s+to\s+(?:notify|inform|announce|advise)[^.]{0,160}?\bthat\b/i, ' ');
+    x = x.replace(/(?:\b(?:we|I)\s+)?\b(?:hereby\s+)?(?:wishes|wish|would like|is pleased|are pleased|writes?)\s+to\s+(?:notify|inform|announce|advise)[^.]{0,160}?\bthat\b/i, ' ');
     x = x.replace(/\bhereby\s+(?:notifies|informs|announces|advises|wishes to inform)(?:\s+(?:to\s+)?(?:its|the|all)\b[^.]{0,140}?)?\s+that\b/i, ' ');
     x = x.replace(/\b(?:hereby\s+)?(?:notifies|informs|announces)\s+(?:to\s+)?(?:its|the|all)\b[^.]{0,140}?\bthat\b/i, ' ');
     x = x.replace(/\bIn (?:accordance|compliance) with [^,]{0,140},\s*/i, ' ');
     x = x.replace(/\bNOTICE IS HEREBY GIVEN that\b/i, ' ');
     x = x.replace(/^\s*(?:Consistent with|In line with|In keeping with|Pursuant to|As part of|Accordingly|Consequently|Furthermore|Additionally|In addition|Subsequently|Following this)\b[^,]{0,70},\s*/i, ' ');
     x = x.replace(/\b(?:Further to|Following) (?:our|its|the Company['’]s) (?:earlier |previous )?(?:announcement|notification|disclosure)[^,]{0,120},\s*/i, ' ');
+    if (company) x = x.replace(new RegExp('^\\s*' + company.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/\s+/g, '\\s+') + '\\.?\\s+its\\s+', 'i'), ' ');
     x = x.replace(/\bthe Company\b/g, company ? company : 'the Company');
     x = x.replace(/\s+/g, ' ').replace(/\s+([,.;:])/g, '$1').trim();
     return cap(x.replace(/^(?:[,;:]\s*)?(?:The Board of [^,]{2,60} (?:hereby )?)?/, ''));
