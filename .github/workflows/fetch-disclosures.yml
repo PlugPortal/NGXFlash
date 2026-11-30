@@ -6,12 +6,16 @@ name: Fetch NGX disclosures
 #                               GitHub Pages site (never committed, so the repo stays small)
 on:
   schedule:
-    # Every 30 min, Mon–Fri, 07:00–20:30 Lagos time (06:00–19:30 UTC)
-    - cron: "*/30 6-19 * * 1-5"
+    # Every 20 min, Mon–Fri, 06:00–21:59 Lagos time (05:00–20:59 UTC), off the busy :00/:30 marks
+    # (GitHub drops or delays many jobs scheduled exactly on the hour or half hour).
+    - cron: "7,27,47 5-20 * * 1-5"
+    # Weekend sweep for late filings, every 3 hours
+    - cron: "13 */3 * * 0,6"
   workflow_dispatch: {}
   push:
     paths:
       - index.html
+      - summarizer.js
       - scripts/fetch_disclosures.py
       - .github/workflows/fetch-disclosures.yml
 
@@ -68,7 +72,7 @@ jobs:
       - name: Build site
         run: |
           mkdir -p _site
-          cp index.html _site/
+          cp index.html summarizer.js _site/
           cp -r data pdfs _site/
           touch _site/.nojekyll
           echo "Site: $(ls _site/pdfs | wc -l) PDFs, $(du -sh _site | cut -f1)"

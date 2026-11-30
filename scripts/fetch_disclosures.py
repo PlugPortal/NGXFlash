@@ -92,6 +92,8 @@ def tidy(t):
     t = re.sub(r"DIRECTORSDEALINGS?", "DIRECTORS DEALINGS", t, flags=re.I)
     t = re.sub(r"\b(PLC|LIMITED|LTD)\s*-\s*", r"\1 - ", t)
     t = re.sub(r"\b(PLC|LIMITED|LTD) (?!- )(?=[A-Z])", r"\1 - ", t)
+    # "FCMB GROUP PLC - FCMB GROUP PLC - X" / "CUTIX PLC.-CUTIX PLC - X" -> "FCMB GROUP PLC - X"
+    t = re.sub(r"^(.{3,80}?)\.?\s*-\s*\1\.?(?:\s*-\s*|\s+|$)", r"\1 - ", t, flags=re.I).rstrip(" -")
     return t
 
 
