@@ -19,7 +19,7 @@
     const out = [];
     for (const b of tok) {
       const a = out.length ? out[out.length - 1] : '';
-      const aNum = /[\d.,]$/.test(a), bNum = /^[\d.,]/.test(b);
+      const aNum = /\d[.,]?$/.test(a) || /^(?:₦|N|NGN)$/.test(a), bNum = /^[.,]?\d/.test(b);
       const aRun = (a.match(/\d+$/) || [''])[0], bRun = (b.match(/^\d+/) || [''])[0];
       if (/^(?:₦|N|NGN)$/.test(a) && bNum) { out[out.length - 1] = a + b; continue; }
       // "November 10, 2026": never glue a day to the year that follows it
@@ -42,6 +42,9 @@
       .replace(/[‐‑–—]/g, '-')
       .replace(/\s+/g, ' ').trim();
     // split years / days: "202 6" "20 2 6" -> 2026 ; "2 7 ," -> 27 ; "3 0 th" -> 30th
+    // PDF.js splits words too: "D ecember", "Nov ember"
+    MONTHS.forEach(mn => { t = t.replace(new RegExp('\\b' + mn.split('').join('\\s?') + '\\b', 'gi'), m => /\s/.test(m) ? mn : m); });
+    t = t.replace(/([A-Za-z]),(?=[A-Za-z0-9])/g, '$1, ');
     t = t.replace(/\b(1|2)\s?(0|9)\s?(\d)\s?(\d)\b/g, (m, a, b, c, d) => a + b + c + d);
     t = t.replace(new RegExp('(' + MONTH_RE + ')\\.?\\s+(\\d)\\s(\\d)\\b', 'gi'), '$1 $2$3');
     t = t.replace(/\b(\d)\s(\d)\s?(st|nd|rd|th)\b/gi, '$1$2$3');
@@ -127,11 +130,15 @@
     let x = ' ' + s + ' ';
     x = x.replace(/\(\s*[“"‘'][^)]{0,80}?[”"’']\s*(?:or\s+(?:the\s+)?[“"‘'][^)]{0,40}?[”"’'])?\s*\)/g, ' ');   // ("the Company")
     x = x.replace(/\((?:the|hereinafter)[^)]{0,60}\)/gi, ' ');
+    // "...hereby notifies NGX, its shareholders and the investing public of the appointment of Mr X" -> "Appointment of Mr X"
+    const ofM = x.match(/\b(?:hereby\s+)?(?:notifies|informs|announces|wishes to (?:notify|inform|announce))\b[^.]{0,160}?\bof\s+(?=the\s+(?:appointment|resignation|retirement|approval|completion|death|demise|passing|redeployment|exit|cessation|change|re-?designation|confirmation)\b)/i);
+    if (ofM) x = ' ' + x.slice(ofM.index + ofM[0].length).replace(/^the\s+/i, '');
     x = x.replace(/\b(?:hereby\s+)?(?:wishes|wish|would like|is pleased|are pleased|writes?)\s+to\s+(?:notify|inform|announce|advise)[^.]{0,160}?\bthat\b/i, ' ');
     x = x.replace(/\bhereby\s+(?:notifies|informs|announces|advises|wishes to inform)(?:\s+(?:to\s+)?(?:its|the|all)\b[^.]{0,140}?)?\s+that\b/i, ' ');
     x = x.replace(/\b(?:hereby\s+)?(?:notifies|informs|announces)\s+(?:to\s+)?(?:its|the|all)\b[^.]{0,140}?\bthat\b/i, ' ');
     x = x.replace(/\bIn (?:accordance|compliance) with [^,]{0,140},\s*/i, ' ');
     x = x.replace(/\bNOTICE IS HEREBY GIVEN that\b/i, ' ');
+    x = x.replace(/^\s*(?:Consistent with|In line with|In keeping with|Pursuant to|As part of|Accordingly|Consequently|Furthermore|Additionally|In addition|Subsequently|Following this)\b[^,]{0,70},\s*/i, ' ');
     x = x.replace(/\b(?:Further to|Following) (?:our|its|the Company['’]s) (?:earlier |previous )?(?:announcement|notification|disclosure)[^,]{0,120},\s*/i, ' ');
     x = x.replace(/\bthe Company\b/g, company ? company : 'the Company');
     x = x.replace(/\s+/g, ' ').replace(/\s+([,.;:])/g, '$1').trim();
@@ -215,11 +222,11 @@
     else if (kind === 'suspension' || kind === 'resumption') {
       const eff = dateAfter(t, kind === 'suspension' ? 'suspen[^.]{0,120}?(?:effective|with effect from|from|on)' : '(?:lift|resum|restor)[^.]{0,120}?(?:effective|with effect from|from|on)', 30);
       head = kind === 'suspension' ? `Trading in shares suspended on NGX${eff ? ' effective ' + eff : ''}` : `Trading in shares resumes on NGX${eff ? ' from ' + eff : ''}`;
-      const why = sentences(t).find(s => /(pending|ahead of|following|due to|in view of|failure to|consequent upon|to allow|scheme|delist|merger|restructur)/i.test(s) && !BOILER.test(s));
-      if (why) {
-        const w = why.match(/\b((?:pending|ahead of|following|due to|in view of|consequent upon|as a result of|owing to|to allow|for failure to)\b[^.]{8,180})/i);
-        if (w) ctx.push(cap(cut(compress(w[1], co), 200)).replace(/\.?$/, '.'));
-      }
+      const ss = sentences(t).filter(s => !BOILER.test(s));
+      const why = ss.map(s => s.match(/\b(?:This (?:follows|is (?:sequel|pursuant) to)|(?:pending|ahead of|following|due to|in view of|consequent upon|as a result of|owing to|for failure to))\b[^.]{8,220}/i)).find(Boolean);
+      if (why) ctx.push(cap(dot(cut(compress(why[0].replace(/^This (?:follows|is (?:sequel|pursuant) to)\s+/i, 'Follows '), co), 190))));
+      const aim = ss.map(s => s.match(/\bis (?:to enable|to allow|for)\b([^.]{8,200})/i)).find(Boolean);
+      if (aim) ctx.push(cap(dot(cut('To' + (/^\s*to\b/i.test(aim[1]) ? aim[1].replace(/^\s*to/i, '') : ' enable' + aim[1]).replace(/\bthe Company,? and its Registrars\b/i, 'the Registrars').replace(/\bRegistrars determine\b/, 'Registrars to determine'), 170))));
     }
     else if (kind === 'dividend') {
       const typ = /\binterim\b/i.test(t) ? 'Interim' : /\bfinal\b/i.test(t) ? 'Final' : /\bspecial\b/i.test(t) ? 'Special' : '';
@@ -280,9 +287,11 @@
       if (purpose) ctx.push(cap(dot(cut('Board to consider ' + purpose.replace(/^the\s+/i, 'the '), 160))));
     }
     else if (kind === 'boardnotice') {
-      const bm = dateAfter(t, '(?:meeting of (?:the )?Board|Board (?:of Directors )?meeting)[^.]{0,80}?(?:on|hold|held)', 30) || dateAfter(t, 'will (?:hold|be held|take place)[^.]{0,20}?on', 20);
+      const bm = dateAfter(t, '(?:meeting of (?:the )?Board|Board (?:of Directors )?meeting)', 240) || dateAfter(t, 'will (?:hold|be held|take place)', 200);
+      const hybrid = /\bhybrid\b/i.test(t) ? 'Hybrid' : /\bvirtual(?:ly)?\b/i.test(t) ? 'Virtual' : '';
       const purpose = (t.match(/to consider(?: and(?: if thought fit,)? approve)?\s+([^.]{5,160})/i) || [])[1];
       head = `Board meeting${bm ? ' on ' + bm : ''}` + (purpose ? ` to consider ${cut(purpose.replace(/,?\s*amongst other.*$/i, ''), 110)}` : '');
+      F('💻', 'Format', hybrid);
       if (/closed period/i.test(t)) { const s = dateAfter(t, 'closed period[^.]{0,60}?(?:commence|start|begin|effective|from)', 25); F('🔒', 'Closed period from', s); }
     }
     else if (kind === 'boardout') {
