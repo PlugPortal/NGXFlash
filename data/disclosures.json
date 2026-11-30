@@ -1,8 +1,80 @@
 {
  "source": "https://ngxgroup.com/exchange/data/corporate-disclosures/",
- "fetched_at": "2026-11-29T20:58:07Z",
+ "fetched_at": "2026-11-30T14:00:07Z",
  "count": 500,
  "items": [
+  {
+   "company": "CORONATION INSURANCE PLC",
+   "ticker": "WAPIC",
+   "isin": "NGWAPIC00004",
+   "type": "Corporate Actions",
+   "title": "CORONATION INSURANCE PLC - DELISTING AND SCHEME CONSIDERATION PAYMENT",
+   "cat": "governance",
+   "created": "2026-11-30T13:00:05Z",
+   "date": "November 30th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48465_CORONATION_INSURANCE_PLC-DELISTING_AND_SCHEME_CONSIDERATION_PAYMENT_CORPORATE_ACTIONS_NOVEMBER_2026.pdf",
+   "local": "pdfs/48465_CORONATION_INSURANCE_PLC-DELISTING_AND_SCHEME_CONSIDERATION_PAYMENT_CORPORATE_ACTIONS_NOVEMBER_2026.pdf"
+  },
+  {
+   "company": "NIGERIA REAL ESTATE INVESTMENT TRUST FUND",
+   "ticker": "NREIT",
+   "isin": "NGCHDNREIT00",
+   "type": "Financial Statements",
+   "title": "NIGERIA REAL ESTATE INVESTMENT TRUST FUND- QUARTER 3 - FINANCIAL STATEMENT FOR 2026",
+   "cat": "governance",
+   "created": "2026-11-30T11:26:32Z",
+   "date": "November 30th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48468_NIGERIA_REAL_ESTATE_INVESTMENT_TRUST_FUND-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_NOVEMBER_2026.pdf",
+   "local": "pdfs/48468_NIGERIA_REAL_ESTATE_INVESTMENT_TRUST_FUND-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_NOVEMBER_2026.pdf"
+  },
+  {
+   "company": "FCMB GROUP PLC",
+   "ticker": "FCMB",
+   "isin": "NGFCMB000005",
+   "type": "Corporate Actions",
+   "title": "FCMB GROUP PLC - FCMB GROUP PLC - OUTCOME OF BOARD MEETING",
+   "cat": "board",
+   "created": "2026-11-30T10:40:03Z",
+   "date": "November 30th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48466_FCMB_GROUP_PLC-FCMB_GROUP_PLC_-_OUTCOME_OF_BOARD_MEETING_CORPORATE_ACTIONS_NOVEMBER_2026.pdf",
+   "local": "pdfs/48466_FCMB_GROUP_PLC-FCMB_GROUP_PLC_-_OUTCOME_OF_BOARD_MEETING_CORPORATE_ACTIONS_NOVEMBER_2026.pdf"
+  },
+  {
+   "company": "SOVEREIGN TRUST INSURANCE PLC",
+   "ticker": "SOVRENINS",
+   "isin": "NGSOVRENINS5",
+   "type": "Annual General Meeting (AGM)",
+   "title": "SOVEREIGN TRUST INSURANCE PLC - NOTICES OF ANNUAL GENERAL MEETING (AGM) -",
+   "cat": "governance",
+   "created": "2026-11-30T09:45:01Z",
+   "date": "November 30th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48461_SOVEREIGN_TRUST_INSURANCE_PLC-_NOTICES_OF_ANNUAL_GENERAL_MEETING_(AGM)_-__ANNUAL_GENERAL_MEETING_(AGM)_NOVEMBER_2026.pdf",
+   "local": "pdfs/48461_SOVEREIGN_TRUST_INSURANCE_PLC-_NOTICES_OF_ANNUAL_GENERAL_MEETING__AGM__-__ANNUAL_GENERAL_MEETING__AGM__NOVEMBER_2026.pdf"
+  },
+  {
+   "company": "CUTIX PLC.",
+   "ticker": "CUTIX",
+   "isin": "NGCUTIX00002",
+   "type": "Corporate Actions",
+   "title": "CUTIX PLC.-CUTIX PLC - RESOLUTION OF MEETING OF THE BOARD OF DIRECTORS",
+   "cat": "governance",
+   "created": "2026-11-30T09:40:06Z",
+   "date": "November 30th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48463_CUTIX_PLC.-CUTIX_PLC_-_RESOLUTION_OF_MEETING_OF_THE_BOARD_OF_DIRECTORS_CORPORATE_ACTIONS_NOVEMBER_2026.pdf",
+   "local": "pdfs/48463_CUTIX_PLC.-CUTIX_PLC_-_RESOLUTION_OF_MEETING_OF_THE_BOARD_OF_DIRECTORS_CORPORATE_ACTIONS_NOVEMBER_2026.pdf"
+  },
+  {
+   "company": "STANBIC IBTC  HOLDINGS PLC",
+   "ticker": "STANBIC",
+   "isin": "NGSTANBIC003",
+   "type": "Corporate Actions",
+   "title": "STANBIC IBTC HOLDINGS PLC - COMMENCEMENT OF CLOSED PERIOD AND NOTICE OF BOARD MEETING",
+   "cat": "board",
+   "created": "2026-11-30T09:40:04Z",
+   "date": "November 30th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48462_STANBIC_IBTC__HOLDINGS_PLC-COMMENCEMENT_OF_CLOSED_PERIOD_AND_NOTICE_OF_BOARD_MEETING_CORPORATE_ACTIONS_NOVEMBER_2026.pdf",
+   "local": "pdfs/48462_STANBIC_IBTC__HOLDINGS_PLC-COMMENCEMENT_OF_CLOSED_PERIOD_AND_NOTICE_OF_BOARD_MEETING_CORPORATE_ACTIONS_NOVEMBER_2026.pdf"
+  },
   {
    "company": "VFD Group Plc",
    "ticker": "VFDGROUP",
@@ -721,7 +793,7 @@
    "created": "2026-11-20T08:25:05Z",
    "date": "November 20th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48419_E-TRANZACT_INTERNATIONAL_PLC-RESOLUTIONS_PASSED_AT_THE_2026_AGM_CORPORATE_ACTIONS_NOVEMBER_2026.pdf",
-   "local": "pdfs/48419_E-TRANZACT_INTERNATIONAL_PLC-RESOLUTIONS_PASSED_AT_THE_2026_AGM_CORPORATE_ACTIONS_NOVEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "FIDELITY BANK PLC",
@@ -733,7 +805,7 @@
    "created": "2026-11-19T18:42:25Z",
    "date": "November 19th 2026",
    "url": "https://doclib.ngxgroup.com/Listings-site/corporate-disclosure-site/Documents/Fidelity_Bank_Plc_Retirement_and_Appointment_of_CEO_.pdf",
-   "local": "pdfs/Fidelity_Bank_Plc_Retirement_and_Appointment_of_CEO_.pdf"
+   "local": ""
   },
   {
    "company": "AIICO INSURANCE PLC.",
@@ -745,7 +817,7 @@
    "created": "2026-11-19T08:55:02Z",
    "date": "November 19th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48416_AIICO_INSURANCE_PLC.-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_NOVEMBER_2026.pdf",
-   "local": "pdfs/48416_AIICO_INSURANCE_PLC.-_NOTICES_OF_BOARD_MEETING__BM__-_NOTICE_BOARD_MEETING__BM__NOVEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "CORNERSTONE INSURANCE PLC",
@@ -757,7 +829,7 @@
    "created": "2026-11-19T08:50:05Z",
    "date": "November 19th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48417_CORNERSTONE_INSURANCE_PLC-NOTICE_OF_BOARD_MEETING_OF_CORNERSTONE_PLC_CORPORATE_ACTIONS_NOVEMBER_2026.pdf",
-   "local": "pdfs/48417_CORNERSTONE_INSURANCE_PLC-NOTICE_OF_BOARD_MEETING_OF_CORNERSTONE_PLC_CORPORATE_ACTIONS_NOVEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "ACCESS HOLDINGS PLC",
@@ -769,7 +841,7 @@
    "created": "2026-11-18T19:35:36Z",
    "date": "November 18th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/239_NOTIFICATION_OF_INSIDER_DEALING-_Mrs._Adedeji.pdf",
-   "local": "pdfs/239_NOTIFICATION_OF_INSIDER_DEALING-_Mrs._Adedeji.pdf"
+   "local": ""
   },
   {
    "company": "ACCESS HOLDINGS PLC",
@@ -781,7 +853,7 @@
    "created": "2026-11-18T19:35:35Z",
    "date": "November 18th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/239_NOTIFICATION_OF_INSIDER_DEALING-_Mrs._Adedeji.pdf",
-   "local": "pdfs/239_NOTIFICATION_OF_INSIDER_DEALING-_Mrs._Adedeji.pdf"
+   "local": ""
   },
   {
    "company": "ACCESS HOLDINGS PLC",
@@ -793,7 +865,7 @@
    "created": "2026-11-18T19:35:04Z",
    "date": "November 18th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/239_NOTIFICATION_OF_INSIDER_DEALING-_Mr._Bolarinwa_Animashaun.pdf",
-   "local": "pdfs/239_NOTIFICATION_OF_INSIDER_DEALING-_Mr._Bolarinwa_Animashaun.pdf"
+   "local": ""
   },
   {
    "company": "CORNERSTONE INSURANCE PLC",
@@ -5929,78 +6001,6 @@
    "created": "2026-09-30T16:05:34Z",
    "date": "September 30th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/173_Crystalisation_of_Value_Creation_Plan_-_Taiwo_Oluwadare.pdf",
-   "local": ""
-  },
-  {
-   "company": "UAC  OF NIGERIA PLC",
-   "ticker": "UACN",
-   "isin": "NGUACN000006",
-   "type": "DirectorsDealings",
-   "title": "UAC OF NIGERIA PLC - DIRECTORS DEALINGS",
-   "cat": "insider",
-   "created": "2026-09-30T16:05:33Z",
-   "date": "September 30th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/173_Crystalisation_of_Value_Creation_Plan_-_Taiwo_Oluwadare.pdf",
-   "local": ""
-  },
-  {
-   "company": "UAC  OF NIGERIA PLC",
-   "ticker": "UACN",
-   "isin": "NGUACN000006",
-   "type": "DirectorsDealings",
-   "title": "UAC OF NIGERIA PLC - DIRECTORS DEALINGS",
-   "cat": "insider",
-   "created": "2026-09-30T16:05:03Z",
-   "date": "September 30th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/173_Crystalisation_of_Value_Creation_Plan_-_TR.pdf",
-   "local": ""
-  },
-  {
-   "company": "UAC  OF NIGERIA PLC",
-   "ticker": "UACN",
-   "isin": "NGUACN000006",
-   "type": "DirectorsDealings",
-   "title": "UAC OF NIGERIA PLC - DIRECTORS DEALINGS",
-   "cat": "insider",
-   "created": "2026-09-30T16:05:02Z",
-   "date": "September 30th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/173_Crystalisation_of_Value_Creation_Plan_-_TR.pdf",
-   "local": ""
-  },
-  {
-   "company": "UAC  OF NIGERIA PLC",
-   "ticker": "UACN",
-   "isin": "NGUACN000006",
-   "type": "DirectorsDealings",
-   "title": "UAC OF NIGERIA PLC - DIRECTORS DEALINGS",
-   "cat": "insider",
-   "created": "2026-09-30T15:55:02Z",
-   "date": "September 30th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/173_Crystalisation_of_Value_Creation_Plan_-_Asisat_Alfred.pdf",
-   "local": ""
-  },
-  {
-   "company": "UAC  OF NIGERIA PLC",
-   "ticker": "UACN",
-   "isin": "NGUACN000006",
-   "type": "DirectorsDealings",
-   "title": "UAC OF NIGERIA PLC - DIRECTORS DEALINGS",
-   "cat": "insider",
-   "created": "2026-09-30T15:50:34Z",
-   "date": "September 30th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/173_Crystalisation_of_Value_Creation_Plan_-_AW.pdf",
-   "local": ""
-  },
-  {
-   "company": "UAC  OF NIGERIA PLC",
-   "ticker": "UACN",
-   "isin": "NGUACN000006",
-   "type": "DirectorsDealings",
-   "title": "UAC OF NIGERIA PLC - DIRECTORS DEALINGS",
-   "cat": "insider",
-   "created": "2026-09-30T15:50:03Z",
-   "date": "September 30th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/173_Crystalisation_of_Value_Creation_Plan_-_Adaobi_Awe.pdf",
    "local": ""
   }
  ]
