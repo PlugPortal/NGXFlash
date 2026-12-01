@@ -1,8 +1,68 @@
 {
  "source": "https://ngxgroup.com/exchange/data/corporate-disclosures/",
- "fetched_at": "2026-11-30T14:08:48Z",
+ "fetched_at": "2026-12-01T04:51:01Z",
  "count": 500,
  "items": [
+  {
+   "company": "CUTIX PLC.",
+   "ticker": "CUTIX",
+   "isin": "NGCUTIX00002",
+   "type": "Financial Statements",
+   "title": "CUTIX PLC.- QUARTER 2 - FINANCIAL STATEMENT FOR 2027",
+   "cat": "governance",
+   "created": "2026-11-30T17:26:40Z",
+   "date": "November 30th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48472_CUTIX_PLC.-_QUARTER_2_-_FINANCIAL_STATEMENT_FOR_2027_FINANCIAL_STATEMENTS_NOVEMBER_2026.pdf",
+   "local": "pdfs/48472_CUTIX_PLC.-_QUARTER_2_-_FINANCIAL_STATEMENT_FOR_2027_FINANCIAL_STATEMENTS_NOVEMBER_2026.pdf"
+  },
+  {
+   "company": "SEPLAT ENERGY PLC",
+   "ticker": "SEPLAT",
+   "isin": "NGSEPLAT0008",
+   "type": "Corporate Actions",
+   "title": "SEPLAT ENERGY PLC - CORPORATE ANNOUNCEMENT ON TRANSACTION DIVIDEND",
+   "cat": "rights",
+   "created": "2026-11-30T16:25:04Z",
+   "date": "November 30th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48471_SEPLAT_ENERGY_PLC-CORPORATE_ANNOUNCEMENT_ON_TRANSACTION_DIVIDEND_CORPORATE_ACTIONS_NOVEMBER_2026.pdf",
+   "local": "pdfs/48471_SEPLAT_ENERGY_PLC-CORPORATE_ANNOUNCEMENT_ON_TRANSACTION_DIVIDEND_CORPORATE_ACTIONS_NOVEMBER_2026.pdf"
+  },
+  {
+   "company": "SEPLAT ENERGY PLC",
+   "ticker": "SEPLAT",
+   "isin": "NGSEPLAT0008",
+   "type": "Corporate Actions",
+   "title": "SEPLAT ENERGY PLC - COMPLETION OF SALE OF 10 PERCENT OF SEPNU JV TO NNPCL",
+   "cat": "governance",
+   "created": "2026-11-30T16:25:02Z",
+   "date": "November 30th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48470_SEPLAT_ENERGY_PLC-COMPLETION_OF_SALE_OF_10_PERCENT_OF_SEPNU_JV_TO_NNPCL_CORPORATE_ACTIONS_NOVEMBER_2026.pdf",
+   "local": "pdfs/48470_SEPLAT_ENERGY_PLC-COMPLETION_OF_SALE_OF_10_PERCENT_OF_SEPNU_JV_TO_NNPCL_CORPORATE_ACTIONS_NOVEMBER_2026.pdf"
+  },
+  {
+   "company": "SEPLAT ENERGY PLC",
+   "ticker": "SEPLAT",
+   "isin": "NGSEPLAT0008",
+   "type": "Corporate Actions",
+   "title": "SEPLAT ENERGY PLC - NOTICE OF DECISION - SPECIAL TRANSACTION DIVIDEND",
+   "cat": "rights",
+   "created": "2026-11-30T16:20:03Z",
+   "date": "November 30th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48469_SEPLAT_ENERGY_PLC-NOTICE_OF_DECISION_-_SPECIAL_TRANSACTION_DIVIDEND_CORPORATE_ACTIONS_NOVEMBER_2026.pdf",
+   "local": "pdfs/48469_SEPLAT_ENERGY_PLC-NOTICE_OF_DECISION_-_SPECIAL_TRANSACTION_DIVIDEND_CORPORATE_ACTIONS_NOVEMBER_2026.pdf"
+  },
+  {
+   "company": "HBM NIGERIA PLC",
+   "ticker": "HBMNG",
+   "isin": "NGWAPCO00002",
+   "type": "DirectorsDealings",
+   "title": "HBM NIGERIA PLC - DIRECTORS DEALINGS",
+   "cat": "insider",
+   "created": "2026-11-30T16:00:03Z",
+   "date": "November 30th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/195_Notice_of_Share_Dealing_Mr._Gbenga_Oyebode_MFR.pdf",
+   "local": "pdfs/195_Notice_of_Share_Dealing_Mr._Gbenga_Oyebode_MFR.pdf"
+  },
   {
    "company": "CORONATION INSURANCE PLC",
    "ticker": "WAPIC",
@@ -733,7 +793,7 @@
    "created": "2026-11-20T16:11:26Z",
    "date": "November 20th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48424_UNITED_BANK_FOR_AFRICA_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_NOVEMBER_2026.pdf",
-   "local": "pdfs/48424_UNITED_BANK_FOR_AFRICA_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_NOVEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "Caverton Offshore Support Group Plc",
@@ -745,7 +805,7 @@
    "created": "2026-11-20T16:00:02Z",
    "date": "November 20th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48420_CAVERTON_OFFSHORE_SUPPORT_GROUP_PLC-RESIGNATION_OF_EXTERNAL_AUDITOR__CORPORATE_ACTIONS_NOVEMBER_2026.pdf",
-   "local": "pdfs/48420_CAVERTON_OFFSHORE_SUPPORT_GROUP_PLC-RESIGNATION_OF_EXTERNAL_AUDITOR__CORPORATE_ACTIONS_NOVEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "UNITED BANK FOR AFRICA PLC",
@@ -757,7 +817,7 @@
    "created": "2026-11-20T15:51:30Z",
    "date": "November 20th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48423_UNITED_BANK_FOR_AFRICA_PLC-_QUARTER_2_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_NOVEMBER_2026.pdf",
-   "local": "pdfs/48423_UNITED_BANK_FOR_AFRICA_PLC-_QUARTER_2_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_NOVEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "FCMB GROUP PLC",
@@ -769,7 +829,7 @@
    "created": "2026-11-20T12:05:02Z",
    "date": "November 20th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48422_FCMB_GROUP_PLC-FCMB_GROUP_PLC_ANNOUNCES_EARNINGS_RELEASE_FOR_9M_2026_CORPORATE_ACTIONS_NOVEMBER_2026.pdf",
-   "local": "pdfs/48422_FCMB_GROUP_PLC-FCMB_GROUP_PLC_ANNOUNCES_EARNINGS_RELEASE_FOR_9M_2026_CORPORATE_ACTIONS_NOVEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "FCMB GROUP PLC",
@@ -781,7 +841,7 @@
    "created": "2026-11-20T11:31:26Z",
    "date": "November 20th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48421_FCMB_GROUP_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_NOVEMBER_2026.pdf",
-   "local": "pdfs/48421_FCMB_GROUP_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_NOVEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "E-TRANZACT INTERNATIONAL PLC",
@@ -5941,66 +6001,6 @@
    "created": "2026-09-30T16:20:03Z",
    "date": "September 30th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/173_Crystalisation_of_Value_Creation_Plan_-_Adaobi_Awe.pdf",
-   "local": ""
-  },
-  {
-   "company": "PRESTIGE ASSURANCE PLC",
-   "ticker": "PRESTIGE",
-   "isin": "NGPRESTIGE00",
-   "type": "Board Meeting (BM)",
-   "title": "PRESTIGE ASSURANCE PLC - NOTICES OF BOARD MEETING (BM) - NOTICE",
-   "cat": "board",
-   "created": "2026-09-30T16:11:23Z",
-   "date": "September 30th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/47997_PRESTIGE_ASSURANCE_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_SEPTEMBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "HONEYWELL FLOUR MILL PLC",
-   "ticker": "HONYFLOUR",
-   "isin": "NGHONYFLOUR7",
-   "type": "Corporate Actions",
-   "title": "HONEYWELL FLOUR MILL PLC - NOTIFICATION OF CLOSED PERIOD Q2 2026 UFS",
-   "cat": "governance",
-   "created": "2026-09-30T16:11:23Z",
-   "date": "September 30th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/47999_HONEYWELL_FLOUR_MILL_PLC-NOTIFICATION_OF_CLOSED_PERIOD_Q2_2026_UFS___CORPORATE_ACTIONS_SEPTEMBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "AFRICA PRUDENTIAL PLC",
-   "ticker": "AFRIPRUD",
-   "isin": "NGAFRIPRUD04",
-   "type": "Board Meeting (BM)",
-   "title": "AFRICA PRUDENTIAL PLC - NOTICES OF BOARD MEETING (BM) - NOTICE",
-   "cat": "board",
-   "created": "2026-09-30T16:11:21Z",
-   "date": "September 30th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/47988_AFRICA_PRUDENTIAL_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_SEPTEMBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "CUSTODIAN INVESTMENT PLC",
-   "ticker": "CUSTODIAN",
-   "isin": "NGCUSTODYIN6",
-   "type": "Board Meeting (BM)",
-   "title": "CUSTODIAN INVESTMENT PLC - NOTICES OF BOARD MEETING (BM) - NOTICE",
-   "cat": "board",
-   "created": "2026-09-30T16:11:20Z",
-   "date": "September 30th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/47986_CUSTODIAN_INVESTMENT_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_SEPTEMBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "UAC  OF NIGERIA PLC",
-   "ticker": "UACN",
-   "isin": "NGUACN000006",
-   "type": "DirectorsDealings",
-   "title": "UAC OF NIGERIA PLC - DIRECTORS DEALINGS",
-   "cat": "insider",
-   "created": "2026-09-30T16:05:34Z",
-   "date": "September 30th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/173_Crystalisation_of_Value_Creation_Plan_-_Taiwo_Oluwadare.pdf",
    "local": ""
   }
  ]
