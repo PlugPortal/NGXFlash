@@ -1,8 +1,68 @@
 {
  "source": "https://ngxgroup.com/exchange/data/corporate-disclosures/",
- "fetched_at": "2026-12-01T04:51:01Z",
+ "fetched_at": "2026-12-01T23:43:43Z",
  "count": 500,
  "items": [
+  {
+   "company": "DANGOTE PETROLEUM REFINERY AND PETROCHEMICALS FZE",
+   "ticker": "DANGREF",
+   "isin": "NGDANGREF000",
+   "type": "Corporate Actions",
+   "title": "DANGOTE PETROLEUM REFINERY AND PETROCHEMICALS FZE - DIVIDEND ANNOUNCEMENT",
+   "cat": "rights",
+   "created": "2026-12-01T22:00:07Z",
+   "date": "December 1st 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/DPRP_-_Corporate_Actions_Announcement.pdf",
+   "local": "pdfs/DPRP_-_Corporate_Actions_Announcement.pdf"
+  },
+  {
+   "company": "DANGOTE PETROLEUM REFINERY AND PETROCHEMICALS FZE",
+   "ticker": "DANGREF",
+   "isin": "NGDANGREF000",
+   "type": "Corporate Actions",
+   "title": "DANGOTE PETROLEUM REFINERY AND PETROCHEMICALS FZE - CORPORATE ANNOUNCEMENT",
+   "cat": "governance",
+   "created": "2026-12-01T21:55:59Z",
+   "date": "December 1st 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/DPRP_-_Corprate_Announcement.pdf",
+   "local": "pdfs/DPRP_-_Corprate_Announcement.pdf"
+  },
+  {
+   "company": "DANGOTE PETROLEUM REFINERY AND PETROCHEMICALS FZE",
+   "ticker": "DANGREF",
+   "isin": "NGDANGREF000",
+   "type": "Financial Statements",
+   "title": "DANGOTE PETROLEUM REFINERY AND PETROCHEMICALS FZE - UNAUDITED FINANCIAL STATEMENTS FOR THE PERIOD ENDED 30 SEPTEMBER 2026",
+   "cat": "governance",
+   "created": "2026-12-01T21:47:38Z",
+   "date": "December 1st 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/DPRP_-_3RD_QUARTER_2026_UNAUDITED_FINANCIAL_STATEMENTS.pdf",
+   "local": "pdfs/DPRP_-_3RD_QUARTER_2026_UNAUDITED_FINANCIAL_STATEMENTS.pdf"
+  },
+  {
+   "company": "SOVEREIGN TRUST INSURANCE PLC",
+   "ticker": "SOVRENINS",
+   "isin": "NGSOVRENINS5",
+   "type": "Annual General Meeting (AGM)",
+   "title": "SOVEREIGN TRUST INSURANCE PLC - NOTICES OF ANNUAL GENERAL MEETING (AGM)",
+   "cat": "governance",
+   "created": "2026-12-01T16:31:31Z",
+   "date": "December 1st 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48476_SOVEREIGN_TRUST_INSURANCE_PLC-_NOTICES_OF_ANNUAL_GENERAL_MEETING_(AGM)_-__ANNUAL_GENERAL_MEETING_(AGM)_DECEMBER_2026.pdf",
+   "local": "pdfs/48476_SOVEREIGN_TRUST_INSURANCE_PLC-_NOTICES_OF_ANNUAL_GENERAL_MEETING__AGM__-__ANNUAL_GENERAL_MEETING__AGM__DECEMBER_2026.pdf"
+  },
+  {
+   "company": "Airtel Africa Plc",
+   "ticker": "AIRTELAFRI",
+   "isin": "GB00BKDRYJ47",
+   "type": "Corporate Actions",
+   "title": "AIRTEL AFRICA PLC - TOTAL VOTING RIGHTS ANNOUNCEMENT",
+   "cat": "rights",
+   "created": "2026-12-01T16:05:02Z",
+   "date": "December 1st 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48474_AIRTEL_AFRICA_PLC-TOTAL_VOTING_RIGHTS_ANNOUNCEMENT_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+   "local": "pdfs/48474_AIRTEL_AFRICA_PLC-TOTAL_VOTING_RIGHTS_ANNOUNCEMENT_CORPORATE_ACTIONS_DECEMBER_2026.pdf"
+  },
   {
    "company": "CUTIX PLC.",
    "ticker": "CUTIX",
@@ -98,18 +158,6 @@
    "date": "November 30th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48466_FCMB_GROUP_PLC-FCMB_GROUP_PLC_-_OUTCOME_OF_BOARD_MEETING_CORPORATE_ACTIONS_NOVEMBER_2026.pdf",
    "local": "pdfs/48466_FCMB_GROUP_PLC-FCMB_GROUP_PLC_-_OUTCOME_OF_BOARD_MEETING_CORPORATE_ACTIONS_NOVEMBER_2026.pdf"
-  },
-  {
-   "company": "SOVEREIGN TRUST INSURANCE PLC",
-   "ticker": "SOVRENINS",
-   "isin": "NGSOVRENINS5",
-   "type": "Annual General Meeting (AGM)",
-   "title": "SOVEREIGN TRUST INSURANCE PLC - NOTICES OF ANNUAL GENERAL MEETING (AGM)",
-   "cat": "governance",
-   "created": "2026-11-30T09:45:01Z",
-   "date": "November 30th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48461_SOVEREIGN_TRUST_INSURANCE_PLC-_NOTICES_OF_ANNUAL_GENERAL_MEETING_(AGM)_-__ANNUAL_GENERAL_MEETING_(AGM)_NOVEMBER_2026.pdf",
-   "local": "pdfs/48461_SOVEREIGN_TRUST_INSURANCE_PLC-_NOTICES_OF_ANNUAL_GENERAL_MEETING__AGM__-__ANNUAL_GENERAL_MEETING__AGM__NOVEMBER_2026.pdf"
   },
   {
    "company": "CUTIX PLC.",
@@ -733,7 +781,7 @@
    "created": "2026-11-23T09:15:05Z",
    "date": "November 23rd 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48428_UNILEVER_NIGERIA_PLC.-UNILEVER_NIGERIA_PLC_-_NOTIFICATION_OF_ANNOUNCEMENT_CORPORATE_ACTIONS_NOVEMBER_2026.pdf",
-   "local": "pdfs/48428_UNILEVER_NIGERIA_PLC.-UNILEVER_NIGERIA_PLC_-_NOTIFICATION_OF_ANNOUNCEMENT_CORPORATE_ACTIONS_NOVEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "ACCESS HOLDINGS PLC",
@@ -745,7 +793,7 @@
    "created": "2026-11-20T17:55:02Z",
    "date": "November 20th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/239_NOTIFICATION_OF_INSIDER_DEALING-_Mr._Bolarinwa_Animashaun_edited.pdf",
-   "local": "pdfs/239_NOTIFICATION_OF_INSIDER_DEALING-_Mr._Bolarinwa_Animashaun_edited.pdf"
+   "local": ""
   },
   {
    "company": "ACCESS HOLDINGS PLC",
@@ -757,7 +805,7 @@
    "created": "2026-11-20T17:50:02Z",
    "date": "November 20th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/239_NOTIFICATION_OF_INSIDER_DEALING-_Mr._Arinze_Osuachala.pdf",
-   "local": "pdfs/239_NOTIFICATION_OF_INSIDER_DEALING-_Mr._Arinze_Osuachala.pdf"
+   "local": ""
   },
   {
    "company": "MULTI-TREX INTEGRATED FOODS PLC",
@@ -769,7 +817,7 @@
    "created": "2026-11-20T17:41:57Z",
    "date": "November 20th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48425_MULTI-TREX_INTEGRATED_FOODS_PLC-_QUARTER_5_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_NOVEMBER_2026.pdf",
-   "local": "pdfs/48425_MULTI-TREX_INTEGRATED_FOODS_PLC-_QUARTER_5_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_NOVEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "ACCESS HOLDINGS PLC",
@@ -781,7 +829,7 @@
    "created": "2026-11-20T17:40:04Z",
    "date": "November 20th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/239_NOTIFICATION_OF_INSIDER_DEALING-_MR._JOSEPH_OSOGBUE_1_edited.pdf",
-   "local": "pdfs/239_NOTIFICATION_OF_INSIDER_DEALING-_MR._JOSEPH_OSOGBUE_1_edited.pdf"
+   "local": ""
   },
   {
    "company": "UNITED BANK FOR AFRICA PLC",
@@ -5953,54 +6001,6 @@
    "created": "2026-09-30T16:37:07Z",
    "date": "September 30th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/UBA_-_Notification_of_Board_Meeting_and_Closed_Period.pdf",
-   "local": ""
-  },
-  {
-   "company": "UAC  OF NIGERIA PLC",
-   "ticker": "UACN",
-   "isin": "NGUACN000006",
-   "type": "DirectorsDealings",
-   "title": "UAC OF NIGERIA PLC - DIRECTORS DEALINGS",
-   "cat": "insider",
-   "created": "2026-09-30T16:30:04Z",
-   "date": "September 30th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/173_Crystalisation_of_Value_Creation_Plan_-_AW.pdf",
-   "local": ""
-  },
-  {
-   "company": "UAC  OF NIGERIA PLC",
-   "ticker": "UACN",
-   "isin": "NGUACN000006",
-   "type": "DirectorsDealings",
-   "title": "UAC OF NIGERIA PLC - DIRECTORS DEALINGS",
-   "cat": "insider",
-   "created": "2026-09-30T16:25:02Z",
-   "date": "September 30th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/173_Crystalisation_of_Value_Creation_Plan_-_Asisat_Alfred.pdf",
-   "local": ""
-  },
-  {
-   "company": "UAC  OF NIGERIA PLC",
-   "ticker": "UACN",
-   "isin": "NGUACN000006",
-   "type": "DirectorsDealings",
-   "title": "UAC OF NIGERIA PLC - DIRECTORS DEALINGS",
-   "cat": "insider",
-   "created": "2026-09-30T16:21:24Z",
-   "date": "September 30th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/173_Crystalisation_of_Value_Creation_Plan_-_AOB.pdf",
-   "local": ""
-  },
-  {
-   "company": "UAC  OF NIGERIA PLC",
-   "ticker": "UACN",
-   "isin": "NGUACN000006",
-   "type": "DirectorsDealings",
-   "title": "UAC OF NIGERIA PLC - DIRECTORS DEALINGS",
-   "cat": "insider",
-   "created": "2026-09-30T16:20:03Z",
-   "date": "September 30th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/173_Crystalisation_of_Value_Creation_Plan_-_Adaobi_Awe.pdf",
    "local": ""
   }
  ]
