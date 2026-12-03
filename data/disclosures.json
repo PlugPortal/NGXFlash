@@ -1,8 +1,56 @@
 {
  "source": "https://ngxgroup.com/exchange/data/corporate-disclosures/",
- "fetched_at": "2026-12-01T23:43:43Z",
+ "fetched_at": "2026-12-03T04:51:33Z",
  "count": 500,
  "items": [
+  {
+   "company": "VFD Group Plc",
+   "ticker": "VFDGROUP",
+   "isin": "NGVFDGROUP04",
+   "type": "DirectorsDealings",
+   "title": "VFD GROUP PLC - DIRECTORS DEALINGS",
+   "cat": "insider",
+   "created": "2026-12-02T13:55:02Z",
+   "date": "December 2nd 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/247_INSIDER_DEALINGS_BUY_30-_ANCHORIA_SECURITIES_(1)_(1).pdf",
+   "local": "pdfs/247_INSIDER_DEALINGS_BUY_30-_ANCHORIA_SECURITIES__1___1_.pdf"
+  },
+  {
+   "company": "MCNICHOLS CONSOLIDATED PLC",
+   "ticker": "MCNICHOLS",
+   "isin": "NGMCNICHOLS7",
+   "type": "Completion Board Meeting (CBM)",
+   "title": "MCNICHOLS CONSOLIDATED PLC - NOTICES OF COMPLETION BOARD MEETING (CBM)",
+   "cat": "board",
+   "created": "2026-12-02T13:35:06Z",
+   "date": "December 2nd 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48478_MCNICHOLS_CONSOLIDATED_PLC-_NOTICES_OF_COMPLETION_BOARD_MEETING_(CBM)_-__COMPLETION_BOARD_MEETING_(CBM)_DECEMBER_2026.pdf",
+   "local": "pdfs/48478_MCNICHOLS_CONSOLIDATED_PLC-_NOTICES_OF_COMPLETION_BOARD_MEETING__CBM__-__COMPLETION_BOARD_MEETING__CBM__DECEMBER_2026.pdf"
+  },
+  {
+   "company": "OANDO PLC",
+   "ticker": "OANDO",
+   "isin": "NGOANDO00002",
+   "type": "Corporate Actions",
+   "title": "OANDO PLC - OANDO PRESS RELEASE",
+   "cat": "governance",
+   "created": "2026-12-02T07:50:02Z",
+   "date": "December 2nd 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48479_OANDO_PLC-OANDO_PRESS_RELEASE__CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+   "local": "pdfs/48479_OANDO_PLC-OANDO_PRESS_RELEASE__CORPORATE_ACTIONS_DECEMBER_2026.pdf"
+  },
+  {
+   "company": "GUARANTY TRUST HOLDING COMPANY PLC",
+   "ticker": "GTCO",
+   "isin": "NGGTCO000002",
+   "type": "Corporate Actions",
+   "title": "GUARANTY TRUST HOLDING COMPANY PLC - TOTAL VOTING RIGHTS",
+   "cat": "rights",
+   "created": "2026-12-02T07:41:32Z",
+   "date": "December 2nd 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48475_GUARANTY_TRUST_HOLDING_COMPANY_PLC-TOTAL_VOTING_RIGHTS_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+   "local": "pdfs/48475_GUARANTY_TRUST_HOLDING_COMPANY_PLC-TOTAL_VOTING_RIGHTS_CORPORATE_ACTIONS_DECEMBER_2026.pdf"
+  },
   {
    "company": "DANGOTE PETROLEUM REFINERY AND PETROCHEMICALS FZE",
    "ticker": "DANGREF",
@@ -12,8 +60,8 @@
    "cat": "rights",
    "created": "2026-12-01T22:00:07Z",
    "date": "December 1st 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/DPRP_-_Corporate_Actions_Announcement.pdf",
-   "local": "pdfs/DPRP_-_Corporate_Actions_Announcement.pdf"
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/DPRP_-_Corporate_Actions_Announcement_Q3_2026.pdf",
+   "local": "pdfs/DPRP_-_Corporate_Actions_Announcement_Q3_2026.pdf"
   },
   {
    "company": "DANGOTE PETROLEUM REFINERY AND PETROCHEMICALS FZE",
@@ -733,7 +781,7 @@
    "created": "2026-11-23T12:50:02Z",
    "date": "November 23rd 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/198_ZBPLC_Share_Dealing_ZSPF_Nov_20_2026.pdf",
-   "local": "pdfs/198_ZBPLC_Share_Dealing_ZSPF_Nov_20_2026.pdf"
+   "local": ""
   },
   {
    "company": "ZENITH BANK PLC",
@@ -745,7 +793,7 @@
    "created": "2026-11-23T12:45:02Z",
    "date": "November 23rd 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/198_ZBPLC_Share_Dealing_ZSPF_Nov_11_2026.pdf",
-   "local": "pdfs/198_ZBPLC_Share_Dealing_ZSPF_Nov_11_2026.pdf"
+   "local": ""
   },
   {
    "company": "FIRST HOLDCO PLC",
@@ -757,7 +805,7 @@
    "created": "2026-11-23T12:35:02Z",
    "date": "November 23rd 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/65_FirstHoldCo_-_Notification_of_Insider_Dealing_-_Babatunde_Lawanson_Saheed__-_November_2026.pdf",
-   "local": "pdfs/65_FirstHoldCo_-_Notification_of_Insider_Dealing_-_Babatunde_Lawanson_Saheed__-_November_2026.pdf"
+   "local": ""
   },
   {
    "company": "AIICO INSURANCE PLC.",
@@ -769,7 +817,7 @@
    "created": "2026-11-23T12:20:04Z",
    "date": "November 23rd 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48430_AIICO_INSURANCE_PLC.-NOTICE_OF_EXIT_OF_INVESTOR-LEAPFROG_CORPORATE_ACTIONS_NOVEMBER_2026.pdf",
-   "local": "pdfs/48430_AIICO_INSURANCE_PLC.-NOTICE_OF_EXIT_OF_INVESTOR-LEAPFROG_CORPORATE_ACTIONS_NOVEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "UNILEVER NIGERIA PLC.",
@@ -5953,54 +6001,6 @@
    "created": "2026-09-30T16:59:06Z",
    "date": "September 30th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/TRANSCORP_POWER_PLC_-_Q32026_Notice_of_Closed_Period_and_Board_Meeting.pdf",
-   "local": ""
-  },
-  {
-   "company": "SUNU ASSURANCES NIGERIA PLC",
-   "ticker": "SUNUASSUR",
-   "isin": "NGSUNUASSUR6",
-   "type": "Board Meeting (BM)",
-   "title": "SUNU ASSURANCES NIGERIA PLC - NOTICE OF BOARD MEETING AND CLOSED PERIOD",
-   "cat": "board",
-   "created": "2026-09-30T16:51:02Z",
-   "date": "September 30th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/SUNU_ASSURANCES_-_NOTICE_OF_BOARD_MEETING_AND_CLOSED_PERIOD.pdf",
-   "local": ""
-  },
-  {
-   "company": "TOTALENERGIES MARKETING NIGERIA PLC",
-   "ticker": "TOTAL",
-   "isin": "NGTOTAL00001",
-   "type": "Board Meeting (BM)",
-   "title": "TOTALENERGIES MARKETING NIGERIA PLC - NOTICE OF BOARD MEETING AND CLOSED PERIOD",
-   "cat": "board",
-   "created": "2026-09-30T16:47:09Z",
-   "date": "September 30th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/TOTAL_ENERGIES_-_NOTICE_OF_CLOSED_PERIOD.pdf",
-   "local": ""
-  },
-  {
-   "company": "LIVESTOCK FEEDS PLC",
-   "ticker": "LIVESTOCK",
-   "isin": "NGLIVESTOCK5",
-   "type": "Corporate Actions",
-   "title": "LIVESTOCK FEEDS PLC. - PROPOSED CHANGE IN THE SUBSTANTIAL SHAREHOLDING OF LIVESTOCK FEEDS PLC",
-   "cat": "governance",
-   "created": "2026-09-30T16:43:16Z",
-   "date": "September 30th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/Livestock_Feeds_-_Proposed_Change_in_the_Substantial_Shareholding.pdf",
-   "local": ""
-  },
-  {
-   "company": "UNITED BANK FOR AFRICA PLC",
-   "ticker": "UBA",
-   "isin": "NGUBA0000001",
-   "type": "Board Meeting (BM)",
-   "title": "UNITED BANK FOR AFRICA PLC - NOTIFICATION OF BOARD MEETING AND CLOSED PERIOD",
-   "cat": "board",
-   "created": "2026-09-30T16:37:07Z",
-   "date": "September 30th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/UBA_-_Notification_of_Board_Meeting_and_Closed_Period.pdf",
    "local": ""
   }
  ]
