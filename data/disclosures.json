@@ -1,8 +1,116 @@
 {
  "source": "https://ngxgroup.com/exchange/data/corporate-disclosures/",
- "fetched_at": "2026-12-03T04:51:33Z",
+ "fetched_at": "2026-12-04T05:51:58Z",
  "count": 500,
  "items": [
+  {
+   "company": "BETA GLASS PLC",
+   "ticker": "BETAGLAS",
+   "isin": "NGBETAGLAS04",
+   "type": "Corporate Actions",
+   "title": "BETA GLASS PLC - PRESS RELEASE ON CHANGES TO THE BOARD OF DIRECTORS",
+   "cat": "governance",
+   "created": "2026-12-03T21:43:22Z",
+   "date": "December 3rd 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48485_BETA_GLASS_PLC-BETA_GLASS_PLC_-_PRESS_RELEASE_ON_CHANGES_TO_THE_BOARD_OF_DIRECTORS_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+   "local": "pdfs/48485_BETA_GLASS_PLC-BETA_GLASS_PLC_-_PRESS_RELEASE_ON_CHANGES_TO_THE_BOARD_OF_DIRECTORS_CORPORATE_ACTIONS_DECEMBER_2026.pdf"
+  },
+  {
+   "company": "PRESTIGE ASSURANCE PLC",
+   "ticker": "PRESTIGE",
+   "isin": "NGPRESTIGE00",
+   "type": "Corporate Actions",
+   "title": "PRESTIGE ASSURANCE PLC - OUTCOME OF BOARD MEETING",
+   "cat": "board",
+   "created": "2026-12-03T18:48:04Z",
+   "date": "December 3rd 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48484_PRESTIGE_ASSURANCE_PLC-OUTCOME_OF_BOARD_MEETING_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+   "local": "pdfs/48484_PRESTIGE_ASSURANCE_PLC-OUTCOME_OF_BOARD_MEETING_CORPORATE_ACTIONS_DECEMBER_2026.pdf"
+  },
+  {
+   "company": "VFD Group Plc",
+   "ticker": "VFDGROUP",
+   "isin": "NGVFDGROUP04",
+   "type": "DirectorsDealings",
+   "title": "VFD GROUP PLC - DIRECTORS DEALINGS",
+   "cat": "insider",
+   "created": "2026-12-03T17:15:02Z",
+   "date": "December 3rd 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/247_INSIDER_DEALINGS_SELL_DEC_1_OKPALA_CHIBUZO.pdf",
+   "local": "pdfs/247_INSIDER_DEALINGS_SELL_DEC_1_OKPALA_CHIBUZO.pdf"
+  },
+  {
+   "company": "VFD Group Plc",
+   "ticker": "VFDGROUP",
+   "isin": "NGVFDGROUP04",
+   "type": "DirectorsDealings",
+   "title": "VFD GROUP PLC - DIRECTORS DEALINGS",
+   "cat": "insider",
+   "created": "2026-12-03T17:15:01Z",
+   "date": "December 3rd 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/247_INSIDER_DEALINGS_SELL_DEC_1_OKPALA_CHIBUZO.pdf",
+   "local": "pdfs/247_INSIDER_DEALINGS_SELL_DEC_1_OKPALA_CHIBUZO.pdf"
+  },
+  {
+   "company": "VFD Group Plc",
+   "ticker": "VFDGROUP",
+   "isin": "NGVFDGROUP04",
+   "type": "DirectorsDealings",
+   "title": "VFD GROUP PLC - DIRECTORS DEALINGS",
+   "cat": "insider",
+   "created": "2026-12-03T17:10:04Z",
+   "date": "December 3rd 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/247_INSIDER_DEALINGS_BUY_DEC_1-_NONSO.pdf",
+   "local": "pdfs/247_INSIDER_DEALINGS_BUY_DEC_1-_NONSO.pdf"
+  },
+  {
+   "company": "NIGERIA REAL ESTATE INVESTMENT TRUST FUND",
+   "ticker": "NREIT",
+   "isin": "NGCHDNREIT00",
+   "type": "Corporate Actions",
+   "title": "NIGERIA REAL ESTATE INVESTMENT TRUST FUND - Q3 2026 DISTRIBUTION",
+   "cat": "governance",
+   "created": "2026-12-03T15:39:37Z",
+   "date": "December 3rd 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/NREIT_Q3_2026_Distribution.pdf",
+   "local": "pdfs/NREIT_Q3_2026_Distribution.pdf"
+  },
+  {
+   "company": "NIGERIA REAL ESTATE INVESTMENT TRUST FUND",
+   "ticker": "NREIT",
+   "isin": "NGCHDNREIT00",
+   "type": "Corporate Actions",
+   "title": "NIGERIA REAL ESTATE INVESTMENT TRUST FUND - SUCCESSFUL COMPLETION OF SERIES 6 OFFER",
+   "cat": "governance",
+   "created": "2026-12-03T14:55:27Z",
+   "date": "December 3rd 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/NREIT_-_Completion_of_Series_6_Offer.pdf",
+   "local": "pdfs/NREIT_-_Completion_of_Series_6_Offer.pdf"
+  },
+  {
+   "company": "TRIPPLE GEE AND COMPANY PLC.",
+   "ticker": "TRIPPLEG",
+   "isin": "NGTRIPPLEG04",
+   "type": "Annual General Meeting (AGM)",
+   "title": "TRIPPLE GEE AND COMPANY PLC.- NOTICE OF ANNUAL GENERAL MEETING (AGM)",
+   "cat": "governance",
+   "created": "2026-12-03T14:21:30Z",
+   "date": "December 3rd 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48482_TRIPPLE_GEE_AND_COMPANY_PLC.-_NOTICES_OF_ANNUAL_GENERAL_MEETING_(AGM)_-__ANNUAL_GENERAL_MEETING_(AGM)_DECEMBER_2026.pdf",
+   "local": "pdfs/48482_TRIPPLE_GEE_AND_COMPANY_PLC.-_NOTICES_OF_ANNUAL_GENERAL_MEETING__AGM__-__ANNUAL_GENERAL_MEETING__AGM__DECEMBER_2026.pdf"
+  },
+  {
+   "company": "SUNU ASSURANCES NIGERIA PLC",
+   "ticker": "SUNUASSUR",
+   "isin": "NGSUNUASSUR6",
+   "type": "Board Meeting (BM)",
+   "title": "SUNU ASSURANCES NIGERIA PLC - NOTICE OF BOARD MEETING (BM)",
+   "cat": "board",
+   "created": "2026-12-03T08:56:27Z",
+   "date": "December 3rd 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48480_SUNU_ASSURANCES_NIGERIA_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_DECEMBER_2026.pdf",
+   "local": "pdfs/48480_SUNU_ASSURANCES_NIGERIA_PLC-_NOTICES_OF_BOARD_MEETING__BM__-_NOTICE_BOARD_MEETING__BM__DECEMBER_2026.pdf"
+  },
   {
    "company": "VFD Group Plc",
    "ticker": "VFDGROUP",
@@ -685,7 +793,7 @@
    "created": "2026-11-24T14:30:03Z",
    "date": "November 24th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48426_ABC_TRANSPORT_PLC-2026_ANNUAL_GENERAL_MEETING_RESOLUTIONS_CORPORATE_ACTIONS_NOVEMBER_2026.pdf",
-   "local": "pdfs/48426_ABC_TRANSPORT_PLC-2026_ANNUAL_GENERAL_MEETING_RESOLUTIONS_CORPORATE_ACTIONS_NOVEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "SUNU ASSURANCES NIGERIA PLC",
@@ -697,7 +805,7 @@
    "created": "2026-11-24T13:00:03Z",
    "date": "November 24th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48442_SUNU_ASSURANCES_NIGERIA_PLC-BOARD_CHANGES_CORPORATE_ACTIONS_NOVEMBER_2026.pdf",
-   "local": "pdfs/48442_SUNU_ASSURANCES_NIGERIA_PLC-BOARD_CHANGES_CORPORATE_ACTIONS_NOVEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "ECOBANK TRANSNATIONAL INCORPORATED",
@@ -709,7 +817,7 @@
    "created": "2026-11-24T10:35:02Z",
    "date": "November 24th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48440_ECOBANK_TRANSNATIONAL_INCORPORATED-PRESS_RELEASE_EXIT_OF_I_DIRECTORS_CORPORATE_ACTIONS_NOVEMBER_2026.pdf",
-   "local": "pdfs/48440_ECOBANK_TRANSNATIONAL_INCORPORATED-PRESS_RELEASE_EXIT_OF_I_DIRECTORS_CORPORATE_ACTIONS_NOVEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "PZ CUSSONS NIGERIA PLC",
@@ -721,7 +829,7 @@
    "created": "2026-11-24T08:50:07Z",
    "date": "November 24th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48437_PZ_CUSSONS_NIGERIA_PLC-PZCN-_NOTIFICATION_OF_BOARD_CHANGE_CORPORATE_ACTIONS_NOVEMBER_2026.pdf",
-   "local": "pdfs/48437_PZ_CUSSONS_NIGERIA_PLC-PZCN-_NOTIFICATION_OF_BOARD_CHANGE_CORPORATE_ACTIONS_NOVEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "GUINEA INSURANCE PLC.",
@@ -733,7 +841,7 @@
    "created": "2026-11-23T19:40:03Z",
    "date": "November 23rd 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48439_GUINEA_INSURANCE_PLC.-2025_AGM_RESOLUTION_CORPORATE_ACTIONS_NOVEMBER_2026.pdf",
-   "local": "pdfs/48439_GUINEA_INSURANCE_PLC.-2025_AGM_RESOLUTION_CORPORATE_ACTIONS_NOVEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "CORNERSTONE PLC",
@@ -745,7 +853,7 @@
    "created": "2026-11-23T15:06:22Z",
    "date": "November 23rd 2026",
    "url": "https://doclib.ngxgroup.com/Listings-site/corporate-disclosure-site/Documents/Cornerstone_Insurance_Plc_-_Insur_Investments_Transaction_of_Stake_in_AIICO.pdf",
-   "local": "pdfs/Cornerstone_Insurance_Plc_-_Insur_Investments_Transaction_of_Stake_in_AIICO.pdf"
+   "local": ""
   },
   {
    "company": "CORNERSTONE PLC",
@@ -757,7 +865,7 @@
    "created": "2026-11-23T15:04:26Z",
    "date": "November 23rd 2026",
    "url": "https://doclib.ngxgroup.com/Listings-site/corporate-disclosure-site/Documents/Cornerstone_Insurance_Plc_-_Cornerstone_and_AIICO_Merger_Announcement.pdf",
-   "local": "pdfs/Cornerstone_Insurance_Plc_-_Cornerstone_and_AIICO_Merger_Announcement.pdf"
+   "local": ""
   },
   {
    "company": "AIICO INSURANCE PLC.",
@@ -769,7 +877,7 @@
    "created": "2026-11-23T14:10:04Z",
    "date": "November 23rd 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48435_AIICO_INSURANCE_PLC.-PROPOSED_MERGER_CORPORATE_ACTIONS_NOVEMBER_2026.pdf",
-   "local": "pdfs/48435_AIICO_INSURANCE_PLC.-PROPOSED_MERGER_CORPORATE_ACTIONS_NOVEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "ZENITH BANK PLC",
@@ -5893,114 +6001,6 @@
    "created": "2026-09-30T17:11:36Z",
    "date": "September 30th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48006_GUARANTY_TRUST_HOLDING_COMPANY_PLC-TOTAL_VOTING_RIGHTS_CORPORATE_ACTIONS_SEPTEMBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "PZ CUSSONS NIGERIA PLC",
-   "ticker": "PZ",
-   "isin": "NGPZ00000005",
-   "type": "Annual General Meeting (AGM)",
-   "title": "PZ CUSSONS NIGERIA PLC - NOTICE OF ANNUAL GENERAL MEETING (AGM)",
-   "cat": "governance",
-   "created": "2026-09-30T17:11:35Z",
-   "date": "September 30th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48001_PZ_CUSSONS_NIGERIA_PLC-_NOTICES_OF_ANNUAL_GENERAL_MEETING_(AGM)_-__ANNUAL_GENERAL_MEETING_(AGM)_SEPTEMBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "ACCESS HOLDINGS PLC",
-   "ticker": "ACCESSCORP",
-   "isin": "NGACCESS0005",
-   "type": "Board Meeting (BM)",
-   "title": "ACCESS HOLDINGS PLC - NOTICE OF BOARD MEETING AND CLOSED PERIOD",
-   "cat": "board",
-   "created": "2026-09-30T17:07:49Z",
-   "date": "September 30th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/ACCESS_HOLDINGS_PLC_-_Announcement_on_Board_Meeting_DateQ32026.pdf",
-   "local": ""
-  },
-  {
-   "company": "PZ CUSSONS NIGERIA PLC",
-   "ticker": "PZ",
-   "isin": "NGPZ00000005",
-   "type": "Financial Statements",
-   "title": "PZ CUSSONS NIGERIA PLC - QUARTER 1 - FINANCIAL STATEMENT FOR 2027",
-   "cat": "governance",
-   "created": "2026-09-30T17:06:32Z",
-   "date": "September 30th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48007_PZ_CUSSONS_NIGERIA_PLC-_QUARTER_1_-_FINANCIAL_STATEMENT_FOR_2027_FINANCIAL_STATEMENTS_SEPTEMBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "PZ CUSSONS NIGERIA PLC",
-   "ticker": "PZ",
-   "isin": "NGPZ00000005",
-   "type": "Corporate Actions",
-   "title": "PZ CUSSONS NIGERIA PLC - PZCN- NOTIFICATION OF BOARD CHANGE",
-   "cat": "governance",
-   "created": "2026-09-30T17:06:31Z",
-   "date": "September 30th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48003_PZ_CUSSONS_NIGERIA_PLC-PZCN-_NOTIFICATION_OF_BOARD_CHANGE_CORPORATE_ACTIONS_SEPTEMBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "TRANSNATIONAL CORPORATION PLC",
-   "ticker": "TRANSCORP",
-   "isin": "NGTRANSCORP7",
-   "type": "Board Meeting (BM)",
-   "title": "TRANSNATIONAL CORPORATION PLC - NOTICE OF BOARD MEETING AND CLOSED PERIOD",
-   "cat": "board",
-   "created": "2026-09-30T17:02:51Z",
-   "date": "September 30th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/TRANSCORP_PLC_Q32026_Notice_of_Closed_Period_and_Board_Meeting.pdf",
-   "local": ""
-  },
-  {
-   "company": "TRANSCORP HOTELS PLC",
-   "ticker": "TRANSCOHOT",
-   "isin": "NGTRANSHOTL1",
-   "type": "Board Meeting (BM)",
-   "title": "TRANSCORP HOTELS PLC - NOTICE OF BOARD MEETING AND CLOSED PERIOD",
-   "cat": "board",
-   "created": "2026-09-30T17:01:05Z",
-   "date": "September 30th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/TRANSCORP_HOTEL_PLC_-_Q32026_Notice_of_Closed_Period_and_Board_Meeting.pdf",
-   "local": ""
-  },
-  {
-   "company": "PZ CUSSONS NIGERIA PLC",
-   "ticker": "PZ",
-   "isin": "NGPZ00000005",
-   "type": "Corporate Actions",
-   "title": "PZ CUSSONS NIGERIA PLC - PZCN- Q1 FY27 POST BOARD MEETING NOTIFICATION",
-   "cat": "board",
-   "created": "2026-09-30T17:00:08Z",
-   "date": "September 30th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48002_PZ_CUSSONS_NIGERIA_PLC-PZCN-_Q1_FY27_POST_BOARD_MEETING_NOTIFICATION_CORPORATE_ACTIONS_SEPTEMBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "FCMB GROUP PLC",
-   "ticker": "FCMB",
-   "isin": "NGFCMB000005",
-   "type": "Board Meeting (BM)",
-   "title": "FCMB GROUP PLC - NOTICES OF BOARD MEETING (BM) - NOTICE",
-   "cat": "board",
-   "created": "2026-09-30T17:00:07Z",
-   "date": "September 30th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48000_FCMB_GROUP_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_SEPTEMBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "TRANSCORP POWER PLC",
-   "ticker": "TRANSPOWER",
-   "isin": "NGTRANSPOWE3",
-   "type": "Board Meeting (BM)",
-   "title": "TRANSCORP POWER PLC - NOTICE OF BOARD MEETING AND CLOSED PERIOD",
-   "cat": "board",
-   "created": "2026-09-30T16:59:06Z",
-   "date": "September 30th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/TRANSCORP_POWER_PLC_-_Q32026_Notice_of_Closed_Period_and_Board_Meeting.pdf",
    "local": ""
   }
  ]
