@@ -1,8 +1,44 @@
 {
  "source": "https://ngxgroup.com/exchange/data/corporate-disclosures/",
- "fetched_at": "2026-12-04T05:51:58Z",
+ "fetched_at": "2026-12-04T14:42:06Z",
  "count": 500,
  "items": [
+  {
+   "company": "AVA CAPITAL PLC",
+   "ticker": "AVACAP",
+   "isin": "NGAVACAP0009",
+   "type": "DirectorsDealings",
+   "title": "AVA CAPITAL PLC - DIRECTORS DEALINGS",
+   "cat": "insider",
+   "created": "2026-12-04T11:30:02Z",
+   "date": "December 4th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/261_Insider_Share_Dealing_-_Omojaro_Oluwasegun_Yinka.pdf",
+   "local": "pdfs/261_Insider_Share_Dealing_-_Omojaro_Oluwasegun_Yinka.pdf"
+  },
+  {
+   "company": "DANGOTE PETROLEUM REFINERY AND PETROCHEMICALS FZE",
+   "ticker": "DANGREF",
+   "isin": "NGDANGREF000",
+   "type": "Corporate Actions",
+   "title": "DANGOTE PETROLEUM REFINERY AND PETROCHEMICALS FZE - BOARD PROFILE ANNOUNCEMENT",
+   "cat": "governance",
+   "created": "2026-12-04T09:15:28Z",
+   "date": "December 4th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/DPRP_BOARD_PROFILE_ANNOUNCEMENT.pdf",
+   "local": "pdfs/DPRP_BOARD_PROFILE_ANNOUNCEMENT.pdf"
+  },
+  {
+   "company": "EUNISELL INTERLINKED PLC",
+   "ticker": "EUNISELL",
+   "isin": "NGINTERLINK3",
+   "type": "Corporate Actions",
+   "title": "EUNISELL INTERLINKED PLC - 2026 AGM RESOLUTION",
+   "cat": "governance",
+   "created": "2026-12-04T09:05:03Z",
+   "date": "December 4th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48486_EUNISELL_INTERLINKED_PLC-2026_AGM_RESOLUTION_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+   "local": "pdfs/48486_EUNISELL_INTERLINKED_PLC-2026_AGM_RESOLUTION_CORPORATE_ACTIONS_DECEMBER_2026.pdf"
+  },
   {
    "company": "BETA GLASS PLC",
    "ticker": "BETAGLAS",
@@ -757,7 +793,7 @@
    "created": "2026-11-24T17:00:04Z",
    "date": "November 24th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/65_FirstHoldCo_-_Notification_of_Insider_Dealing_-_Ike_Onyia__-_November_2026_.pdf",
-   "local": "pdfs/65_FirstHoldCo_-_Notification_of_Insider_Dealing_-_Ike_Onyia__-_November_2026_.pdf"
+   "local": ""
   },
   {
    "company": "FIRST HOLDCO PLC",
@@ -769,7 +805,7 @@
    "created": "2026-11-24T16:35:04Z",
    "date": "November 24th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/65_FirstHoldCo_-_Notification_of_Insider_Dealing_-_Gbenga_Falokun_-_November_2026_.pdf",
-   "local": "pdfs/65_FirstHoldCo_-_Notification_of_Insider_Dealing_-_Gbenga_Falokun_-_November_2026_.pdf"
+   "local": ""
   },
   {
    "company": "NIGERIAN ENAMELWARE PLC.",
@@ -781,7 +817,7 @@
    "created": "2026-11-24T14:51:38Z",
    "date": "November 24th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48444_NIGERIAN_ENAMELWARE_PLC.-_QUARTER_2_-_FINANCIAL_STATEMENT_FOR_2027_FINANCIAL_STATEMENTS_NOVEMBER_2026.pdf",
-   "local": "pdfs/48444_NIGERIAN_ENAMELWARE_PLC.-_QUARTER_2_-_FINANCIAL_STATEMENT_FOR_2027_FINANCIAL_STATEMENTS_NOVEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "ABC TRANSPORT PLC",
@@ -5965,42 +6001,6 @@
    "created": "2026-09-30T17:15:06Z",
    "date": "September 30th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48008_DANGOTE_CEMENT_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_SEPTEMBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "PZ CUSSONS NIGERIA PLC",
-   "ticker": "PZ",
-   "isin": "NGPZ00000005",
-   "type": "Corporate Actions",
-   "title": "PZ CUSSONS NIGERIA PLC - PZCN- EXPLANATORY NOTE",
-   "cat": "governance",
-   "created": "2026-09-30T17:15:04Z",
-   "date": "September 30th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48005_PZ_CUSSONS_NIGERIA_PLC-PZCN-_EXPLANATORY_NOTE_CORPORATE_ACTIONS_SEPTEMBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "PZ CUSSONS NIGERIA PLC",
-   "ticker": "PZ",
-   "isin": "NGPZ00000005",
-   "type": "Corporate Actions",
-   "title": "PZ CUSSONS NIGERIA PLC - PZCN- SCRIP DIVIDEND ELECTION FORM",
-   "cat": "rights",
-   "created": "2026-09-30T17:15:03Z",
-   "date": "September 30th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48004_PZ_CUSSONS_NIGERIA_PLC-PZCN-_SCRIP_DIVIDEND_ELECTION_FORM_CORPORATE_ACTIONS_SEPTEMBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "GUARANTY TRUST HOLDING COMPANY PLC",
-   "ticker": "GTCO",
-   "isin": "NGGTCO000002",
-   "type": "Corporate Actions",
-   "title": "GUARANTY TRUST HOLDING COMPANY PLC - TOTAL VOTING RIGHTS",
-   "cat": "rights",
-   "created": "2026-09-30T17:11:36Z",
-   "date": "September 30th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48006_GUARANTY_TRUST_HOLDING_COMPANY_PLC-TOTAL_VOTING_RIGHTS_CORPORATE_ACTIONS_SEPTEMBER_2026.pdf",
    "local": ""
   }
  ]
