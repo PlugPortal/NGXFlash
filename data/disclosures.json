@@ -1,8 +1,56 @@
 {
  "source": "https://ngxgroup.com/exchange/data/corporate-disclosures/",
- "fetched_at": "2026-12-04T14:42:06Z",
+ "fetched_at": "2026-12-04T22:13:15Z",
  "count": 500,
  "items": [
+  {
+   "company": "ZENITH BANK PLC",
+   "ticker": "ZENITHBANK",
+   "isin": "NGZENITHBNK9",
+   "type": "DirectorsDealings",
+   "title": "ZENITH BANK PLC - DIRECTORS DEALINGS",
+   "cat": "insider",
+   "created": "2026-12-04T18:45:04Z",
+   "date": "December 4th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/198_ZBPLC_Share_Dealing_ZSPF_Dec_4_2026.pdf",
+   "local": "pdfs/198_ZBPLC_Share_Dealing_ZSPF_Dec_4_2026.pdf"
+  },
+  {
+   "company": "AXA Mansard Insurance Plc",
+   "ticker": "MANSARD",
+   "isin": "NGGTASSURE05",
+   "type": "EarningForcast",
+   "title": "AXA MANSARD INSURANCE PLC - EARNINGFORCAST",
+   "cat": "governance",
+   "created": "2026-12-04T16:40:04Z",
+   "date": "December 4th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/103_Q1_2027_EARNINGS_FORECAST-_NGX-signed.pdf",
+   "local": "pdfs/103_Q1_2027_EARNINGS_FORECAST-_NGX-signed.pdf"
+  },
+  {
+   "company": "SOVEREIGN TRUST INSURANCE PLC",
+   "ticker": "SOVRENINS",
+   "isin": "NGSOVRENINS5",
+   "type": "EarningForcast",
+   "title": "SOVEREIGN TRUST INSURANCE PLC - EARNINGFORCAST",
+   "cat": "governance",
+   "created": "2026-12-04T15:40:10Z",
+   "date": "December 4th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/158_PROFIT_FORECAST_FOR_THE_Q4_2026.pdf",
+   "local": "pdfs/158_PROFIT_FORECAST_FOR_THE_Q4_2026.pdf"
+  },
+  {
+   "company": "SOVEREIGN TRUST INSURANCE PLC",
+   "ticker": "SOVRENINS",
+   "isin": "NGSOVRENINS5",
+   "type": "EarningForcast",
+   "title": "SOVEREIGN TRUST INSURANCE PLC - EARNINGFORCAST",
+   "cat": "governance",
+   "created": "2026-12-04T15:40:06Z",
+   "date": "December 4th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/158_PROFIT_FORCAST_FOR_THE_Q3_2026.pdf",
+   "local": "pdfs/158_PROFIT_FORCAST_FOR_THE_Q3_2026.pdf"
+  },
   {
    "company": "AVA CAPITAL PLC",
    "ticker": "AVACAP",
@@ -745,7 +793,7 @@
    "created": "2026-11-25T12:45:02Z",
    "date": "November 25th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48443_PRESCO_PLC-PRESCO_PLC_-_APPOINTMENT_OF_MANAGING_DIRECTOR__CORPORATE_ACTIONS_NOVEMBER_2026.pdf",
-   "local": "pdfs/48443_PRESCO_PLC-PRESCO_PLC_-_APPOINTMENT_OF_MANAGING_DIRECTOR__CORPORATE_ACTIONS_NOVEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "Airtel Africa Plc",
@@ -757,7 +805,7 @@
    "created": "2026-11-25T12:35:10Z",
    "date": "November 25th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48441_AIRTEL_AFRICA_PLC-NOTIFICATION_OF_TRANSACTION_IN_OWN_SHARES_CORPORATE_ACTIONS_NOVEMBER_2026.pdf",
-   "local": "pdfs/48441_AIRTEL_AFRICA_PLC-NOTIFICATION_OF_TRANSACTION_IN_OWN_SHARES_CORPORATE_ACTIONS_NOVEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "FIRST HOLDCO PLC",
@@ -769,7 +817,7 @@
    "created": "2026-11-24T17:10:03Z",
    "date": "November 24th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/65_FirstHoldCo_-_Notification_of_Insider_Dealing_-_Nnaemeka_Ejeh_-_November_2026_.pdf",
-   "local": "pdfs/65_FirstHoldCo_-_Notification_of_Insider_Dealing_-_Nnaemeka_Ejeh_-_November_2026_.pdf"
+   "local": ""
   },
   {
    "company": "FIRST HOLDCO PLC",
@@ -781,7 +829,7 @@
    "created": "2026-11-24T17:05:03Z",
    "date": "November 24th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/65_FirstHoldCo_-_Notification_of_Insider_Dealing_-_Idris_Ado_Ibrahim_-_November_2026_.pdf",
-   "local": "pdfs/65_FirstHoldCo_-_Notification_of_Insider_Dealing_-_Idris_Ado_Ibrahim_-_November_2026_.pdf"
+   "local": ""
   },
   {
    "company": "FIRST HOLDCO PLC",
@@ -5953,54 +6001,6 @@
    "created": "2026-09-30T17:25:03Z",
    "date": "September 30th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/215_NGX_Insider_Notification-Chioma_Ike.pdf",
-   "local": ""
-  },
-  {
-   "company": "MTN Nigeria Communications Plc",
-   "ticker": "MTNN",
-   "isin": "NGMTNN000002",
-   "type": "DirectorsDealings",
-   "title": "MTN NIGERIA COMMUNICATIONS PLC - DIRECTORS DEALINGS",
-   "cat": "insider",
-   "created": "2026-09-30T17:25:02Z",
-   "date": "September 30th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/215_NGX_Insider_Notification-Chioma_Ike.pdf",
-   "local": ""
-  },
-  {
-   "company": "AXA Mansard Insurance Plc",
-   "ticker": "MANSARD",
-   "isin": "NGGTASSURE05",
-   "type": "Board Meeting (BM)",
-   "title": "AXA MANSARD INSURANCE PLC - NOTICES OF BOARD MEETING (BM) - NOTICE",
-   "cat": "board",
-   "created": "2026-09-30T17:25:02Z",
-   "date": "September 30th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48009_AXA_MANSARD_INSURANCE_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_SEPTEMBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "MTN Nigeria Communications Plc",
-   "ticker": "MTNN",
-   "isin": "NGMTNN000002",
-   "type": "DirectorsDealings",
-   "title": "MTN NIGERIA COMMUNICATIONS PLC - DIRECTORS DEALINGS",
-   "cat": "insider",
-   "created": "2026-09-30T17:20:03Z",
-   "date": "September 30th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/215_MTN_Nigeria_Communications_Plc_Share_Dealing_-_Saidat_Badru_.pdf",
-   "local": ""
-  },
-  {
-   "company": "DANGOTE CEMENT PLC",
-   "ticker": "DANGCEM",
-   "isin": "NGDANGCEM008",
-   "type": "Board Meeting (BM)",
-   "title": "DANGOTE CEMENT PLC - NOTICES OF BOARD MEETING (BM) - NOTICE",
-   "cat": "board",
-   "created": "2026-09-30T17:15:06Z",
-   "date": "September 30th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48008_DANGOTE_CEMENT_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_SEPTEMBER_2026.pdf",
    "local": ""
   }
  ]
