@@ -1,8 +1,68 @@
 {
  "source": "https://ngxgroup.com/exchange/data/corporate-disclosures/",
- "fetched_at": "2026-12-04T22:13:15Z",
+ "fetched_at": "2026-12-08T17:14:04Z",
  "count": 500,
  "items": [
+  {
+   "company": "LINKAGE ASSURANCE PLC",
+   "ticker": "LINKASSURE",
+   "isin": "NGLINKASSUR7",
+   "type": "EarningForcast",
+   "title": "LINKAGE ASSURANCE PLC - EARNINGFORCAST",
+   "cat": "governance",
+   "created": "2026-12-08T15:25:02Z",
+   "date": "December 8th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/100_CERTIFICATION_FOR_EARNINGS_FORECAST_FOR_FIRST_QUARTER_2027.pdf",
+   "local": "pdfs/100_CERTIFICATION_FOR_EARNINGS_FORECAST_FOR_FIRST_QUARTER_2027.pdf"
+  },
+  {
+   "company": "PZ CUSSONS NIGERIA PLC",
+   "ticker": "PZ",
+   "isin": "NGPZ00000005",
+   "type": "Board Meeting (BM)",
+   "title": "PZ CUSSONS NIGERIA PLC - NOTICES OF BOARD MEETING (BM) - NOTICE",
+   "cat": "board",
+   "created": "2026-12-08T14:25:02Z",
+   "date": "December 8th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48489_PZ_CUSSONS_NIGERIA_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_DECEMBER_2026.pdf",
+   "local": "pdfs/48489_PZ_CUSSONS_NIGERIA_PLC-_NOTICES_OF_BOARD_MEETING__BM__-_NOTICE_BOARD_MEETING__BM__DECEMBER_2026.pdf"
+  },
+  {
+   "company": "MORISON INDUSTRIES PLC.",
+   "ticker": "MORISON",
+   "isin": "NGMORISON000",
+   "type": "Corporate Actions",
+   "title": "MORISON INDUSTRIES PLC.-RESOLUTIONS PASSED AT 71ST AGM OF MORISON PLC",
+   "cat": "governance",
+   "created": "2026-12-08T12:51:22Z",
+   "date": "December 8th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48492_MORISON_INDUSTRIES_PLC.-RESOLUTIONS_PASSED_AT_71ST_AGM_OF_MORISON_PLC_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+   "local": "pdfs/48492_MORISON_INDUSTRIES_PLC.-RESOLUTIONS_PASSED_AT_71ST_AGM_OF_MORISON_PLC_CORPORATE_ACTIONS_DECEMBER_2026.pdf"
+  },
+  {
+   "company": "SEPLAT ENERGY PLC",
+   "ticker": "SEPLAT",
+   "isin": "NGSEPLAT0008",
+   "type": "Corporate Actions",
+   "title": "SEPLAT ENERGY PLC - CURRENCY EXCHANGE RATE FOR SPECIAL TRANSACTION DIVIDEND",
+   "cat": "rights",
+   "created": "2026-12-08T10:36:42Z",
+   "date": "December 8th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48491_SEPLAT_ENERGY_PLC-CURRENCY_EXCHANGE_RATE_FOR_SPECIAL_TRANSACTION_DIVIDEND_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+   "local": "pdfs/48491_SEPLAT_ENERGY_PLC-CURRENCY_EXCHANGE_RATE_FOR_SPECIAL_TRANSACTION_DIVIDEND_CORPORATE_ACTIONS_DECEMBER_2026.pdf"
+  },
+  {
+   "company": "Airtel Africa Plc",
+   "ticker": "AIRTELAFRI",
+   "isin": "GB00BKDRYJ47",
+   "type": "Corporate Actions",
+   "title": "AIRTEL AFRICA PLC - NOTIFICATION OF TRANSACTION IN OWN SHARES",
+   "cat": "buyback",
+   "created": "2026-12-08T10:36:40Z",
+   "date": "December 8th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48490_AIRTEL_AFRICA_PLC-NOTIFICATION_OF_TRANSACTION_IN_OWN_SHARES_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+   "local": "pdfs/48490_AIRTEL_AFRICA_PLC-NOTIFICATION_OF_TRANSACTION_IN_OWN_SHARES_CORPORATE_ACTIONS_DECEMBER_2026.pdf"
+  },
   {
    "company": "ZENITH BANK PLC",
    "ticker": "ZENITHBANK",
@@ -733,7 +793,7 @@
    "created": "2026-11-25T16:35:03Z",
    "date": "November 25th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/236_CardinalStone_Partners_Ltd_-_Share_Dealing_Notification.pdf",
-   "local": "pdfs/236_CardinalStone_Partners_Ltd_-_Share_Dealing_Notification.pdf"
+   "local": ""
   },
   {
    "company": "ETERNA PLC.",
@@ -745,7 +805,7 @@
    "created": "2026-11-25T15:15:02Z",
    "date": "November 25th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/61_NOTIFICATION_OF_DIRECTOR_DEALING_OKECHUKWU_ASHIEGBU.25.11.2026.pdf",
-   "local": "pdfs/61_NOTIFICATION_OF_DIRECTOR_DEALING_OKECHUKWU_ASHIEGBU.25.11.2026.pdf"
+   "local": ""
   },
   {
    "company": "SUNU ASSURANCES NIGERIA PLC",
@@ -757,7 +817,7 @@
    "created": "2026-11-25T15:05:05Z",
    "date": "November 25th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48447_SUNU_ASSURANCES_NIGERIA_PLC-NOTICE_OF_APPOINTMENT_OF_BOARD_CHAIRMAN_CORPORATE_ACTIONS_NOVEMBER_2026.pdf",
-   "local": "pdfs/48447_SUNU_ASSURANCES_NIGERIA_PLC-NOTICE_OF_APPOINTMENT_OF_BOARD_CHAIRMAN_CORPORATE_ACTIONS_NOVEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "CUTIX PLC.",
@@ -769,7 +829,7 @@
    "created": "2026-11-25T15:05:04Z",
    "date": "November 25th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48446_CUTIX_PLC.-CUTIX_PLC_-_NOTIFICATION_OF_APPOINTMENT_OF_EXTERNAL_AUDITORS__CORPORATE_ACTIONS_NOVEMBER_2026.pdf",
-   "local": "pdfs/48446_CUTIX_PLC.-CUTIX_PLC_-_NOTIFICATION_OF_APPOINTMENT_OF_EXTERNAL_AUDITORS__CORPORATE_ACTIONS_NOVEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "MCNICHOLS CONSOLIDATED PLC",
@@ -781,7 +841,7 @@
    "created": "2026-11-25T13:00:03Z",
    "date": "November 25th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48445_MCNICHOLS_CONSOLIDATED_PLC-PROPOSED_RIGHTS_ISSUE_AND_PUBLIC_OFFER_CORPORATE_ACTIONS_NOVEMBER_2026.pdf",
-   "local": "pdfs/48445_MCNICHOLS_CONSOLIDATED_PLC-PROPOSED_RIGHTS_ISSUE_AND_PUBLIC_OFFER_CORPORATE_ACTIONS_NOVEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "PRESCO PLC",
@@ -5941,66 +6001,6 @@
    "created": "2026-10-02T08:15:04Z",
    "date": "October 2nd 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/173_Crystalisation_of_Value_Creation_Plan_-_TR.pdf",
-   "local": ""
-  },
-  {
-   "company": "ABC TRANSPORT PLC",
-   "ticker": "ABCTRANS",
-   "isin": "NGABCTRANS01",
-   "type": "DirectorsDealings",
-   "title": "ABC TRANSPORT PLC - DIRECTORS DEALINGS",
-   "cat": "insider",
-   "created": "2026-10-01T13:25:04Z",
-   "date": "October 1st 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/4_NOTIFICATION_OF_SHAREDEALING_BY_DIRECTOR.pdf",
-   "local": ""
-  },
-  {
-   "company": "Airtel Africa Plc",
-   "ticker": "AIRTELAFRI",
-   "isin": "GB00BKDRYJ47",
-   "type": "Corporate Actions",
-   "title": "AIRTEL AFRICA PLC - AIRTEL MONEY ANNOUNCEMENT OF OFFER PRICE",
-   "cat": "governance",
-   "created": "2026-10-01T09:25:05Z",
-   "date": "October 1st 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48014_AIRTEL_AFRICA_PLC-AIRTEL_MONEY_ANNOUNCEMENT_OF_OFFER_PRICE_CORPORATE_ACTIONS_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "SEPLAT ENERGY PLC",
-   "ticker": "SEPLAT",
-   "isin": "NGSEPLAT0008",
-   "type": "Corporate Actions",
-   "title": "SEPLAT ENERGY PLC - NOTIFICATION OF SHARE DEALING BY PDMR - MR. TONY ELUMELU",
-   "cat": "insider",
-   "created": "2026-09-30T18:25:04Z",
-   "date": "September 30th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48011_SEPLAT_ENERGY_PLC-NOTIFICATION_OF_SHARE_DEALING_BY_PDMR_-_MR._TONY_ELUMELU_CORPORATE_ACTIONS_SEPTEMBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "MTN Nigeria Communications Plc",
-   "ticker": "MTNN",
-   "isin": "NGMTNN000002",
-   "type": "DirectorsDealings",
-   "title": "MTN NIGERIA COMMUNICATIONS PLC - DIRECTORS DEALINGS",
-   "cat": "insider",
-   "created": "2026-09-30T17:30:05Z",
-   "date": "September 30th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/215_NGX_Insider_Notification-Osebi_Joyce_Ufot.pdf",
-   "local": ""
-  },
-  {
-   "company": "MTN Nigeria Communications Plc",
-   "ticker": "MTNN",
-   "isin": "NGMTNN000002",
-   "type": "DirectorsDealings",
-   "title": "MTN NIGERIA COMMUNICATIONS PLC - DIRECTORS DEALINGS",
-   "cat": "insider",
-   "created": "2026-09-30T17:25:03Z",
-   "date": "September 30th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/215_NGX_Insider_Notification-Chioma_Ike.pdf",
    "local": ""
   }
  ]
