@@ -1,8 +1,68 @@
 {
  "source": "https://ngxgroup.com/exchange/data/corporate-disclosures/",
- "fetched_at": "2026-12-08T17:14:04Z",
+ "fetched_at": "2026-12-09T18:51:46Z",
  "count": 500,
  "items": [
+  {
+   "company": "SUNU ASSURANCES NIGERIA PLC",
+   "ticker": "SUNUASSUR",
+   "isin": "NGSUNUASSUR6",
+   "type": "EarningForcast",
+   "title": "SUNU ASSURANCES NIGERIA PLC - EARNINGFORCAST",
+   "cat": "governance",
+   "created": "2026-12-09T14:10:03Z",
+   "date": "December 9th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/60_Earning_Forecasst_2027-First_Quarter.pdf",
+   "local": "pdfs/60_Earning_Forecasst_2027-First_Quarter.pdf"
+  },
+  {
+   "company": "RED STAR EXPRESS PLC",
+   "ticker": "REDSTAREX",
+   "isin": "NGREDSTAREX9",
+   "type": "EarningForcast",
+   "title": "RED STAR EXPRESS PLC - EARNINGFORCAST",
+   "cat": "governance",
+   "created": "2026-12-09T12:40:03Z",
+   "date": "December 9th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/146_4th_QUARTER_PROJECTION_-2027_FY_(1).pdf",
+   "local": "pdfs/146_4th_QUARTER_PROJECTION_-2027_FY__1_.pdf"
+  },
+  {
+   "company": "FCMB GROUP PLC",
+   "ticker": "FCMB",
+   "isin": "NGFCMB000005",
+   "type": "EarningForcast",
+   "title": "FCMB GROUP PLC - EARNINGFORCAST",
+   "cat": "governance",
+   "created": "2026-12-09T09:30:02Z",
+   "date": "December 9th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/66_FCMB_GROUP_PLC_1Q2027_EARNINGS_FORECAST.pdf",
+   "local": "pdfs/66_FCMB_GROUP_PLC_1Q2027_EARNINGS_FORECAST.pdf"
+  },
+  {
+   "company": "Caverton Offshore Support Group Plc",
+   "ticker": "CAVERTON",
+   "isin": "NGCAVERTON07",
+   "type": "Corporate Actions",
+   "title": "CAVERTON OFFSHORE SUPPORT GROUP PLC - APPOINTMENT OF EXTERNAL AUDITORS",
+   "cat": "governance",
+   "created": "2026-12-09T09:20:02Z",
+   "date": "December 9th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48493_CAVERTON_OFFSHORE_SUPPORT_GROUP_PLC-APPOINTMENT_OF_EXTERNAL_AUDITORS_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+   "local": "pdfs/48493_CAVERTON_OFFSHORE_SUPPORT_GROUP_PLC-APPOINTMENT_OF_EXTERNAL_AUDITORS_CORPORATE_ACTIONS_DECEMBER_2026.pdf"
+  },
+  {
+   "company": "FIDELITY BANK PLC",
+   "ticker": "FIDELITYBK",
+   "isin": "NGFIDELITYB5",
+   "type": "Financial Statements",
+   "title": "FIDELITY BANK PLC - QUARTER 2 - FINANCIAL STATEMENT FOR 2026",
+   "cat": "governance",
+   "created": "2026-12-09T08:11:32Z",
+   "date": "December 9th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48494_FIDELITY_BANK_PLC-_QUARTER_2_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_DECEMBER_2026.pdf",
+   "local": "pdfs/48494_FIDELITY_BANK_PLC-_QUARTER_2_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_DECEMBER_2026.pdf"
+  },
   {
    "company": "LINKAGE ASSURANCE PLC",
    "ticker": "LINKASSURE",
@@ -733,7 +793,7 @@
    "created": "2026-11-26T15:45:02Z",
    "date": "November 26th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/247_INSIDER_DEALINGS_25th_-_MADIBA_CONSTRUCTION_LIMITED_(1)_-_Copy_(1)_(1).pdf",
-   "local": "pdfs/247_INSIDER_DEALINGS_25th_-_MADIBA_CONSTRUCTION_LIMITED__1__-_Copy__1___1_.pdf"
+   "local": ""
   },
   {
    "company": "VFD Group Plc",
@@ -745,7 +805,7 @@
    "created": "2026-11-26T15:35:02Z",
    "date": "November 26th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/247_INSIDER_DEALINGS_SELL_26_-_ANCHORIA_SECURITIES_LTD-_Copy_(2)_(1).pdf",
-   "local": "pdfs/247_INSIDER_DEALINGS_SELL_26_-_ANCHORIA_SECURITIES_LTD-_Copy__2___1_.pdf"
+   "local": ""
   },
   {
    "company": "VFD Group Plc",
@@ -757,7 +817,7 @@
    "created": "2026-11-26T15:20:04Z",
    "date": "November 26th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48453_VFD_GROUP_PLC-VFD_GROUP-CORPORATE_DISCLOSURE_CORPORATE_ACTIONS_NOVEMBER_2026.pdf",
-   "local": "pdfs/48453_VFD_GROUP_PLC-VFD_GROUP-CORPORATE_DISCLOSURE_CORPORATE_ACTIONS_NOVEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "PRESTIGE ASSURANCE PLC",
@@ -769,7 +829,7 @@
    "created": "2026-11-26T09:40:02Z",
    "date": "November 26th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48450_PRESTIGE_ASSURANCE_PLC-NOTICE_OF_BOARD_MEETING__CORPORATE_ACTIONS_NOVEMBER_2026.pdf",
-   "local": "pdfs/48450_PRESTIGE_ASSURANCE_PLC-NOTICE_OF_BOARD_MEETING__CORPORATE_ACTIONS_NOVEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "ABBEY BANK PLC",
@@ -781,7 +841,7 @@
    "created": "2026-11-26T09:35:03Z",
    "date": "November 26th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48449_ABBEY_BANK_PLC-ANNOUNCEMENT_OF_CHANGE_OF_BRAND_IDENTITY_CORPORATE_ACTIONS_NOVEMBER_2026.pdf",
-   "local": "pdfs/48449_ABBEY_BANK_PLC-ANNOUNCEMENT_OF_CHANGE_OF_BRAND_IDENTITY_CORPORATE_ACTIONS_NOVEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "NIGERIAN EXCHANGE GROUP PLC",
@@ -5941,66 +6001,6 @@
    "created": "2026-10-02T09:45:05Z",
    "date": "October 2nd 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48012_LIVESTOCK_FEEDS_PLC.-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "NPF MICROFINANCE BANK PLC",
-   "ticker": "NPFMCRFBK",
-   "isin": "NGNPFMCRFBK0",
-   "type": "Board Meeting (BM)",
-   "title": "NPF MICROFINANCE BANK PLC - NOTICES OF BOARD MEETING (BM) - NOTICE",
-   "cat": "board",
-   "created": "2026-10-02T09:40:03Z",
-   "date": "October 2nd 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48010_NPF_MICROFINANCE_BANK_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "Airtel Africa Plc",
-   "ticker": "AIRTELAFRI",
-   "isin": "GB00BKDRYJ47",
-   "type": "Corporate Actions",
-   "title": "AIRTEL AFRICA PLC - TOTAL VOTING RIGHTS AND CAPITAL ANNOUNCEMENT",
-   "cat": "rights",
-   "created": "2026-10-02T08:40:06Z",
-   "date": "October 2nd 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48017_AIRTEL_AFRICA_PLC-TOTAL_VOTING_RIGHTS_AND_CAPITAL_ANNOUNCEMENT_CORPORATE_ACTIONS_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "GEREGU POWER PLC",
-   "ticker": "GEREGU",
-   "isin": "NGGEREGU0000",
-   "type": "Corporate Actions",
-   "title": "GEREGU POWER PLC - CLOSED PERIOD DISCLOSURE",
-   "cat": "governance",
-   "created": "2026-10-02T08:40:05Z",
-   "date": "October 2nd 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48016_GEREGU_POWER_PLC-CLOSED_PERIOD_DISCLOSURE_CORPORATE_ACTIONS_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "UAC  OF NIGERIA PLC",
-   "ticker": "UACN",
-   "isin": "NGUACN000006",
-   "type": "Corporate Actions",
-   "title": "UAC OF NIGERIA PLC - NOTICE OF CLOSED PERIOD",
-   "cat": "governance",
-   "created": "2026-10-02T08:40:03Z",
-   "date": "October 2nd 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48013_UAC__OF_NIGERIA_PLC-NOTICE_OF_CLOSED_PERIOD_CORPORATE_ACTIONS_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "UAC  OF NIGERIA PLC",
-   "ticker": "UACN",
-   "isin": "NGUACN000006",
-   "type": "DirectorsDealings",
-   "title": "UAC OF NIGERIA PLC - DIRECTORS DEALINGS",
-   "cat": "insider",
-   "created": "2026-10-02T08:15:04Z",
-   "date": "October 2nd 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/173_Crystalisation_of_Value_Creation_Plan_-_TR.pdf",
    "local": ""
   }
  ]
