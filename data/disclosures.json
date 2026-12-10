@@ -1,8 +1,44 @@
 {
  "source": "https://ngxgroup.com/exchange/data/corporate-disclosures/",
- "fetched_at": "2026-12-09T18:51:46Z",
+ "fetched_at": "2026-12-10T08:14:50Z",
  "count": 500,
  "items": [
+  {
+   "company": "PRESTIGE ASSURANCE PLC",
+   "ticker": "PRESTIGE",
+   "isin": "NGPRESTIGE00",
+   "type": "EarningForcast",
+   "title": "PRESTIGE ASSURANCE PLC - EARNINGFORCAST",
+   "cat": "governance",
+   "created": "2026-12-10T07:40:01Z",
+   "date": "December 10th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/143_20261209_235001.pdf",
+   "local": "pdfs/143_20261209_235001.pdf"
+  },
+  {
+   "company": "MCNICHOLS CONSOLIDATED PLC",
+   "ticker": "MCNICHOLS",
+   "isin": "NGMCNICHOLS7",
+   "type": "Corporate Actions",
+   "title": "MCNICHOLS CONSOLIDATED PLC - COMPLETION BOARD MEETING",
+   "cat": "board",
+   "created": "2026-12-10T06:55:08Z",
+   "date": "December 10th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48495_MCNICHOLS_CONSOLIDATED_PLC-COMPLETION_BOARD_MEETING_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+   "local": "pdfs/48495_MCNICHOLS_CONSOLIDATED_PLC-COMPLETION_BOARD_MEETING_CORPORATE_ACTIONS_DECEMBER_2026.pdf"
+  },
+  {
+   "company": "TRANS-NATIONWIDE EXPRESS PLC.",
+   "ticker": "TRANSEXPR",
+   "isin": "NGTRANSEXPR4",
+   "type": "EarningForcast",
+   "title": "TRANS-NATIONWIDE EXPRESS PLC. EARNINGFORCAST",
+   "cat": "governance",
+   "created": "2026-12-09T19:15:04Z",
+   "date": "December 9th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/171_TRANEX_FIRST_QUARTER_FORECAST_.pdf",
+   "local": "pdfs/171_TRANEX_FIRST_QUARTER_FORECAST_.pdf"
+  },
   {
    "company": "SUNU ASSURANCES NIGERIA PLC",
    "ticker": "SUNUASSUR",
@@ -721,7 +757,7 @@
    "created": "2026-11-26T16:41:40Z",
    "date": "November 26th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/247_INSIDER_DEALINGS-_MADIBA_CONSTRUCTION_LIMITED.pdf",
-   "local": "pdfs/247_INSIDER_DEALINGS-_MADIBA_CONSTRUCTION_LIMITED.pdf"
+   "local": ""
   },
   {
    "company": "VFD Group Plc",
@@ -733,7 +769,7 @@
    "created": "2026-11-26T16:41:09Z",
    "date": "November 26th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/247_INSIDER_DEALINGS_SELL_23-_ANCHORIA_ASSET_MANAGEMENT_LIMITED_-_Copy.pdf",
-   "local": "pdfs/247_INSIDER_DEALINGS_SELL_23-_ANCHORIA_ASSET_MANAGEMENT_LIMITED_-_Copy.pdf"
+   "local": ""
   },
   {
    "company": "VFD Group Plc",
@@ -745,7 +781,7 @@
    "created": "2026-11-26T16:41:08Z",
    "date": "November 26th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/247_INSIDER_DEALINGS_SELL_23-_ANCHORIA_ASSET_MANAGEMENT_LIMITED_-_Copy.pdf",
-   "local": "pdfs/247_INSIDER_DEALINGS_SELL_23-_ANCHORIA_ASSET_MANAGEMENT_LIMITED_-_Copy.pdf"
+   "local": ""
   },
   {
    "company": "VFD Group Plc",
@@ -757,7 +793,7 @@
    "created": "2026-11-26T16:40:37Z",
    "date": "November 26th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/247_INSIDER_DEALINGS_SELL_-_ANCHORIA__SECURITIES_LTD_-_Copy_1.pdf",
-   "local": "pdfs/247_INSIDER_DEALINGS_SELL_-_ANCHORIA__SECURITIES_LTD_-_Copy_1.pdf"
+   "local": ""
   },
   {
    "company": "VFD Group Plc",
@@ -769,7 +805,7 @@
    "created": "2026-11-26T16:40:36Z",
    "date": "November 26th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/247_INSIDER_DEALINGS_SELL_-_ANCHORIA__SECURITIES_LTD_-_Copy_1.pdf",
-   "local": "pdfs/247_INSIDER_DEALINGS_SELL_-_ANCHORIA__SECURITIES_LTD_-_Copy_1.pdf"
+   "local": ""
   },
   {
    "company": "VFD Group Plc",
@@ -781,7 +817,7 @@
    "created": "2026-11-26T16:40:06Z",
    "date": "November 26th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/247_INSIDER_DEALINGS_SELL_25_-_ANCHORIA__SECURITIES_LTD_25_-_Copy_(2)_(1).pdf",
-   "local": "pdfs/247_INSIDER_DEALINGS_SELL_25_-_ANCHORIA__SECURITIES_LTD_25_-_Copy__2___1_.pdf"
+   "local": ""
   },
   {
    "company": "VFD Group Plc",
@@ -5965,42 +6001,6 @@
    "created": "2026-10-02T09:45:11Z",
    "date": "October 2nd 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48019_UNILEVER_NIGERIA_PLC.-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "MECURE INDUSTRIES PLC",
-   "ticker": "MECURE",
-   "isin": "NGMECURE0006",
-   "type": "Board Meeting (BM)",
-   "title": "MECURE INDUSTRIES PLC - NOTICES OF BOARD MEETING (BM) - NOTICE",
-   "cat": "board",
-   "created": "2026-10-02T09:45:09Z",
-   "date": "October 2nd 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48018_MECURE_INDUSTRIES_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "JULI PLC.",
-   "ticker": "JULI",
-   "isin": "NGJULI000003",
-   "type": "Annual General Meeting (AGM)",
-   "title": "JULI PLC.- NOTICES OF ANNUAL GENERAL MEETING (AGM)",
-   "cat": "governance",
-   "created": "2026-10-02T09:45:07Z",
-   "date": "October 2nd 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48015_JULI_PLC.-_NOTICES_OF_ANNUAL_GENERAL_MEETING_(AGM)_-__ANNUAL_GENERAL_MEETING_(AGM)_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "LIVESTOCK FEEDS PLC.",
-   "ticker": "LIVESTOCK",
-   "isin": "NGLIVESTOCK5",
-   "type": "Board Meeting (BM)",
-   "title": "LIVESTOCK FEEDS PLC.- NOTICES OF BOARD MEETING (BM) - NOTICE",
-   "cat": "board",
-   "created": "2026-10-02T09:45:05Z",
-   "date": "October 2nd 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48012_LIVESTOCK_FEEDS_PLC.-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_OCTOBER_2026.pdf",
    "local": ""
   }
  ]
