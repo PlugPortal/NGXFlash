@@ -1,8 +1,164 @@
 {
  "source": "https://ngxgroup.com/exchange/data/corporate-disclosures/",
- "fetched_at": "2026-12-10T08:14:50Z",
+ "fetched_at": "2026-12-11T01:47:23Z",
  "count": 500,
  "items": [
+  {
+   "company": "ETERNA PLC.",
+   "ticker": "ETERNA",
+   "isin": "NGETERNAOIL1",
+   "type": "EarningForcast",
+   "title": "ETERNA PLC. EARNINGFORCAST",
+   "cat": "governance",
+   "created": "2026-12-10T20:40:04Z",
+   "date": "December 10th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/61_Eterna_PLC_Q1_2027_Earnings_Forecast.pdf",
+   "local": "pdfs/61_Eterna_PLC_Q1_2027_Earnings_Forecast.pdf"
+  },
+  {
+   "company": "CONSOLIDATED HALLMARK HOLDINGS PLC",
+   "ticker": "CONHALLPLC",
+   "isin": "NGCONHALLPL3",
+   "type": "EarningForcast",
+   "title": "CONSOLIDATED HALLMARK HOLDINGS PLC - EARNINGFORCAST",
+   "cat": "governance",
+   "created": "2026-12-10T18:40:05Z",
+   "date": "December 10th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/249_CHH_Q1_2027_Earning_Forecast.pdf",
+   "local": "pdfs/249_CHH_Q1_2027_Earning_Forecast.pdf"
+  },
+  {
+   "company": "LEARN AFRICA PLC",
+   "ticker": "LEARNAFRCA",
+   "isin": "NGLONGMAN007",
+   "type": "EarningForcast",
+   "title": "LEARN AFRICA PLC - EARNINGFORCAST",
+   "cat": "governance",
+   "created": "2026-12-10T16:30:33Z",
+   "date": "December 10th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/98_Learn_Africa_Plc_-_Q4_Earning_Forecast.pdf",
+   "local": "pdfs/98_Learn_Africa_Plc_-_Q4_Earning_Forecast.pdf"
+  },
+  {
+   "company": "JAIZ BANK PLC",
+   "ticker": "JAIZBANK",
+   "isin": "NGJAIZBANK05",
+   "type": "DirectorsDealings",
+   "title": "JAIZ BANK PLC - DIRECTORS DEALINGS",
+   "cat": "insider",
+   "created": "2026-12-10T16:30:01Z",
+   "date": "December 10th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/209_NOTIFICATION_OF_SHARE_DEALING_BY_INSIDERS.pdf",
+   "local": "pdfs/209_NOTIFICATION_OF_SHARE_DEALING_BY_INSIDERS.pdf"
+  },
+  {
+   "company": "GEREGU POWER PLC",
+   "ticker": "GEREGU",
+   "isin": "NGGEREGU0000",
+   "type": "EarningForcast",
+   "title": "GEREGU POWER PLC - EARNINGFORCAST",
+   "cat": "governance",
+   "created": "2026-12-10T16:25:01Z",
+   "date": "December 10th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/242_Earnings_Forecast_Q1_2027.pdf",
+   "local": "pdfs/242_Earnings_Forecast_Q1_2027.pdf"
+  },
+  {
+   "company": "CUSTODIAN INVESTMENT PLC",
+   "ticker": "CUSTODIAN",
+   "isin": "NGCUSTODYIN6",
+   "type": "EarningForcast",
+   "title": "CUSTODIAN INVESTMENT PLC - EARNINGFORCAST",
+   "cat": "governance",
+   "created": "2026-12-10T16:15:02Z",
+   "date": "December 10th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/47_Custodian_Investment_Plc_-_Earnings_forecast_(Q1,_2027)_(NGX).pdf",
+   "local": "pdfs/47_Custodian_Investment_Plc_-_Earnings_forecast__Q1__2027___NGX_.pdf"
+  },
+  {
+   "company": "ELLAH LAKES PLC.",
+   "ticker": "ELLAHLAKES",
+   "isin": "NGELLAHLAKE8",
+   "type": "Corporate Actions",
+   "title": "ELLAH LAKES PLC.-PRESS RELEASE - BIG PARTNERSHIP STATEMENT",
+   "cat": "governance",
+   "created": "2026-12-10T15:50:02Z",
+   "date": "December 10th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48498_ELLAH_LAKES_PLC.-PRESS_RELEASE_-_BIG_PARTNERSHIP_STATEMENT__CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+   "local": "pdfs/48498_ELLAH_LAKES_PLC.-PRESS_RELEASE_-_BIG_PARTNERSHIP_STATEMENT__CORPORATE_ACTIONS_DECEMBER_2026.pdf"
+  },
+  {
+   "company": "THE OKOMU OIL PALM COMPANY PLC",
+   "ticker": "OKOMUOIL",
+   "isin": "NGOKOMUOIL00",
+   "type": "EarningForcast",
+   "title": "THE OKOMU OIL PALM COMPANY PLC - EARNINGFORCAST",
+   "cat": "governance",
+   "created": "2026-12-10T15:20:02Z",
+   "date": "December 10th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/133_Forecast_Q1_2027.pdf",
+   "local": "pdfs/133_Forecast_Q1_2027.pdf"
+  },
+  {
+   "company": "UNIVERSITY PRESS PLC.",
+   "ticker": "UPL",
+   "isin": "NGUPL0000008",
+   "type": "EarningForcast",
+   "title": "UNIVERSITY PRESS PLC. EARNINGFORCAST",
+   "cat": "governance",
+   "created": "2026-12-10T14:55:03Z",
+   "date": "December 10th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/188_PROFIT_FORECAST_FOR_MARCH_2027.pdf",
+   "local": "pdfs/188_PROFIT_FORECAST_FOR_MARCH_2027.pdf"
+  },
+  {
+   "company": "MTN Nigeria Communications Plc",
+   "ticker": "MTNN",
+   "isin": "NGMTNN000002",
+   "type": "DirectorsDealings",
+   "title": "MTN NIGERIA COMMUNICATIONS PLC - DIRECTORS DEALINGS",
+   "cat": "insider",
+   "created": "2026-12-10T14:00:02Z",
+   "date": "December 10th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/215_Notification_of_Share_Dealing_by_Insiders_-_Njideka_Jack_.pdf",
+   "local": "pdfs/215_Notification_of_Share_Dealing_by_Insiders_-_Njideka_Jack_.pdf"
+  },
+  {
+   "company": "MTN Nigeria Communications Plc",
+   "ticker": "MTNN",
+   "isin": "NGMTNN000002",
+   "type": "DirectorsDealings",
+   "title": "MTN NIGERIA COMMUNICATIONS PLC - DIRECTORS DEALINGS",
+   "cat": "insider",
+   "created": "2026-12-10T13:45:03Z",
+   "date": "December 10th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/215_Notification_of_Share_Dealing_by_Insiders_-_Obayomi_Adebayo.pdf",
+   "local": "pdfs/215_Notification_of_Share_Dealing_by_Insiders_-_Obayomi_Adebayo.pdf"
+  },
+  {
+   "company": "GUARANTY TRUST HOLDING COMPANY PLC",
+   "ticker": "GTCO",
+   "isin": "NGGTCO000002",
+   "type": "Board Meeting (BM)",
+   "title": "GUARANTY TRUST HOLDING COMPANY PLC - NOTICES OF BOARD MEETING (BM) - NOTICE",
+   "cat": "board",
+   "created": "2026-12-10T12:35:04Z",
+   "date": "December 10th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48497_GUARANTY_TRUST_HOLDING_COMPANY_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_DECEMBER_2026.pdf",
+   "local": "pdfs/48497_GUARANTY_TRUST_HOLDING_COMPANY_PLC-_NOTICES_OF_BOARD_MEETING__BM__-_NOTICE_BOARD_MEETING__BM__DECEMBER_2026.pdf"
+  },
+  {
+   "company": "TANTALIZERS PLC",
+   "ticker": "TANTALIZER",
+   "isin": "NGTANTALIZE1",
+   "type": "Corporate Actions",
+   "title": "TANTALIZERS PLC - LAUNCH OF ₦5 BILLION CAPITAL RAISING THROUGH NON-INTEREST COMMERCIAL PAPER",
+   "cat": "governance",
+   "created": "2026-12-10T11:25:42Z",
+   "date": "December 10th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/Tantalizers_-_N5B_NICP_Press_Release.pdf",
+   "local": "pdfs/Tantalizers_-_N5B_NICP_Press_Release.pdf"
+  },
   {
    "company": "PRESTIGE ASSURANCE PLC",
    "ticker": "PRESTIGE",
@@ -589,7 +745,7 @@
    "created": "2026-11-27T22:10:02Z",
    "date": "November 27th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/247_INSIDER_DEALINGS_BUY_26_-_NONSO_OKPALA.pdf",
-   "local": "pdfs/247_INSIDER_DEALINGS_BUY_26_-_NONSO_OKPALA.pdf"
+   "local": ""
   },
   {
    "company": "ABBEY BANK PLC",
@@ -601,7 +757,7 @@
    "created": "2026-11-27T17:00:05Z",
    "date": "November 27th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/3_2_Notification_of_insider_share_dealing_VFD_26_11_266.pdf",
-   "local": "pdfs/3_2_Notification_of_insider_share_dealing_VFD_26_11_266.pdf"
+   "local": ""
   },
   {
    "company": "ABBEY BANK PLC",
@@ -613,7 +769,7 @@
    "created": "2026-11-27T14:45:02Z",
    "date": "November 27th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48448_ABBEY_BANK_PLC-ANNOUNCEMENT_OF_NEW_BRAND_IDENTITY_CORPORATE_ACTIONS_NOVEMBER_2026.pdf",
-   "local": "pdfs/48448_ABBEY_BANK_PLC-ANNOUNCEMENT_OF_NEW_BRAND_IDENTITY_CORPORATE_ACTIONS_NOVEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "JAPAUL GOLD AND VENTURES PLC",
@@ -625,7 +781,7 @@
    "created": "2026-11-27T14:25:03Z",
    "date": "November 27th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48459_JAPAUL_GOLD_AND_VENTURES_PLC-ANNOUNCEMENT_OF_CONFIRMATION_OF_SUBSTANTIVE_GMD_CORPORATE_ACTIONS_NOVEMBER_2026.pdf",
-   "local": "pdfs/48459_JAPAUL_GOLD_AND_VENTURES_PLC-ANNOUNCEMENT_OF_CONFIRMATION_OF_SUBSTANTIVE_GMD_CORPORATE_ACTIONS_NOVEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "CORONATION INSURANCE PLC",
@@ -637,7 +793,7 @@
    "created": "2026-11-27T14:20:03Z",
    "date": "November 27th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48460_CORONATION_INSURANCE_PLC-TRADING_SUSPENSION_CORPORATE_ACTIONS_NOVEMBER_2026.pdf",
-   "local": "pdfs/48460_CORONATION_INSURANCE_PLC-TRADING_SUSPENSION_CORPORATE_ACTIONS_NOVEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "VFD Group Plc",
@@ -649,7 +805,7 @@
    "created": "2026-11-27T14:10:03Z",
    "date": "November 27th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/247_INSIDER_DEALINGS_ANCHORIA_27.pdf",
-   "local": "pdfs/247_INSIDER_DEALINGS_ANCHORIA_27.pdf"
+   "local": ""
   },
   {
    "company": "VFD Group Plc",
@@ -661,7 +817,7 @@
    "created": "2026-11-27T14:10:03Z",
    "date": "November 27th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/247_INSIDER_DEALINGS_ANCHORIA_27.pdf",
-   "local": "pdfs/247_INSIDER_DEALINGS_ANCHORIA_27.pdf"
+   "local": ""
   },
   {
    "company": "ABBEY BANK PLC",
@@ -673,7 +829,7 @@
    "created": "2026-11-27T12:00:04Z",
    "date": "November 27th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/3_Notification_of_insider_share_dealing_VFD_27_11_26.pdf",
-   "local": "pdfs/3_Notification_of_insider_share_dealing_VFD_27_11_26.pdf"
+   "local": ""
   },
   {
    "company": "ACCESS HOLDINGS PLC",
@@ -685,7 +841,7 @@
    "created": "2026-11-27T09:55:02Z",
    "date": "November 27th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/239_NOTIFICATION_OF_INSIDER_DEALING-_Mr._Bolarinwa_Animashaun_edited.pdf",
-   "local": "pdfs/239_NOTIFICATION_OF_INSIDER_DEALING-_Mr._Bolarinwa_Animashaun_edited.pdf"
+   "local": ""
   },
   {
    "company": "ACCESS HOLDINGS PLC",
@@ -697,7 +853,7 @@
    "created": "2026-11-27T09:50:03Z",
    "date": "November 27th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/239_NOTIFICATION_OF_INSIDER_DEALING-_Mr._Gbenga_Babatunde.pdf",
-   "local": "pdfs/239_NOTIFICATION_OF_INSIDER_DEALING-_Mr._Gbenga_Babatunde.pdf"
+   "local": ""
   },
   {
    "company": "OANDO PLC",
@@ -709,7 +865,7 @@
    "created": "2026-11-27T08:45:03Z",
    "date": "November 27th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48457_OANDO_PLC-OANDO_PLC_-_RIGHTS_ISSUE__CORPORATE_ACTIONS_NOVEMBER_2026.pdf",
-   "local": "pdfs/48457_OANDO_PLC-OANDO_PLC_-_RIGHTS_ISSUE__CORPORATE_ACTIONS_NOVEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "Airtel Africa Plc",
@@ -721,7 +877,7 @@
    "created": "2026-11-27T08:00:02Z",
    "date": "November 27th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48456_AIRTEL_AFRICA_PLC-LAUNCH_OF_SHARE_BUYBACK_PROGRAMME_CORPORATE_ACTIONS_NOVEMBER_2026.pdf",
-   "local": "pdfs/48456_AIRTEL_AFRICA_PLC-LAUNCH_OF_SHARE_BUYBACK_PROGRAMME_CORPORATE_ACTIONS_NOVEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "Airtel Africa Plc",
@@ -733,7 +889,7 @@
    "created": "2026-11-27T07:56:27Z",
    "date": "November 27th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48455_AIRTEL_AFRICA_PLC-NOTIFICATION_OF_TRANSACTION_IN_OWN_SHARES_CORPORATE_ACTIONS_NOVEMBER_2026.pdf",
-   "local": "pdfs/48455_AIRTEL_AFRICA_PLC-NOTIFICATION_OF_TRANSACTION_IN_OWN_SHARES_CORPORATE_ACTIONS_NOVEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "VFD Group Plc",
@@ -745,7 +901,7 @@
    "created": "2026-11-26T16:41:41Z",
    "date": "November 26th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/247_INSIDER_DEALINGS-_MADIBA_CONSTRUCTION_LIMITED.pdf",
-   "local": "pdfs/247_INSIDER_DEALINGS-_MADIBA_CONSTRUCTION_LIMITED.pdf"
+   "local": ""
   },
   {
    "company": "VFD Group Plc",
@@ -5845,162 +6001,6 @@
    "created": "2026-10-02T15:46:21Z",
    "date": "October 2nd 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48035_MULTI-TREX_INTEGRATED_FOODS_PLC-_QUARTER_5_-_FINANCIAL_STATEMENT_FOR_2025_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "VFD Group Plc",
-   "ticker": "VFDGROUP",
-   "isin": "NGVFDGROUP04",
-   "type": "Corporate Actions",
-   "title": "VFD GROUP PLC - VFD GROUP- CLOSED PERIOD DISCLOSURE",
-   "cat": "governance",
-   "created": "2026-10-02T15:25:02Z",
-   "date": "October 2nd 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48032_VFD_GROUP_PLC-VFD_GROUP-_CLOSED_PERIOD_DISCLOSURE_CORPORATE_ACTIONS_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "ECOBANK TRANSNATIONAL INCORPORATED",
-   "ticker": "ETI",
-   "isin": "TG0000000132",
-   "type": "Corporate Actions",
-   "title": "ECOBANK TRANSNATIONAL INCORPORATED-AGM_NOTICE 2026",
-   "cat": "governance",
-   "created": "2026-10-02T15:21:31Z",
-   "date": "October 2nd 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48034_ECOBANK_TRANSNATIONAL_INCORPORATED-AGM_NOTICE_2026_CORPORATE_ACTIONS_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "ACCESS HOLDINGS PLC",
-   "ticker": "ACCESSCORP",
-   "isin": "NGACCESS0005",
-   "type": "Corporate Actions",
-   "title": "ACCESS HOLDINGS PLC - ANNOUNCEMENT OF BOARD MEETING DATE",
-   "cat": "board",
-   "created": "2026-10-02T13:40:03Z",
-   "date": "October 2nd 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48031_ACCESS_HOLDINGS_PLC-ANNOUNCEMENT_OF_BOARD_MEETING_DATE_CORPORATE_ACTIONS_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "FORTIS GLOBAL INSURANCE PLC",
-   "ticker": "FTGINSURE",
-   "isin": "NGSTDINSURE7",
-   "type": "Corporate Actions",
-   "title": "FORTIS GLOBAL INSURANCE PLC - NOTICE OF CLOSED PERIOD",
-   "cat": "governance",
-   "created": "2026-10-02T13:35:02Z",
-   "date": "October 2nd 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48030_FORTIS_GLOBAL_INSURANCE_PLC-NOTICE_OF_CLOSED_PERIOD_CORPORATE_ACTIONS_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "ACCESS HOLDINGS PLC",
-   "ticker": "ACCESSCORP",
-   "isin": "NGACCESS0005",
-   "type": "Corporate Actions",
-   "title": "ACCESS HOLDINGS PLC - EXTENSION OF RESULT FILING DATE",
-   "cat": "governance",
-   "created": "2026-10-02T12:30:09Z",
-   "date": "October 2nd 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48029_ACCESS_HOLDINGS_PLC-EXTENSION_OF_RESULT_FILING_DATE_CORPORATE_ACTIONS_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "DANGOTE SUGAR REFINERY PLC",
-   "ticker": "DANGSUGAR",
-   "isin": "NGDANSUGAR02",
-   "type": "Board Meeting (BM)",
-   "title": "DANGOTE SUGAR REFINERY PLC - NOTICES OF BOARD MEETING (BM) - NOTICE",
-   "cat": "board",
-   "created": "2026-10-02T12:30:06Z",
-   "date": "October 2nd 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48027_DANGOTE_SUGAR_REFINERY_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "NIGERIAN AVIATION HANDLING COMPANY PLC",
-   "ticker": "NAHCO",
-   "isin": "NGNAHCO00008",
-   "type": "DirectorsDealings",
-   "title": "NIGERIAN AVIATION HANDLING COMPANY PLC - DIRECTORS DEALINGS",
-   "cat": "insider",
-   "created": "2026-10-02T11:30:03Z",
-   "date": "October 2nd 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/114_NAHCO_PLC_-_Notication_of_Share_Dealing_by_Insider-_PSL.pdf",
-   "local": ""
-  },
-  {
-   "company": "VFD Group Plc",
-   "ticker": "VFDGROUP",
-   "isin": "NGVFDGROUP04",
-   "type": "Corporate Actions",
-   "title": "VFD GROUP PLC - VFD GROUP-NOTICE OF CLOSED PERIOD",
-   "cat": "governance",
-   "created": "2026-10-02T11:00:08Z",
-   "date": "October 2nd 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48024_VFD_GROUP_PLC-VFD_GROUP-NOTICE_OF_CLOSED_PERIOD_CORPORATE_ACTIONS_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "CHEMICAL AND ALLIED PRODUCTS PLC",
-   "ticker": "CAP",
-   "isin": "NGCAP0000009",
-   "type": "Board Meeting (BM)",
-   "title": "CHEMICAL AND ALLIED PRODUCTS PLC - NOTICES OF BOARD MEETING (BM) - NOTICE",
-   "cat": "board",
-   "created": "2026-10-02T11:00:04Z",
-   "date": "October 2nd 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48023_CHEMICAL_AND_ALLIED_PRODUCTS_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "LINKAGE ASSURANCE PLC",
-   "ticker": "LINKASSURE",
-   "isin": "NGLINKASSUR7",
-   "type": "Corporate Actions",
-   "title": "LINKAGE ASSURANCE PLC - CLOSED PERIOD",
-   "cat": "governance",
-   "created": "2026-10-02T10:20:03Z",
-   "date": "October 2nd 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48022_LINKAGE_ASSURANCE_PLC-CLOSED_PERIOD_CORPORATE_ACTIONS_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "DAAR COMMUNICATIONS PLC",
-   "ticker": "DAARCOMM",
-   "isin": "NGDAARCOMM01",
-   "type": "Corporate Actions",
-   "title": "DAAR COMMUNICATIONS PLC - CLOSED PERIOD DISCLOSURE",
-   "cat": "governance",
-   "created": "2026-10-02T09:45:14Z",
-   "date": "October 2nd 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48021_DAAR_COMMUNICATIONS_PLC-CLOSED_PERIOD_DISCLOSURE__CORPORATE_ACTIONS_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "ECOBANK TRANSNATIONAL INCORPORATED",
-   "ticker": "ETI",
-   "isin": "TG0000000132",
-   "type": "Corporate Actions",
-   "title": "ECOBANK TRANSNATIONAL INCORPORATED-CLOSED PERIOD QUARTER 3 2026",
-   "cat": "governance",
-   "created": "2026-10-02T09:45:13Z",
-   "date": "October 2nd 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48020_ECOBANK_TRANSNATIONAL_INCORPORATED-CLOSED_PERIOD_QUARTER_3_2026_CORPORATE_ACTIONS_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "UNILEVER NIGERIA PLC.",
-   "ticker": "UNILEVER",
-   "isin": "NGUNILEVER07",
-   "type": "Board Meeting (BM)",
-   "title": "UNILEVER NIGERIA PLC.- NOTICES OF BOARD MEETING (BM) - NOTICE",
-   "cat": "board",
-   "created": "2026-10-02T09:45:11Z",
-   "date": "October 2nd 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48019_UNILEVER_NIGERIA_PLC.-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_OCTOBER_2026.pdf",
    "local": ""
   }
  ]
