@@ -1,8 +1,104 @@
 {
  "source": "https://ngxgroup.com/exchange/data/corporate-disclosures/",
- "fetched_at": "2026-12-11T01:47:23Z",
+ "fetched_at": "2026-12-11T21:54:24Z",
  "count": 500,
  "items": [
+  {
+   "company": "ACCESS HOLDINGS PLC",
+   "ticker": "ACCESSCORP",
+   "isin": "NGACCESS0005",
+   "type": "DirectorsDealings",
+   "title": "ACCESS HOLDINGS PLC - DIRECTORS DEALINGS",
+   "cat": "insider",
+   "created": "2026-12-11T18:15:03Z",
+   "date": "December 11th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/239_NOTIFICATION_OF_INSIDER_DEALING-_Mr._Bukola_Ogedengbe.pdf",
+   "local": "pdfs/239_NOTIFICATION_OF_INSIDER_DEALING-_Mr._Bukola_Ogedengbe.pdf"
+  },
+  {
+   "company": "FIDELITY BANK PLC",
+   "ticker": "FIDELITYBK",
+   "isin": "NGFIDELITYB5",
+   "type": "Financial Statements",
+   "title": "FIDELITY BANK PLC - QUARTER 3 - FINANCIAL STATEMENT FOR 2026",
+   "cat": "governance",
+   "created": "2026-12-11T18:01:50Z",
+   "date": "December 11th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48502_FIDELITY_BANK_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_DECEMBER_2026.pdf",
+   "local": "pdfs/48502_FIDELITY_BANK_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_DECEMBER_2026.pdf"
+  },
+  {
+   "company": "AIICO INSURANCE PLC.",
+   "ticker": "AIICO",
+   "isin": "NGAIICO00006",
+   "type": "EarningForcast",
+   "title": "AIICO INSURANCE PLC. EARNINGFORCAST",
+   "cat": "governance",
+   "created": "2026-12-11T17:50:02Z",
+   "date": "December 11th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/15_Q1_2027_Earnings_Forecast_IFRS_17_FINAL.pdf",
+   "local": "pdfs/15_Q1_2027_Earnings_Forecast_IFRS_17_FINAL.pdf"
+  },
+  {
+   "company": "VITAFOAM NIGERIA PLC",
+   "ticker": "VITAFOAM",
+   "isin": "NGVITAFOAM00",
+   "type": "Board Meeting (BM)",
+   "title": "VITAFOAM NIGERIA PLC - NOTICES OF BOARD MEETING (BM) - NOTICE",
+   "cat": "board",
+   "created": "2026-12-11T17:20:02Z",
+   "date": "December 11th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48501_VITAFOAM_NIGERIA_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_DECEMBER_2026.pdf",
+   "local": "pdfs/48501_VITAFOAM_NIGERIA_PLC-_NOTICES_OF_BOARD_MEETING__BM__-_NOTICE_BOARD_MEETING__BM__DECEMBER_2026.pdf"
+  },
+  {
+   "company": "STERLING FINANCIAL HOLDINGS COMPANY PLC",
+   "ticker": "STERLINGNG",
+   "isin": "NGSTERLNHCO9",
+   "type": "Board Meeting (BM)",
+   "title": "STERLING FINANCIAL HOLDINGS COMPANY PLC - NOTICES OF BOARD MEETING (BM) - NOTICE",
+   "cat": "board",
+   "created": "2026-12-11T16:15:04Z",
+   "date": "December 11th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48500_STERLING_FINANCIAL_HOLDINGS_COMPANY_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_DECEMBER_2026.pdf",
+   "local": "pdfs/48500_STERLING_FINANCIAL_HOLDINGS_COMPANY_PLC-_NOTICES_OF_BOARD_MEETING__BM__-_NOTICE_BOARD_MEETING__BM__DECEMBER_2026.pdf"
+  },
+  {
+   "company": "ABBEY BANK PLC",
+   "ticker": "ABBEYBANK",
+   "isin": "NGABBEY00001",
+   "type": "Board Meeting (BM)",
+   "title": "ABBEY BANK PLC - NOTICES OF BOARD MEETING (BM) - NOTICE",
+   "cat": "board",
+   "created": "2026-12-11T16:15:03Z",
+   "date": "December 11th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48499_ABBEY_BANK_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_DECEMBER_2026.pdf",
+   "local": "pdfs/48499_ABBEY_BANK_PLC-_NOTICES_OF_BOARD_MEETING__BM__-_NOTICE_BOARD_MEETING__BM__DECEMBER_2026.pdf"
+  },
+  {
+   "company": "INTERNATIONAL ENERGY INSURANCE PLC",
+   "ticker": "INTENEGINS[MRS]",
+   "isin": "NGINTENEGIN5",
+   "type": "EarningForcast",
+   "title": "INTERNATIONAL ENERGY INSURANCE PLC - EARNINGFORCAST",
+   "cat": "governance",
+   "created": "2026-12-11T15:30:04Z",
+   "date": "December 11th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/88_NGX-Q1_2027_Forecast.pdf",
+   "local": "pdfs/88_NGX-Q1_2027_Forecast.pdf"
+  },
+  {
+   "company": "GUINEA INSURANCE PLC.",
+   "ticker": "GUINEAINS",
+   "isin": "NGGUINEAINS0",
+   "type": "EarningForcast",
+   "title": "GUINEA INSURANCE PLC. EARNINGFORCAST",
+   "cat": "governance",
+   "created": "2026-12-11T12:55:04Z",
+   "date": "December 11th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/80_EARNING_FORECAST-MARCH_31,_2027.pdf",
+   "local": "pdfs/80_EARNING_FORECAST-MARCH_31__2027.pdf"
+  },
   {
    "company": "ETERNA PLC.",
    "ticker": "ETERNA",
@@ -649,7 +745,7 @@
    "created": "2026-11-30T16:25:02Z",
    "date": "November 30th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48470_SEPLAT_ENERGY_PLC-COMPLETION_OF_SALE_OF_10_PERCENT_OF_SEPNU_JV_TO_NNPCL_CORPORATE_ACTIONS_NOVEMBER_2026.pdf",
-   "local": "pdfs/48470_SEPLAT_ENERGY_PLC-COMPLETION_OF_SALE_OF_10_PERCENT_OF_SEPNU_JV_TO_NNPCL_CORPORATE_ACTIONS_NOVEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "SEPLAT ENERGY PLC",
@@ -661,7 +757,7 @@
    "created": "2026-11-30T16:20:03Z",
    "date": "November 30th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48469_SEPLAT_ENERGY_PLC-NOTICE_OF_DECISION_-_SPECIAL_TRANSACTION_DIVIDEND_CORPORATE_ACTIONS_NOVEMBER_2026.pdf",
-   "local": "pdfs/48469_SEPLAT_ENERGY_PLC-NOTICE_OF_DECISION_-_SPECIAL_TRANSACTION_DIVIDEND_CORPORATE_ACTIONS_NOVEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "HBM NIGERIA PLC",
@@ -673,7 +769,7 @@
    "created": "2026-11-30T16:00:03Z",
    "date": "November 30th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/195_Notice_of_Share_Dealing_Mr._Gbenga_Oyebode_MFR.pdf",
-   "local": "pdfs/195_Notice_of_Share_Dealing_Mr._Gbenga_Oyebode_MFR.pdf"
+   "local": ""
   },
   {
    "company": "CORONATION INSURANCE PLC",
@@ -685,7 +781,7 @@
    "created": "2026-11-30T13:00:05Z",
    "date": "November 30th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48465_CORONATION_INSURANCE_PLC-DELISTING_AND_SCHEME_CONSIDERATION_PAYMENT_CORPORATE_ACTIONS_NOVEMBER_2026.pdf",
-   "local": "pdfs/48465_CORONATION_INSURANCE_PLC-DELISTING_AND_SCHEME_CONSIDERATION_PAYMENT_CORPORATE_ACTIONS_NOVEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "NIGERIA REAL ESTATE INVESTMENT TRUST FUND",
@@ -697,7 +793,7 @@
    "created": "2026-11-30T11:26:32Z",
    "date": "November 30th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48468_NIGERIA_REAL_ESTATE_INVESTMENT_TRUST_FUND-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_NOVEMBER_2026.pdf",
-   "local": "pdfs/48468_NIGERIA_REAL_ESTATE_INVESTMENT_TRUST_FUND-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_NOVEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "FCMB GROUP PLC",
@@ -709,7 +805,7 @@
    "created": "2026-11-30T10:40:03Z",
    "date": "November 30th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48466_FCMB_GROUP_PLC-FCMB_GROUP_PLC_-_OUTCOME_OF_BOARD_MEETING_CORPORATE_ACTIONS_NOVEMBER_2026.pdf",
-   "local": "pdfs/48466_FCMB_GROUP_PLC-FCMB_GROUP_PLC_-_OUTCOME_OF_BOARD_MEETING_CORPORATE_ACTIONS_NOVEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "CUTIX PLC.",
@@ -721,7 +817,7 @@
    "created": "2026-11-30T09:40:06Z",
    "date": "November 30th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48463_CUTIX_PLC.-CUTIX_PLC_-_RESOLUTION_OF_MEETING_OF_THE_BOARD_OF_DIRECTORS_CORPORATE_ACTIONS_NOVEMBER_2026.pdf",
-   "local": "pdfs/48463_CUTIX_PLC.-CUTIX_PLC_-_RESOLUTION_OF_MEETING_OF_THE_BOARD_OF_DIRECTORS_CORPORATE_ACTIONS_NOVEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "STANBIC IBTC  HOLDINGS PLC",
@@ -733,7 +829,7 @@
    "created": "2026-11-30T09:40:04Z",
    "date": "November 30th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48462_STANBIC_IBTC__HOLDINGS_PLC-COMMENCEMENT_OF_CLOSED_PERIOD_AND_NOTICE_OF_BOARD_MEETING_CORPORATE_ACTIONS_NOVEMBER_2026.pdf",
-   "local": "pdfs/48462_STANBIC_IBTC__HOLDINGS_PLC-COMMENCEMENT_OF_CLOSED_PERIOD_AND_NOTICE_OF_BOARD_MEETING_CORPORATE_ACTIONS_NOVEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "VFD Group Plc",
@@ -5905,102 +6001,6 @@
    "created": "2026-10-06T12:51:27Z",
    "date": "October 6th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48043_MULTI-TREX_INTEGRATED_FOODS_PLC-_QUARTER_2_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "CONSOLIDATED HALLMARK HOLDINGS PLC",
-   "ticker": "CONHALLPLC",
-   "isin": "NGCONHALLPL3",
-   "type": "Board Meeting (BM)",
-   "title": "CONSOLIDATED HALLMARK HOLDINGS PLC - NOTICES OF BOARD MEETING (BM) - NOTICE",
-   "cat": "board",
-   "created": "2026-10-06T11:50:04Z",
-   "date": "October 6th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48042_CONSOLIDATED_HALLMARK_HOLDINGS_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "FIDELITY BANK PLC",
-   "ticker": "FIDELITYBK",
-   "isin": "NGFIDELITYB5",
-   "type": "Corporate Actions",
-   "title": "FIDELITY BANK PLC - DELAY IN PUBLICATION OF AUDITED FINANCIAL STATEMENTS FOR THE HALF YEAR ENDED JUNE 30, 2026",
-   "cat": "governance",
-   "created": "2026-10-06T09:35:26Z",
-   "date": "October 6th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/FIDELITY_BANK_PLC_-_DELAY_IN_PUBLICATION_OF_H1_2026_AFS.pdf",
-   "local": ""
-  },
-  {
-   "company": "MULTI-TREX INTEGRATED FOODS PLC",
-   "ticker": "MULTITREX",
-   "isin": "NGMULTITREX0",
-   "type": "Financial Statements",
-   "title": "MULTI-TREX INTEGRATED FOODS PLC - QUARTER 1 - FINANCIAL STATEMENT FOR 2026",
-   "cat": "governance",
-   "created": "2026-10-05T13:11:25Z",
-   "date": "October 5th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48041_MULTI-TREX_INTEGRATED_FOODS_PLC-_QUARTER_1_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "HALDANE MCCALL PLC",
-   "ticker": "HMCALL",
-   "isin": "NGHMCALL0004",
-   "type": "Board Meeting (BM)",
-   "title": "HALDANE MCCALL PLC - NOTICES OF BOARD MEETING (BM) - NOTICE",
-   "cat": "board",
-   "created": "2026-10-05T12:25:02Z",
-   "date": "October 5th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48040_HALDANE_MCCALL_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "OMATEK VENTURES PLC",
-   "ticker": "OMATEK",
-   "isin": "NGOMATEX0001",
-   "type": "Corporate Actions",
-   "title": "OMATEK VENTURES PLC - OMATEK 17TH AGM RESOLUTION",
-   "cat": "governance",
-   "created": "2026-10-05T08:30:14Z",
-   "date": "October 5th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48038_OMATEK_VENTURES_PLC-OMATEK_17TH_AGM_RESOLUTION_CORPORATE_ACTIONS_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "AFRICAN ALLIANCE INSURANCE PLC",
-   "ticker": "AFRINSURE",
-   "isin": "NGAFRINSURE4",
-   "type": "Financial Statements",
-   "title": "AFRICAN ALLIANCE INSURANCE PLC - QUARTER 3 - FINANCIAL STATEMENT FOR 2025",
-   "cat": "governance",
-   "created": "2026-10-03T07:16:32Z",
-   "date": "October 3rd 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48037_AFRICAN_ALLIANCE_INSURANCE_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2025_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "VFD Group Plc",
-   "ticker": "VFDGROUP",
-   "isin": "NGVFDGROUP04",
-   "type": "Corporate Actions",
-   "title": "VFD GROUP PLC - VFD GROUP- NOTICE OF DMD APPOINTMENT",
-   "cat": "governance",
-   "created": "2026-10-02T16:15:02Z",
-   "date": "October 2nd 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48036_VFD_GROUP_PLC-VFD_GROUP-_NOTICE_OF_DMD_APPOINTMENT_CORPORATE_ACTIONS_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "MULTI-TREX INTEGRATED FOODS PLC",
-   "ticker": "MULTITREX",
-   "isin": "NGMULTITREX0",
-   "type": "Financial Statements",
-   "title": "MULTI-TREX INTEGRATED FOODS PLC - AUDITED FINANCIAL STATEMENT FOR THE YEAR ENDED 30 APRIL 2025",
-   "cat": "governance",
-   "created": "2026-10-02T15:46:21Z",
-   "date": "October 2nd 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48035_MULTI-TREX_INTEGRATED_FOODS_PLC-_QUARTER_5_-_FINANCIAL_STATEMENT_FOR_2025_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
    "local": ""
   }
  ]
