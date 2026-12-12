@@ -1,8 +1,20 @@
 {
  "source": "https://ngxgroup.com/exchange/data/corporate-disclosures/",
- "fetched_at": "2026-12-11T21:54:24Z",
+ "fetched_at": "2026-12-12T14:42:41Z",
  "count": 500,
  "items": [
+  {
+   "company": "VFD Group Plc",
+   "ticker": "VFDGROUP",
+   "isin": "NGVFDGROUP04",
+   "type": "EarningForcast",
+   "title": "VFD GROUP PLC - EARNINGFORCAST",
+   "cat": "governance",
+   "created": "2026-12-11T23:05:04Z",
+   "date": "December 11th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/247_Q1_2027_Earnings_Forecast_-_VFD_Group_Plc_finalv22-signed_Signed.pdf",
+   "local": "pdfs/247_Q1_2027_Earnings_Forecast_-_VFD_Group_Plc_finalv22-signed_Signed.pdf"
+  },
   {
    "company": "ACCESS HOLDINGS PLC",
    "ticker": "ACCESSCORP",
@@ -733,7 +745,7 @@
    "created": "2026-11-30T16:25:04Z",
    "date": "November 30th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48471_SEPLAT_ENERGY_PLC-CORPORATE_ANNOUNCEMENT_ON_TRANSACTION_DIVIDEND_CORPORATE_ACTIONS_NOVEMBER_2026.pdf",
-   "local": "pdfs/48471_SEPLAT_ENERGY_PLC-CORPORATE_ANNOUNCEMENT_ON_TRANSACTION_DIVIDEND_CORPORATE_ACTIONS_NOVEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "SEPLAT ENERGY PLC",
@@ -5989,18 +6001,6 @@
    "created": "2026-10-06T13:50:02Z",
    "date": "October 6th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48044_BUA_FOODS_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "MULTI-TREX INTEGRATED FOODS PLC",
-   "ticker": "MULTITREX",
-   "isin": "NGMULTITREX0",
-   "type": "Financial Statements",
-   "title": "MULTI-TREX INTEGRATED FOODS PLC - QUARTER 2 - FINANCIAL STATEMENT FOR 2026",
-   "cat": "governance",
-   "created": "2026-10-06T12:51:27Z",
-   "date": "October 6th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48043_MULTI-TREX_INTEGRATED_FOODS_PLC-_QUARTER_2_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
    "local": ""
   }
  ]
