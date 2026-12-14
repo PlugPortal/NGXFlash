@@ -1,8 +1,56 @@
 {
  "source": "https://ngxgroup.com/exchange/data/corporate-disclosures/",
- "fetched_at": "2026-12-12T14:42:41Z",
+ "fetched_at": "2026-12-14T22:23:01Z",
  "count": 500,
  "items": [
+  {
+   "company": "MULTI-TREX INTEGRATED FOODS PLC",
+   "ticker": "MULTITREX",
+   "isin": "NGMULTITREX0",
+   "type": "Financial Statements",
+   "title": "MULTI-TREX INTEGRATED FOODS PLC - QUARTER 1 - FINANCIAL STATEMENT FOR 2027",
+   "cat": "governance",
+   "created": "2026-12-14T18:17:02Z",
+   "date": "December 14th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48510_MULTI-TREX_INTEGRATED_FOODS_PLC-_QUARTER_1_-_FINANCIAL_STATEMENT_FOR_2027_FINANCIAL_STATEMENTS_DECEMBER_2026.pdf",
+   "local": "pdfs/48510_MULTI-TREX_INTEGRATED_FOODS_PLC-_QUARTER_1_-_FINANCIAL_STATEMENT_FOR_2027_FINANCIAL_STATEMENTS_DECEMBER_2026.pdf"
+  },
+  {
+   "company": "ZENITH BANK PLC",
+   "ticker": "ZENITHBANK",
+   "isin": "NGZENITHBNK9",
+   "type": "Corporate Actions",
+   "title": "ZENITH BANK PLC - ANNOUNCEMENT",
+   "cat": "governance",
+   "created": "2026-12-14T14:31:38Z",
+   "date": "December 14th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48504_ZENITH_BANK_PLC-ZENITH_BANK_PLC_ANNOUNCEMENT_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+   "local": "pdfs/48504_ZENITH_BANK_PLC-ZENITH_BANK_PLC_ANNOUNCEMENT_CORPORATE_ACTIONS_DECEMBER_2026.pdf"
+  },
+  {
+   "company": "LINKAGE ASSURANCE PLC",
+   "ticker": "LINKASSURE",
+   "isin": "NGLINKASSUR7",
+   "type": "Corporate Actions",
+   "title": "LINKAGE ASSURANCE PLC - NOTICE OF CHANGES TO THE BOARD",
+   "cat": "governance",
+   "created": "2026-12-14T14:00:05Z",
+   "date": "December 14th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48506_LINKAGE_ASSURANCE_PLC-NOTICE_OF_CHANGES_TO_THE_BOARD_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+   "local": "pdfs/48506_LINKAGE_ASSURANCE_PLC-NOTICE_OF_CHANGES_TO_THE_BOARD_CORPORATE_ACTIONS_DECEMBER_2026.pdf"
+  },
+  {
+   "company": "NEM INSURANCE PLC.",
+   "ticker": "NEM",
+   "isin": "NGNEM0000005",
+   "type": "EarningForcast",
+   "title": "NEM INSURANCE PLC. EARNINGFORCAST",
+   "cat": "governance",
+   "created": "2026-12-14T12:05:02Z",
+   "date": "December 14th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/119_1ST_QTR_2027_FORECAST_mail.pdf",
+   "local": "pdfs/119_1ST_QTR_2027_FORECAST_mail.pdf"
+  },
   {
    "company": "VFD Group Plc",
    "ticker": "VFDGROUP",
@@ -697,7 +745,7 @@
    "created": "2026-12-01T21:47:38Z",
    "date": "December 1st 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/DPRP_-_3RD_QUARTER_2026_UNAUDITED_FINANCIAL_STATEMENTS.pdf",
-   "local": "pdfs/DPRP_-_3RD_QUARTER_2026_UNAUDITED_FINANCIAL_STATEMENTS.pdf"
+   "local": ""
   },
   {
    "company": "SOVEREIGN TRUST INSURANCE PLC",
@@ -709,7 +757,7 @@
    "created": "2026-12-01T16:31:31Z",
    "date": "December 1st 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48476_SOVEREIGN_TRUST_INSURANCE_PLC-_NOTICES_OF_ANNUAL_GENERAL_MEETING_(AGM)_-__ANNUAL_GENERAL_MEETING_(AGM)_DECEMBER_2026.pdf",
-   "local": "pdfs/48476_SOVEREIGN_TRUST_INSURANCE_PLC-_NOTICES_OF_ANNUAL_GENERAL_MEETING__AGM__-__ANNUAL_GENERAL_MEETING__AGM__DECEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "Airtel Africa Plc",
@@ -721,7 +769,7 @@
    "created": "2026-12-01T16:05:02Z",
    "date": "December 1st 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48474_AIRTEL_AFRICA_PLC-TOTAL_VOTING_RIGHTS_ANNOUNCEMENT_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
-   "local": "pdfs/48474_AIRTEL_AFRICA_PLC-TOTAL_VOTING_RIGHTS_ANNOUNCEMENT_CORPORATE_ACTIONS_DECEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "CUTIX PLC.",
@@ -733,7 +781,7 @@
    "created": "2026-11-30T17:26:40Z",
    "date": "November 30th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48472_CUTIX_PLC.-_QUARTER_2_-_FINANCIAL_STATEMENT_FOR_2027_FINANCIAL_STATEMENTS_NOVEMBER_2026.pdf",
-   "local": "pdfs/48472_CUTIX_PLC.-_QUARTER_2_-_FINANCIAL_STATEMENT_FOR_2027_FINANCIAL_STATEMENTS_NOVEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "SEPLAT ENERGY PLC",
@@ -5953,54 +6001,6 @@
    "created": "2026-10-06T17:11:37Z",
    "date": "October 6th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48047_MULTI-TREX_INTEGRATED_FOODS_PLC-_YEAR_END_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "JULIUS BERGER NIGERIA PLC",
-   "ticker": "JBERGER",
-   "isin": "NGJBERGER009",
-   "type": "Corporate Actions",
-   "title": "JULIUS BERGER NIGERIA PLC - CLOSED PERIOD",
-   "cat": "governance",
-   "created": "2026-10-06T16:15:02Z",
-   "date": "October 6th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48045_JULIUS_BERGER_NIGERIA_PLC-CLOSED_PERIOD_CORPORATE_ACTIONS_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "MULTI-TREX INTEGRATED FOODS PLC",
-   "ticker": "MULTITREX",
-   "isin": "NGMULTITREX0",
-   "type": "Financial Statements",
-   "title": "MULTI-TREX INTEGRATED FOODS PLC - QUARTER 3 - FINANCIAL STATEMENT FOR 2026",
-   "cat": "governance",
-   "created": "2026-10-06T15:36:22Z",
-   "date": "October 6th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48046_MULTI-TREX_INTEGRATED_FOODS_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "NEIMETH INTERNATIONAL PHARMACEUTICALS PLC",
-   "ticker": "NEIMETH",
-   "isin": "NGNEIMETH001",
-   "type": "DirectorsDealings",
-   "title": "NEIMETH INTERNATIONAL PHARMACEUTICALS PLC - DIRECTORS DEALINGS",
-   "cat": "insider",
-   "created": "2026-10-06T15:30:02Z",
-   "date": "October 6th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/118_DEALING_IN_SHARES_CLINOSCOPE_PURCHASES_SEPTEMBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "BUA FOODS PLC",
-   "ticker": "BUAFOODS",
-   "isin": "NGBUAFOODS04",
-   "type": "Board Meeting (BM)",
-   "title": "BUA FOODS PLC - NOTICES OF BOARD MEETING (BM) - NOTICE",
-   "cat": "board",
-   "created": "2026-10-06T13:50:02Z",
-   "date": "October 6th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48044_BUA_FOODS_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_OCTOBER_2026.pdf",
    "local": ""
   }
  ]
