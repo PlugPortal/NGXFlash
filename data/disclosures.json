@@ -1,8 +1,116 @@
 {
  "source": "https://ngxgroup.com/exchange/data/corporate-disclosures/",
- "fetched_at": "2026-12-14T22:23:01Z",
+ "fetched_at": "2026-12-16T01:03:45Z",
  "count": 500,
  "items": [
+  {
+   "company": "NEIMETH INTERNATIONAL PHARMACEUTICALS PLC",
+   "ticker": "NEIMETH",
+   "isin": "NGNEIMETH001",
+   "type": "DirectorsDealings",
+   "title": "NEIMETH INTERNATIONAL PHARMACEUTICALS PLC - DIRECTORS DEALINGS",
+   "cat": "insider",
+   "created": "2026-12-15T14:25:04Z",
+   "date": "December 15th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/118_DEALING_IN_SHARES_CLINOSCOPE_PURCHASE_DECEMBER_2026.pdf",
+   "local": "pdfs/118_DEALING_IN_SHARES_CLINOSCOPE_PURCHASE_DECEMBER_2026.pdf"
+  },
+  {
+   "company": "MCNICHOLS CONSOLIDATED PLC",
+   "ticker": "MCNICHOLS",
+   "isin": "NGMCNICHOLS7",
+   "type": "Corporate Actions",
+   "title": "MCNICHOLS CONSOLIDATED PLC - NOTIFICATION TO COMMENCE RIGHTS ISSUE AND PUBLIC OFFER",
+   "cat": "rights",
+   "created": "2026-12-15T13:00:02Z",
+   "date": "December 15th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48516_MCNICHOLS_CONSOLIDATED_PLC-NOTIFICATION_TO_COMMENCE_RIGHTS_ISSUE_AND_PUBLIC_OFFER__CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+   "local": "pdfs/48516_MCNICHOLS_CONSOLIDATED_PLC-NOTIFICATION_TO_COMMENCE_RIGHTS_ISSUE_AND_PUBLIC_OFFER__CORPORATE_ACTIONS_DECEMBER_2026.pdf"
+  },
+  {
+   "company": "GEREGU POWER PLC",
+   "ticker": "GEREGU",
+   "isin": "NGGEREGU0000",
+   "type": "Corporate Actions",
+   "title": "GEREGU POWER PLC - NOTICE OF DIRECTOR APPOINTMENT",
+   "cat": "governance",
+   "created": "2026-12-15T11:15:02Z",
+   "date": "December 15th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48515_GEREGU_POWER_PLC-NOTICE_OF_DIRECTOR_APPOINTMENT_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+   "local": "pdfs/48515_GEREGU_POWER_PLC-NOTICE_OF_DIRECTOR_APPOINTMENT_CORPORATE_ACTIONS_DECEMBER_2026.pdf"
+  },
+  {
+   "company": "TRANSNATIONAL CORPORATION PLC",
+   "ticker": "TRANSCORP",
+   "isin": "NGTRANSCORP7",
+   "type": "Corporate Actions",
+   "title": "TRANSNATIONAL CORPORATION PLC - TNC - NOTICE OF CLOSED PERIOD - Q4 2026",
+   "cat": "governance",
+   "created": "2026-12-15T11:00:03Z",
+   "date": "December 15th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48514_TRANSNATIONAL_CORPORATION_PLC-TNC_-_NOTICE_OF_CLOSED_PERIOD_-_Q4_2026_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+   "local": "pdfs/48514_TRANSNATIONAL_CORPORATION_PLC-TNC_-_NOTICE_OF_CLOSED_PERIOD_-_Q4_2026_CORPORATE_ACTIONS_DECEMBER_2026.pdf"
+  },
+  {
+   "company": "TRANSCORP POWER PLC",
+   "ticker": "TRANSPOWER",
+   "isin": "NGTRANSPOWE3",
+   "type": "Corporate Actions",
+   "title": "TRANSCORP POWER PLC - NOTICE OF CLOSED PERIOD, Q4 2026",
+   "cat": "governance",
+   "created": "2026-12-15T11:00:01Z",
+   "date": "December 15th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48513_TRANSCORP_POWER_PLC-TRANSCORP_POWER_PLC_-_NOTICE_OF_CLOSED_PERIOD,_Q4_2026_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+   "local": "pdfs/48513_TRANSCORP_POWER_PLC-TRANSCORP_POWER_PLC_-_NOTICE_OF_CLOSED_PERIOD__Q4_2026_CORPORATE_ACTIONS_DECEMBER_2026.pdf"
+  },
+  {
+   "company": "TRANSCORP HOTELS PLC",
+   "ticker": "TRANSCOHOT",
+   "isin": "NGTRANSHOTL1",
+   "type": "Corporate Actions",
+   "title": "TRANSCORP HOTELS PLC - NOTICE OF CLOSED PERIOD, Q4 2026",
+   "cat": "governance",
+   "created": "2026-12-15T10:55:02Z",
+   "date": "December 15th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48512_TRANSCORP_HOTELS_PLC-TRANSCORP_HOTELS_PLC_-_NOTICE_OF_CLOSED_PERIOD,_Q4_2026_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+   "local": "pdfs/48512_TRANSCORP_HOTELS_PLC-TRANSCORP_HOTELS_PLC_-_NOTICE_OF_CLOSED_PERIOD__Q4_2026_CORPORATE_ACTIONS_DECEMBER_2026.pdf"
+  },
+  {
+   "company": "Airtel Africa Plc",
+   "ticker": "AIRTELAFRI",
+   "isin": "GB00BKDRYJ47",
+   "type": "Corporate Actions",
+   "title": "AIRTEL AFRICA PLC - NOTIFICATION OF TRANSACTION IN OWN SHARES",
+   "cat": "buyback",
+   "created": "2026-12-15T08:15:04Z",
+   "date": "December 15th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48511_AIRTEL_AFRICA_PLC-NOTIFICATION_OF_TRANSACTION_IN_OWN_SHARES_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+   "local": "pdfs/48511_AIRTEL_AFRICA_PLC-NOTIFICATION_OF_TRANSACTION_IN_OWN_SHARES_CORPORATE_ACTIONS_DECEMBER_2026.pdf"
+  },
+  {
+   "company": "INDUSTRIAL & MEDICAL GASES NIGERIA PLC",
+   "ticker": "IMG",
+   "isin": "NGBOCGAS0008",
+   "type": "Corporate Actions",
+   "title": "INDUSTRIAL & MEDICAL GASES NIGERIA PLC - APPOINTMENT OF A SUBSTANTIVE MANAGING DIRECTOR",
+   "cat": "governance",
+   "created": "2026-12-15T08:05:17Z",
+   "date": "December 15th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/IMG_-_Appointment_of_a_Substantive_Managing_Director.pdf",
+   "local": "pdfs/IMG_-_Appointment_of_a_Substantive_Managing_Director.pdf"
+  },
+  {
+   "company": "TotalEnergies Marketing Nigeria Plc",
+   "ticker": "TOTAL",
+   "isin": "NGTOTAL00001",
+   "type": "EarningForcast",
+   "title": "TOTALENERGIES MARKETING NIGERIA PLC - EARNINGFORCAST",
+   "cat": "governance",
+   "created": "2026-12-15T06:50:08Z",
+   "date": "December 15th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/168_Forecast_Jan_-_Mar_2027_v2.pdf",
+   "local": "pdfs/168_Forecast_Jan_-_Mar_2027_v2.pdf"
+  },
   {
    "company": "MULTI-TREX INTEGRATED FOODS PLC",
    "ticker": "MULTITREX",
@@ -637,7 +745,7 @@
    "created": "2026-12-03T14:55:27Z",
    "date": "December 3rd 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/NREIT_-_Completion_of_Series_6_Offer.pdf",
-   "local": "pdfs/NREIT_-_Completion_of_Series_6_Offer.pdf"
+   "local": ""
   },
   {
    "company": "TRIPPLE GEE AND COMPANY PLC.",
@@ -649,7 +757,7 @@
    "created": "2026-12-03T14:21:30Z",
    "date": "December 3rd 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48482_TRIPPLE_GEE_AND_COMPANY_PLC.-_NOTICES_OF_ANNUAL_GENERAL_MEETING_(AGM)_-__ANNUAL_GENERAL_MEETING_(AGM)_DECEMBER_2026.pdf",
-   "local": "pdfs/48482_TRIPPLE_GEE_AND_COMPANY_PLC.-_NOTICES_OF_ANNUAL_GENERAL_MEETING__AGM__-__ANNUAL_GENERAL_MEETING__AGM__DECEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "SUNU ASSURANCES NIGERIA PLC",
@@ -661,7 +769,7 @@
    "created": "2026-12-03T08:56:27Z",
    "date": "December 3rd 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48480_SUNU_ASSURANCES_NIGERIA_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_DECEMBER_2026.pdf",
-   "local": "pdfs/48480_SUNU_ASSURANCES_NIGERIA_PLC-_NOTICES_OF_BOARD_MEETING__BM__-_NOTICE_BOARD_MEETING__BM__DECEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "VFD Group Plc",
@@ -673,7 +781,7 @@
    "created": "2026-12-02T13:55:02Z",
    "date": "December 2nd 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/247_INSIDER_DEALINGS_BUY_30-_ANCHORIA_SECURITIES_(1)_(1).pdf",
-   "local": "pdfs/247_INSIDER_DEALINGS_BUY_30-_ANCHORIA_SECURITIES__1___1_.pdf"
+   "local": ""
   },
   {
    "company": "MCNICHOLS CONSOLIDATED PLC",
@@ -685,7 +793,7 @@
    "created": "2026-12-02T13:35:06Z",
    "date": "December 2nd 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48478_MCNICHOLS_CONSOLIDATED_PLC-_NOTICES_OF_COMPLETION_BOARD_MEETING_(CBM)_-__COMPLETION_BOARD_MEETING_(CBM)_DECEMBER_2026.pdf",
-   "local": "pdfs/48478_MCNICHOLS_CONSOLIDATED_PLC-_NOTICES_OF_COMPLETION_BOARD_MEETING__CBM__-__COMPLETION_BOARD_MEETING__CBM__DECEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "OANDO PLC",
@@ -697,7 +805,7 @@
    "created": "2026-12-02T07:50:02Z",
    "date": "December 2nd 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48479_OANDO_PLC-OANDO_PRESS_RELEASE__CORPORATE_ACTIONS_DECEMBER_2026.pdf",
-   "local": "pdfs/48479_OANDO_PLC-OANDO_PRESS_RELEASE__CORPORATE_ACTIONS_DECEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "GUARANTY TRUST HOLDING COMPANY PLC",
@@ -709,7 +817,7 @@
    "created": "2026-12-02T07:41:32Z",
    "date": "December 2nd 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48475_GUARANTY_TRUST_HOLDING_COMPANY_PLC-TOTAL_VOTING_RIGHTS_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
-   "local": "pdfs/48475_GUARANTY_TRUST_HOLDING_COMPANY_PLC-TOTAL_VOTING_RIGHTS_CORPORATE_ACTIONS_DECEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "DANGOTE PETROLEUM REFINERY AND PETROCHEMICALS FZE",
@@ -721,7 +829,7 @@
    "created": "2026-12-01T22:00:07Z",
    "date": "December 1st 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/DPRP_-_Corporate_Actions_Announcement_Q3_2026.pdf",
-   "local": "pdfs/DPRP_-_Corporate_Actions_Announcement_Q3_2026.pdf"
+   "local": ""
   },
   {
    "company": "DANGOTE PETROLEUM REFINERY AND PETROCHEMICALS FZE",
@@ -733,7 +841,7 @@
    "created": "2026-12-01T21:55:59Z",
    "date": "December 1st 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/DPRP_-_Corprate_Announcement.pdf",
-   "local": "pdfs/DPRP_-_Corprate_Announcement.pdf"
+   "local": ""
   },
   {
    "company": "DANGOTE PETROLEUM REFINERY AND PETROCHEMICALS FZE",
@@ -5893,114 +6001,6 @@
    "created": "2026-10-08T15:40:10Z",
    "date": "October 8th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/NIDF_Q3_2026_Distribution_Announcement.pdf",
-   "local": ""
-  },
-  {
-   "company": "Nigeria Infrastructure Debt Fund",
-   "ticker": "NIDF",
-   "isin": "NGCHDNIDF005",
-   "type": "Corporate Actions",
-   "title": "NIGERIA INFRASTRUCTURE DEBT FUND-NIDF 9MONTHS 2026 RESULTS EARNING RELEASE",
-   "cat": "governance",
-   "created": "2026-10-08T15:05:03Z",
-   "date": "October 8th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48056_NIGERIA_INFRASTRUCTURE_DEBT_FUND-NIDF_9MONTHS_2026_RESULTS_EARNING_RELEASE_CORPORATE_ACTIONS_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "Nigeria Infrastructure Debt Fund",
-   "ticker": "NIDF",
-   "isin": "NGCHDNIDF005",
-   "type": "Financial Statements",
-   "title": "NIGERIA INFRASTRUCTURE DEBT FUND- QUARTER 3 - FINANCIAL STATEMENT FOR 2026",
-   "cat": "governance",
-   "created": "2026-10-08T14:32:53Z",
-   "date": "October 8th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48054_NIGERIA_INFRASTRUCTURE_DEBT_FUND-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "AFRICAN ALLIANCE INSURANCE PLC",
-   "ticker": "AFRINSURE",
-   "isin": "NGAFRINSURE4",
-   "type": "Financial Statements",
-   "title": "AFRICAN ALLIANCE INSURANCE PLC - Q4 UNAUDITED FINANCIAL STATEMENT FOR THE PERIOD ENDED 31 DEC 2025",
-   "cat": "governance",
-   "created": "2026-10-08T12:21:26Z",
-   "date": "October 8th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48053_AFRICAN_ALLIANCE_INSURANCE_PLC-_YEAR_END_-_FINANCIAL_STATEMENT_FOR_2025_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "GUINNESS NIGERIA PLC",
-   "ticker": "GUINNESS",
-   "isin": "NGGUINNESS07",
-   "type": "Board Meeting (BM)",
-   "title": "GUINNESS NIGERIA PLC - NOTICES OF BOARD MEETING (BM) - NOTICE",
-   "cat": "board",
-   "created": "2026-10-07T17:40:03Z",
-   "date": "October 7th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48051_GUINNESS_NIGERIA_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "FIDELITY BANK PLC",
-   "ticker": "FIDELITYBK",
-   "isin": "NGFIDELITYB5",
-   "type": "Annual General Meeting (AGM)",
-   "title": "FIDELITY BANK PLC - NOTICES OF ANNUAL GENERAL MEETING (AGM)",
-   "cat": "governance",
-   "created": "2026-10-07T15:20:04Z",
-   "date": "October 7th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48050_FIDELITY_BANK_PLC-_NOTICES_OF_ANNUAL_GENERAL_MEETING_(AGM)_-__ANNUAL_GENERAL_MEETING_(AGM)_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "OMATEK VENTURES PLC",
-   "ticker": "OMATEK",
-   "isin": "NGOMATEX0001",
-   "type": "Board Meeting (BM)",
-   "title": "OMATEK VENTURES PLC - NOTICES OF BOARD MEETING (BM) - NOTICE",
-   "cat": "board",
-   "created": "2026-10-07T11:05:02Z",
-   "date": "October 7th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48049_OMATEK_VENTURES_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "MEYER PLC",
-   "ticker": "MEYER",
-   "isin": "NGMEYER00006",
-   "type": "Board Meeting (BM)",
-   "title": "MEYER PLC - NOTICES OF BOARD MEETING (BM) - NOTICE",
-   "cat": "board",
-   "created": "2026-10-07T11:00:04Z",
-   "date": "October 7th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48048_MEYER_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "MTN Nigeria Communications Plc",
-   "ticker": "MTNN",
-   "isin": "NGMTNN000002",
-   "type": "DirectorsDealings",
-   "title": "MTN NIGERIA COMMUNICATIONS PLC - DIRECTORS DEALINGS",
-   "cat": "insider",
-   "created": "2026-10-07T09:50:02Z",
-   "date": "October 7th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/215_Notification_of_Share_Dealing_by_Insider-_Moses_Oyerinde.pdf",
-   "local": ""
-  },
-  {
-   "company": "MULTI-TREX INTEGRATED FOODS PLC",
-   "ticker": "MULTITREX",
-   "isin": "NGMULTITREX0",
-   "type": "Financial Statements",
-   "title": "MULTI-TREX INTEGRATED FOODS PLC - Q4 UNAUDITED FINANCIAL STATEMENT FOR THE 12 MONTHS ENDED 30 APRIL 2026",
-   "cat": "governance",
-   "created": "2026-10-06T17:11:37Z",
-   "date": "October 6th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48047_MULTI-TREX_INTEGRATED_FOODS_PLC-_YEAR_END_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
    "local": ""
   }
  ]
