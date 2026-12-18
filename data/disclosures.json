@@ -1,8 +1,20 @@
 {
  "source": "https://ngxgroup.com/exchange/data/corporate-disclosures/",
- "fetched_at": "2026-12-18T16:52:01Z",
+ "fetched_at": "2026-12-18T21:04:55Z",
  "count": 500,
  "items": [
+  {
+   "company": "MTN Nigeria Communications Plc",
+   "ticker": "MTNN",
+   "isin": "NGMTNN000002",
+   "type": "DirectorsDealings",
+   "title": "MTN NIGERIA COMMUNICATIONS PLC - DIRECTORS DEALINGS",
+   "cat": "insider",
+   "created": "2026-12-18T19:30:02Z",
+   "date": "December 18th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/215_Notification_of_Share_Dealing_by_Insider-_Ibe_Etea_-_18_December_2026.pdf",
+   "local": "pdfs/215_Notification_of_Share_Dealing_by_Insider-_Ibe_Etea_-_18_December_2026.pdf"
+  },
   {
    "company": "SUNU ASSURANCES NIGERIA PLC",
    "ticker": "SUNUASSUR",
@@ -721,7 +733,7 @@
    "created": "2026-12-04T11:30:02Z",
    "date": "December 4th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/261_Insider_Share_Dealing_-_Omojaro_Oluwasegun_Yinka.pdf",
-   "local": "pdfs/261_Insider_Share_Dealing_-_Omojaro_Oluwasegun_Yinka.pdf"
+   "local": ""
   },
   {
    "company": "DANGOTE PETROLEUM REFINERY AND PETROCHEMICALS FZE",
@@ -5989,18 +6001,6 @@
    "created": "2026-10-09T20:15:02Z",
    "date": "October 9th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48063_ZENITH_BANK_PLC-ZENITH_BANK_PLC_CORPORATE_ACTION_CORPORATE_ACTIONS_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "ZENITH BANK PLC",
-   "ticker": "ZENITHBANK",
-   "isin": "NGZENITHBNK9",
-   "type": "Financial Statements",
-   "title": "ZENITH BANK PLC - QUARTER 2 - FINANCIAL STATEMENT FOR 2026",
-   "cat": "governance",
-   "created": "2026-10-09T19:46:19Z",
-   "date": "October 9th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48062_ZENITH_BANK_PLC-_QUARTER_2_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
    "local": ""
   }
  ]
