@@ -1,8 +1,20 @@
 {
  "source": "https://ngxgroup.com/exchange/data/corporate-disclosures/",
- "fetched_at": "2026-12-18T11:11:41Z",
+ "fetched_at": "2026-12-18T16:52:01Z",
  "count": 500,
  "items": [
+  {
+   "company": "SUNU ASSURANCES NIGERIA PLC",
+   "ticker": "SUNUASSUR",
+   "isin": "NGSUNUASSUR6",
+   "type": "Corporate Actions",
+   "title": "SUNU ASSURANCES NIGERIA PLC - SUNU ASSURANCES-BOARD RESOLUTION",
+   "cat": "governance",
+   "created": "2026-12-18T15:30:04Z",
+   "date": "December 18th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48526_SUNU_ASSURANCES_NIGERIA_PLC-SUNU_ASSURANCES-BOARD_RESOLUTION_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+   "local": "pdfs/48526_SUNU_ASSURANCES_NIGERIA_PLC-SUNU_ASSURANCES-BOARD_RESOLUTION_CORPORATE_ACTIONS_DECEMBER_2026.pdf"
+  },
   {
    "company": "VITAFOAM NIGERIA PLC",
    "ticker": "VITAFOAM",
@@ -721,7 +733,7 @@
    "created": "2026-12-04T09:15:28Z",
    "date": "December 4th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/DPRP_BOARD_PROFILE_ANNOUNCEMENT.pdf",
-   "local": "pdfs/DPRP_BOARD_PROFILE_ANNOUNCEMENT.pdf"
+   "local": ""
   },
   {
    "company": "EUNISELL INTERLINKED PLC",
@@ -5989,18 +6001,6 @@
    "created": "2026-10-09T19:46:19Z",
    "date": "October 9th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48062_ZENITH_BANK_PLC-_QUARTER_2_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "AXA Mansard Insurance Plc",
-   "ticker": "MANSARD",
-   "isin": "NGGTASSURE05",
-   "type": "Corporate Actions",
-   "title": "AXA MANSARD INSURANCE PLC - AXA MANSARD - AGM RESOLUTIONS",
-   "cat": "governance",
-   "created": "2026-10-09T19:33:06Z",
-   "date": "October 9th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48061_AXA_MANSARD_INSURANCE_PLC-AXA_MANSARD_-_AGM_RESOLUTIONS_CORPORATE_ACTIONS_OCTOBER_2026.pdf",
    "local": ""
   }
  ]
