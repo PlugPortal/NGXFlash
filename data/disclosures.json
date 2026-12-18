@@ -1,8 +1,20 @@
 {
  "source": "https://ngxgroup.com/exchange/data/corporate-disclosures/",
- "fetched_at": "2026-12-17T17:21:26Z",
+ "fetched_at": "2026-12-18T11:11:41Z",
  "count": 500,
  "items": [
+  {
+   "company": "VITAFOAM NIGERIA PLC",
+   "ticker": "VITAFOAM",
+   "isin": "NGVITAFOAM00",
+   "type": "Corporate Actions",
+   "title": "VITAFOAM NIGERIA PLC - OUTCOME OF BOARD MEETING",
+   "cat": "board",
+   "created": "2026-12-18T10:25:04Z",
+   "date": "December 18th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48524_VITAFOAM_NIGERIA_PLC-OUTCOME_OF_BOARD_MEETING_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+   "local": "pdfs/48524_VITAFOAM_NIGERIA_PLC-OUTCOME_OF_BOARD_MEETING_CORPORATE_ACTIONS_DECEMBER_2026.pdf"
+  },
   {
    "company": "SOVEREIGN TRUST INSURANCE PLC",
    "ticker": "SOVRENINS",
@@ -721,7 +733,7 @@
    "created": "2026-12-04T09:05:03Z",
    "date": "December 4th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48486_EUNISELL_INTERLINKED_PLC-2026_AGM_RESOLUTION_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
-   "local": "pdfs/48486_EUNISELL_INTERLINKED_PLC-2026_AGM_RESOLUTION_CORPORATE_ACTIONS_DECEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "BETA GLASS PLC",
@@ -5989,18 +6001,6 @@
    "created": "2026-10-09T19:33:06Z",
    "date": "October 9th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48061_AXA_MANSARD_INSURANCE_PLC-AXA_MANSARD_-_AGM_RESOLUTIONS_CORPORATE_ACTIONS_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "ACCESS HOLDINGS PLC",
-   "ticker": "ACCESSCORP",
-   "isin": "NGACCESS0005",
-   "type": "Corporate Actions",
-   "title": "ACCESS HOLDINGS PLC - RETIREMENT OF MR. OLANREWAJU BAMISEBI AS EXECUTIVE DIRECTOR",
-   "cat": "governance",
-   "created": "2026-10-09T19:33:04Z",
-   "date": "October 9th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48060_ACCESS_HOLDINGS_PLC-RETIREMENT_OF_MR._OLANREWAJU_BAMISEBI_AS_EXECUTIVE_DIRECTOR_CORPORATE_ACTIONS_OCTOBER_2026.pdf",
    "local": ""
   }
  ]
