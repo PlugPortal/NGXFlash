@@ -1,8 +1,20 @@
 {
  "source": "https://ngxgroup.com/exchange/data/corporate-disclosures/",
- "fetched_at": "2026-12-19T04:58:41Z",
+ "fetched_at": "2026-12-21T12:53:10Z",
  "count": 500,
  "items": [
+  {
+   "company": "MTN Nigeria Communications Plc",
+   "ticker": "MTNN",
+   "isin": "NGMTNN000002",
+   "type": "Board Meeting (BM)",
+   "title": "MTN NIGERIA COMMUNICATIONS PLC - NOTICES OF BOARD MEETING (BM) - NOTICE",
+   "cat": "board",
+   "created": "2026-12-21T08:45:07Z",
+   "date": "December 21st 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48527_MTN_NIGERIA_COMMUNICATIONS_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_DECEMBER_2026.pdf",
+   "local": "pdfs/48527_MTN_NIGERIA_COMMUNICATIONS_PLC-_NOTICES_OF_BOARD_MEETING__BM__-_NOTICE_BOARD_MEETING__BM__DECEMBER_2026.pdf"
+  },
   {
    "company": "REGENCY ALLIANCE INSURANCE PLC",
    "ticker": "REGALINS",
@@ -721,7 +733,7 @@
    "created": "2026-12-04T15:40:10Z",
    "date": "December 4th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/158_PROFIT_FORECAST_FOR_THE_Q4_2026.pdf",
-   "local": "pdfs/158_PROFIT_FORECAST_FOR_THE_Q4_2026.pdf"
+   "local": ""
   },
   {
    "company": "SOVEREIGN TRUST INSURANCE PLC",
@@ -5989,18 +6001,6 @@
    "created": "2026-10-12T14:00:03Z",
    "date": "October 12th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48066_VITAFOAM_NIGERIA_PLC-BOARD_MEETING_CORPORATE_ACTIONS_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "BUA Cement Plc",
-   "ticker": "BUACEMENT",
-   "isin": "NGBUACEMENT3",
-   "type": "Board Meeting (BM)",
-   "title": "BUA CEMENT PLC - NOTICES OF BOARD MEETING (BM) - NOTICE",
-   "cat": "board",
-   "created": "2026-10-12T13:05:03Z",
-   "date": "October 12th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48065_BUA_CEMENT_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_OCTOBER_2026.pdf",
    "local": ""
   }
  ]
