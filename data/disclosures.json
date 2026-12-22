@@ -1,8 +1,32 @@
 {
  "source": "https://ngxgroup.com/exchange/data/corporate-disclosures/",
- "fetched_at": "2026-12-21T21:38:22Z",
+ "fetched_at": "2026-12-22T12:36:04Z",
  "count": 500,
  "items": [
+  {
+   "company": "PZ CUSSONS NIGERIA PLC",
+   "ticker": "PZ",
+   "isin": "NGPZ00000005",
+   "type": "Corporate Actions",
+   "title": "PZ CUSSONS NIGERIA PLC - PZCN- POST BOARD MEETING NOTIFICATION",
+   "cat": "board",
+   "created": "2026-12-22T10:20:02Z",
+   "date": "December 22nd 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48533_PZ_CUSSONS_NIGERIA_PLC-PZCN-_POST_BOARD_MEETING_NOTIFICATION_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+   "local": "pdfs/48533_PZ_CUSSONS_NIGERIA_PLC-PZCN-_POST_BOARD_MEETING_NOTIFICATION_CORPORATE_ACTIONS_DECEMBER_2026.pdf"
+  },
+  {
+   "company": "Airtel Africa Plc",
+   "ticker": "AIRTELAFRI",
+   "isin": "GB00BKDRYJ47",
+   "type": "Corporate Actions",
+   "title": "AIRTEL AFRICA PLC - NOTIFICATION OF TRANSACTION IN OWN SHARES",
+   "cat": "buyback",
+   "created": "2026-12-22T09:50:06Z",
+   "date": "December 22nd 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48532_AIRTEL_AFRICA_PLC-NOTIFICATION_OF_TRANSACTION_IN_OWN_SHARES_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+   "local": "pdfs/48532_AIRTEL_AFRICA_PLC-NOTIFICATION_OF_TRANSACTION_IN_OWN_SHARES_CORPORATE_ACTIONS_DECEMBER_2026.pdf"
+  },
   {
    "company": "NESTLE NIGERIA PLC.",
    "ticker": "NESTLE",
@@ -709,7 +733,7 @@
    "created": "2026-12-08T12:51:22Z",
    "date": "December 8th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48492_MORISON_INDUSTRIES_PLC.-RESOLUTIONS_PASSED_AT_71ST_AGM_OF_MORISON_PLC_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
-   "local": "pdfs/48492_MORISON_INDUSTRIES_PLC.-RESOLUTIONS_PASSED_AT_71ST_AGM_OF_MORISON_PLC_CORPORATE_ACTIONS_DECEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "SEPLAT ENERGY PLC",
@@ -721,7 +745,7 @@
    "created": "2026-12-08T10:36:42Z",
    "date": "December 8th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48491_SEPLAT_ENERGY_PLC-CURRENCY_EXCHANGE_RATE_FOR_SPECIAL_TRANSACTION_DIVIDEND_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
-   "local": "pdfs/48491_SEPLAT_ENERGY_PLC-CURRENCY_EXCHANGE_RATE_FOR_SPECIAL_TRANSACTION_DIVIDEND_CORPORATE_ACTIONS_DECEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "Airtel Africa Plc",
@@ -5977,30 +6001,6 @@
    "created": "2026-10-13T10:49:16Z",
    "date": "October 13th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/FTN_COCOA_2025_AUDITED_FINANCIAL_STATEMENTS.pdf",
-   "local": ""
-  },
-  {
-   "company": "E-TRANZACT INTERNATIONAL PLC",
-   "ticker": "ETRANZACT",
-   "isin": "NGETRANZ0005",
-   "type": "Corporate Actions",
-   "title": "E-TRANZACT INTERNATIONAL PLC - NOTIFICATION OF BOARD CHANGES",
-   "cat": "governance",
-   "created": "2026-10-13T10:25:03Z",
-   "date": "October 13th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48072_E-TRANZACT_INTERNATIONAL_PLC-NOTIFICATION_OF_BOARD_CHANGES_CORPORATE_ACTIONS_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "REGENCY ALLIANCE INSURANCE PLC",
-   "ticker": "REGALINS",
-   "isin": "NGREGALINS04",
-   "type": "Annual General Meeting (AGM)",
-   "title": "REGENCY ALLIANCE INSURANCE PLC - NOTICES OF ANNUAL GENERAL MEETING (AGM)",
-   "cat": "governance",
-   "created": "2026-10-13T10:25:02Z",
-   "date": "October 13th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48071_REGENCY_ALLIANCE_INSURANCE_PLC-_NOTICES_OF_ANNUAL_GENERAL_MEETING_(AGM)_-__ANNUAL_GENERAL_MEETING_(AGM)_OCTOBER_2026.pdf",
    "local": ""
   }
  ]
