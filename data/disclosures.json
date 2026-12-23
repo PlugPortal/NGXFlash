@@ -1,8 +1,44 @@
 {
  "source": "https://ngxgroup.com/exchange/data/corporate-disclosures/",
- "fetched_at": "2026-12-22T19:40:38Z",
+ "fetched_at": "2026-12-23T12:12:11Z",
  "count": 500,
  "items": [
+  {
+   "company": "DANGOTE PETROLEUM REFINERY AND PETROCHEMICALS FZE",
+   "ticker": "DANGREF",
+   "isin": "NGDANGREF000",
+   "type": "Corporate Actions",
+   "title": "DPRP Free Float Announcement",
+   "cat": "governance",
+   "created": "2026-12-23T09:12:13Z",
+   "date": "December 23rd 2026",
+   "url": "https://doclib.ngxgroup.com/Listings-site/corporate-disclosure-site/Documents/DPRP_Free_Float_Announcement_.pdf",
+   "local": "pdfs/DPRP_Free_Float_Announcement_.pdf"
+  },
+  {
+   "company": "DANGOTE CEMENT PLC",
+   "ticker": "DANGCEM",
+   "isin": "NGDANGCEM008",
+   "type": "DirectorsDealings",
+   "title": "DANGOTE CEMENT PLC - DIRECTORS DEALINGS",
+   "cat": "insider",
+   "created": "2026-12-23T08:45:02Z",
+   "date": "December 23rd 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/50_Notification_of_Insider_Dealing_-_DEVAKUMAR_VICTOR_GNANADOSS_EDWIN_-_NGX_approved.pdf",
+   "local": "pdfs/50_Notification_of_Insider_Dealing_-_DEVAKUMAR_VICTOR_GNANADOSS_EDWIN_-_NGX_approved.pdf"
+  },
+  {
+   "company": "HBM NIGERIA PLC",
+   "ticker": "HBMNG",
+   "isin": "NGWAPCO00002",
+   "type": "Corporate Actions",
+   "title": "HBM NIGERIA PLC - CLOSED PERIOD NOTIFICATION",
+   "cat": "governance",
+   "created": "2026-12-23T07:45:05Z",
+   "date": "December 23rd 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48540_HBM_NIGERIA_PLC-CLOSED_PERIOD_NOTIFICATION_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+   "local": "pdfs/48540_HBM_NIGERIA_PLC-CLOSED_PERIOD_NOTIFICATION_CORPORATE_ACTIONS_DECEMBER_2026.pdf"
+  },
   {
    "company": "AIICO INSURANCE PLC.",
    "ticker": "AIICO",
@@ -697,7 +733,7 @@
    "created": "2026-12-09T14:10:03Z",
    "date": "December 9th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/60_Earning_Forecasst_2027-First_Quarter.pdf",
-   "local": "pdfs/60_Earning_Forecasst_2027-First_Quarter.pdf"
+   "local": ""
   },
   {
    "company": "RED STAR EXPRESS PLC",
@@ -709,7 +745,7 @@
    "created": "2026-12-09T12:40:03Z",
    "date": "December 9th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/146_4th_QUARTER_PROJECTION_-2027_FY_(1).pdf",
-   "local": "pdfs/146_4th_QUARTER_PROJECTION_-2027_FY__1_.pdf"
+   "local": ""
   },
   {
    "company": "FCMB GROUP PLC",
@@ -721,7 +757,7 @@
    "created": "2026-12-09T09:30:02Z",
    "date": "December 9th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/66_FCMB_GROUP_PLC_1Q2027_EARNINGS_FORECAST.pdf",
-   "local": "pdfs/66_FCMB_GROUP_PLC_1Q2027_EARNINGS_FORECAST.pdf"
+   "local": ""
   },
   {
    "company": "Caverton Offshore Support Group Plc",
@@ -5965,42 +6001,6 @@
    "created": "2026-10-14T09:50:03Z",
    "date": "October 14th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48079_E-TRANZACT_INTERNATIONAL_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "ETERNA PLC.",
-   "ticker": "ETERNA",
-   "isin": "NGETERNAOIL1",
-   "type": "Board Meeting (BM)",
-   "title": "ETERNA PLC.- NOTICES OF BOARD MEETING (BM) - NOTICE",
-   "cat": "board",
-   "created": "2026-10-13T15:00:04Z",
-   "date": "October 13th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48077_ETERNA_PLC.-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "SCM CAPITAL ASSET MANAGEMENT LIMITED",
-   "ticker": "NESF",
-   "isin": "NGSCMCEF006",
-   "type": "Corporate Actions",
-   "title": "SCM CAPITAL ASSET MANAGEMENT LIMITED - CORPORATE ACTION ANNOUNCEMENT",
-   "cat": "governance",
-   "created": "2026-10-13T15:00:03Z",
-   "date": "October 13th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48075_SCM_CAPITAL_ASSET_MANAGEMENT_LIMITED-CORPORATE_ACTION_ANNOUNCEMENT_CORPORATE_ACTIONS_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "THOMAS WYATT NIGERIA PLC",
-   "ticker": "THOMASWY",
-   "isin": "NGTHOMASWY07",
-   "type": "Board Meeting (BM)",
-   "title": "THOMAS WYATT NIGERIA PLC - NOTICES OF BOARD MEETING (BM) - NOTICE",
-   "cat": "board",
-   "created": "2026-10-13T14:55:03Z",
-   "date": "October 13th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48076_THOMAS_WYATT_NIGERIA_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_OCTOBER_2026.pdf",
    "local": ""
   }
  ]
