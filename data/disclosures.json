@@ -1,8 +1,44 @@
 {
  "source": "https://ngxgroup.com/exchange/data/corporate-disclosures/",
- "fetched_at": "2026-12-23T12:12:11Z",
+ "fetched_at": "2026-12-23T19:12:55Z",
  "count": 500,
  "items": [
+  {
+   "company": "FBN HOLDINGS PLC",
+   "ticker": "FBNH",
+   "isin": "NGFBNH000009",
+   "type": "Corporate Actions",
+   "title": "FirstHoldCo - Notification on FIRSTBANK CEO Tenure Renewal",
+   "cat": "governance",
+   "created": "2026-12-23T14:07:07Z",
+   "date": "December 23rd 2026",
+   "url": "https://doclib.ngxgroup.com/Listings-site/corporate-disclosure-site/Documents/First_HoldCo_Plc_Renewal_of_term_of_FirstBank_CEO_.pdf",
+   "local": "pdfs/First_HoldCo_Plc_Renewal_of_term_of_FirstBank_CEO_.pdf"
+  },
+  {
+   "company": "TRANS-NATIONWIDE EXPRESS PLC.",
+   "ticker": "TRANSEXPR",
+   "isin": "NGTRANSEXPR4",
+   "type": "Corporate Actions",
+   "title": "TRANS-NATIONWIDE EXPRESS PLC.-ANNOUNCEMENT OF CLOSED PERIOD FOR 2026 AUDITED RESULTS",
+   "cat": "governance",
+   "created": "2026-12-23T13:10:03Z",
+   "date": "December 23rd 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48542_TRANS-NATIONWIDE_EXPRESS_PLC.-ANNOUNCEMENT_OF_CLOSED_PERIOD_FOR_2026_AUDITED_RESULTS_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+   "local": "pdfs/48542_TRANS-NATIONWIDE_EXPRESS_PLC.-ANNOUNCEMENT_OF_CLOSED_PERIOD_FOR_2026_AUDITED_RESULTS_CORPORATE_ACTIONS_DECEMBER_2026.pdf"
+  },
+  {
+   "company": "PZ CUSSONS NIGERIA PLC",
+   "ticker": "PZ",
+   "isin": "NGPZ00000005",
+   "type": "Corporate Actions",
+   "title": "PZ CUSSONS NIGERIA PLC - PZCN- Q2 FY27 MARKET ANNOUNCEMENT",
+   "cat": "governance",
+   "created": "2026-12-23T12:50:05Z",
+   "date": "December 23rd 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48541_PZ_CUSSONS_NIGERIA_PLC-PZCN-_Q2_FY27_MARKET_ANNOUNCEMENT_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+   "local": "pdfs/48541_PZ_CUSSONS_NIGERIA_PLC-PZCN-_Q2_FY27_MARKET_ANNOUNCEMENT_CORPORATE_ACTIONS_DECEMBER_2026.pdf"
+  },
   {
    "company": "DANGOTE PETROLEUM REFINERY AND PETROCHEMICALS FZE",
    "ticker": "DANGREF",
@@ -697,7 +733,7 @@
    "created": "2026-12-10T07:40:01Z",
    "date": "December 10th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/143_20261209_235001.pdf",
-   "local": "pdfs/143_20261209_235001.pdf"
+   "local": ""
   },
   {
    "company": "MCNICHOLS CONSOLIDATED PLC",
@@ -709,7 +745,7 @@
    "created": "2026-12-10T06:55:08Z",
    "date": "December 10th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48495_MCNICHOLS_CONSOLIDATED_PLC-COMPLETION_BOARD_MEETING_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
-   "local": "pdfs/48495_MCNICHOLS_CONSOLIDATED_PLC-COMPLETION_BOARD_MEETING_CORPORATE_ACTIONS_DECEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "TRANS-NATIONWIDE EXPRESS PLC.",
@@ -721,7 +757,7 @@
    "created": "2026-12-09T19:15:04Z",
    "date": "December 9th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/171_TRANEX_FIRST_QUARTER_FORECAST_.pdf",
-   "local": "pdfs/171_TRANEX_FIRST_QUARTER_FORECAST_.pdf"
+   "local": ""
   },
   {
    "company": "SUNU ASSURANCES NIGERIA PLC",
@@ -5965,42 +6001,6 @@
    "created": "2026-10-14T09:50:07Z",
    "date": "October 14th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48082_NEIMETH_INTERNATIONAL_PHARMACEUTICALS_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "E-TRANZACT INTERNATIONAL PLC",
-   "ticker": "ETRANZACT",
-   "isin": "NGETRANZ0005",
-   "type": "Annual General Meeting (AGM)",
-   "title": "E-TRANZACT INTERNATIONAL PLC - NOTICES OF ANNUAL GENERAL MEETING (AGM)",
-   "cat": "governance",
-   "created": "2026-10-14T09:50:05Z",
-   "date": "October 14th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48081_E-TRANZACT_INTERNATIONAL_PLC-_NOTICES_OF_ANNUAL_GENERAL_MEETING_(AGM)_-__ANNUAL_GENERAL_MEETING_(AGM)_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "NIGERIAN BREWERIES PLC",
-   "ticker": "NB PLC",
-   "isin": "NGNB00000005",
-   "type": "Board Meeting (BM)",
-   "title": "NIGERIAN BREWERIES PLC - NOTICES OF BOARD MEETING (BM) - NOTICE",
-   "cat": "board",
-   "created": "2026-10-14T09:50:04Z",
-   "date": "October 14th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48080_NIGERIAN_BREWERIES_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "E-TRANZACT INTERNATIONAL PLC",
-   "ticker": "ETRANZACT",
-   "isin": "NGETRANZ0005",
-   "type": "Board Meeting (BM)",
-   "title": "E-TRANZACT INTERNATIONAL PLC - NOTICES OF BOARD MEETING (BM) - NOTICE",
-   "cat": "board",
-   "created": "2026-10-14T09:50:03Z",
-   "date": "October 14th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48079_E-TRANZACT_INTERNATIONAL_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_OCTOBER_2026.pdf",
    "local": ""
   }
  ]
