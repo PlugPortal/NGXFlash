@@ -1,8 +1,44 @@
 {
  "source": "https://ngxgroup.com/exchange/data/corporate-disclosures/",
- "fetched_at": "2026-12-23T19:12:55Z",
+ "fetched_at": "2026-12-24T12:20:06Z",
  "count": 500,
  "items": [
+  {
+   "company": "UNITED CAPITAL PLC",
+   "ticker": "UCAP",
+   "isin": "NGUCAP000004",
+   "type": "DirectorsDealings",
+   "title": "UNITED CAPITAL PLC - DIRECTORS DEALINGS",
+   "cat": "insider",
+   "created": "2026-12-24T11:05:02Z",
+   "date": "December 24th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/176_NOTICE_OF_INSIDER_DEALING-PURCHASE-AKINWUNMI_AYODELE_24-12-26.pdf",
+   "local": "pdfs/176_NOTICE_OF_INSIDER_DEALING-PURCHASE-AKINWUNMI_AYODELE_24-12-26.pdf"
+  },
+  {
+   "company": "VERITAS KAPITAL ASSURANCE PLC",
+   "ticker": "VERITASKAP",
+   "isin": "NGUNITYKAP04",
+   "type": "Corporate Actions",
+   "title": "VERITAS KAPITAL ASSURANCE PLC - VKAP APPOINTMENT OF DIRECTORS",
+   "cat": "governance",
+   "created": "2026-12-24T10:35:03Z",
+   "date": "December 24th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48547_VERITAS_KAPITAL_ASSURANCE_PLC-VKAP_APPOINTMENT_OF_DIRECTORS_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+   "local": "pdfs/48547_VERITAS_KAPITAL_ASSURANCE_PLC-VKAP_APPOINTMENT_OF_DIRECTORS_CORPORATE_ACTIONS_DECEMBER_2026.pdf"
+  },
+  {
+   "company": "SEPLAT ENERGY PLC",
+   "ticker": "SEPLAT",
+   "isin": "NGSEPLAT0008",
+   "type": "Board Meeting (BM)",
+   "title": "SEPLAT ENERGY PLC - NOTICES OF BOARD MEETING (BM) - NOTICE",
+   "cat": "board",
+   "created": "2026-12-24T09:25:05Z",
+   "date": "December 24th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48545_SEPLAT_ENERGY_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_DECEMBER_2026.pdf",
+   "local": "pdfs/48545_SEPLAT_ENERGY_PLC-_NOTICES_OF_BOARD_MEETING__BM__-_NOTICE_BOARD_MEETING__BM__DECEMBER_2026.pdf"
+  },
   {
    "company": "FBN HOLDINGS PLC",
    "ticker": "FBNH",
@@ -697,7 +733,7 @@
    "created": "2026-12-10T13:45:03Z",
    "date": "December 10th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/215_Notification_of_Share_Dealing_by_Insiders_-_Obayomi_Adebayo.pdf",
-   "local": "pdfs/215_Notification_of_Share_Dealing_by_Insiders_-_Obayomi_Adebayo.pdf"
+   "local": ""
   },
   {
    "company": "GUARANTY TRUST HOLDING COMPANY PLC",
@@ -709,7 +745,7 @@
    "created": "2026-12-10T12:35:04Z",
    "date": "December 10th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48497_GUARANTY_TRUST_HOLDING_COMPANY_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_DECEMBER_2026.pdf",
-   "local": "pdfs/48497_GUARANTY_TRUST_HOLDING_COMPANY_PLC-_NOTICES_OF_BOARD_MEETING__BM__-_NOTICE_BOARD_MEETING__BM__DECEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "TANTALIZERS PLC",
@@ -721,7 +757,7 @@
    "created": "2026-12-10T11:25:42Z",
    "date": "December 10th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/Tantalizers_-_N5B_NICP_Press_Release.pdf",
-   "local": "pdfs/Tantalizers_-_N5B_NICP_Press_Release.pdf"
+   "local": ""
   },
   {
    "company": "PRESTIGE ASSURANCE PLC",
@@ -5965,42 +6001,6 @@
    "created": "2026-10-15T13:55:01Z",
    "date": "October 15th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48085_DANGOTE_CEMENT_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "MUTUAL BENEFITS ASSURANCE PLC.",
-   "ticker": "MBENEFIT",
-   "isin": "NGMBENEFT000",
-   "type": "Board Meeting (BM)",
-   "title": "MUTUAL BENEFITS ASSURANCE PLC.- NOTICES OF BOARD MEETING (BM) - NOTICE",
-   "cat": "board",
-   "created": "2026-10-15T13:10:02Z",
-   "date": "October 15th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48084_MUTUAL_BENEFITS_ASSURANCE_PLC.-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "ABBEY BANK PLC",
-   "ticker": "ABBEYBANK",
-   "isin": "NGABBEY00001",
-   "type": "Board Meeting (BM)",
-   "title": "ABBEY BANK PLC - NOTICES OF BOARD MEETING (BM) - NOTICE",
-   "cat": "board",
-   "created": "2026-10-14T14:15:02Z",
-   "date": "October 14th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48083_ABBEY_BANK_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "NEIMETH INTERNATIONAL PHARMACEUTICALS PLC",
-   "ticker": "NEIMETH",
-   "isin": "NGNEIMETH001",
-   "type": "Board Meeting (BM)",
-   "title": "NEIMETH INTERNATIONAL PHARMACEUTICALS PLC - NOTICES OF BOARD MEETING (BM) - NOTICE",
-   "cat": "board",
-   "created": "2026-10-14T09:50:07Z",
-   "date": "October 14th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48082_NEIMETH_INTERNATIONAL_PHARMACEUTICALS_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_OCTOBER_2026.pdf",
    "local": ""
   }
  ]
