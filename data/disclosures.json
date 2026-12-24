@@ -1,8 +1,44 @@
 {
  "source": "https://ngxgroup.com/exchange/data/corporate-disclosures/",
- "fetched_at": "2026-12-24T12:20:06Z",
+ "fetched_at": "2026-12-24T19:03:30Z",
  "count": 500,
  "items": [
+  {
+   "company": "AVA CAPITAL PLC",
+   "ticker": "AVACAP",
+   "isin": "NGAVACAP0009",
+   "type": "Corporate Actions",
+   "title": "AVA CAPITAL PLC - NOTIFICATION OF CLOSED PERIOD",
+   "cat": "governance",
+   "created": "2026-12-24T13:55:02Z",
+   "date": "December 24th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48548_AVA_CAPITAL_PLC-NOTIFICATION_OF_CLOSED_PERIOD_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+   "local": "pdfs/48548_AVA_CAPITAL_PLC-NOTIFICATION_OF_CLOSED_PERIOD_CORPORATE_ACTIONS_DECEMBER_2026.pdf"
+  },
+  {
+   "company": "SOVEREIGN TRUST INSURANCE PLC",
+   "ticker": "SOVRENINS",
+   "isin": "NGSOVRENINS5",
+   "type": "DirectorsDealings",
+   "title": "SOVEREIGN TRUST INSURANCE PLC - DIRECTORS DEALINGS",
+   "cat": "insider",
+   "created": "2026-12-24T13:45:03Z",
+   "date": "December 24th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/158_RANDWAVES_LIMITED.pdf",
+   "local": "pdfs/158_RANDWAVES_LIMITED.pdf"
+  },
+  {
+   "company": "SOVEREIGN TRUST INSURANCE PLC",
+   "ticker": "SOVRENINS",
+   "isin": "NGSOVRENINS5",
+   "type": "DirectorsDealings",
+   "title": "SOVEREIGN TRUST INSURANCE PLC - DIRECTORS DEALINGS",
+   "cat": "insider",
+   "created": "2026-12-24T13:35:02Z",
+   "date": "December 24th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/158_TRIPPLE_TEE_ENDOWMENT_LIMITED.pdf",
+   "local": "pdfs/158_TRIPPLE_TEE_ENDOWMENT_LIMITED.pdf"
+  },
   {
    "company": "UNITED CAPITAL PLC",
    "ticker": "UCAP",
@@ -697,7 +733,7 @@
    "created": "2026-12-10T15:20:02Z",
    "date": "December 10th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/133_Forecast_Q1_2027.pdf",
-   "local": "pdfs/133_Forecast_Q1_2027.pdf"
+   "local": ""
   },
   {
    "company": "UNIVERSITY PRESS PLC.",
@@ -709,7 +745,7 @@
    "created": "2026-12-10T14:55:03Z",
    "date": "December 10th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/188_PROFIT_FORECAST_FOR_MARCH_2027.pdf",
-   "local": "pdfs/188_PROFIT_FORECAST_FOR_MARCH_2027.pdf"
+   "local": ""
   },
   {
    "company": "MTN Nigeria Communications Plc",
@@ -721,7 +757,7 @@
    "created": "2026-12-10T14:00:02Z",
    "date": "December 10th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/215_Notification_of_Share_Dealing_by_Insiders_-_Njideka_Jack_.pdf",
-   "local": "pdfs/215_Notification_of_Share_Dealing_by_Insiders_-_Njideka_Jack_.pdf"
+   "local": ""
   },
   {
    "company": "MTN Nigeria Communications Plc",
@@ -5965,42 +6001,6 @@
    "created": "2026-10-16T15:16:19Z",
    "date": "October 16th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48090_SFS_REAL_ESTATE_INVESTMENT_TRUST-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "TRANSCORP HOTELS PLC",
-   "ticker": "TRANSCOHOT",
-   "isin": "NGTRANSHOTL1",
-   "type": "Corporate Actions",
-   "title": "TRANSCORP HOTELS PLC - NOTIFICATION OF OUTCOME OF BOARD MEETING",
-   "cat": "board",
-   "created": "2026-10-16T15:16:17Z",
-   "date": "October 16th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48089_TRANSCORP_HOTELS_PLC-TRANSCORP_HOTELS_PLC_-_NOTIFICATION_OF_OUTCOME_OF_BOARD_MEETING__CORPORATE_ACTIONS_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "ABC TRANSPORT PLC",
-   "ticker": "ABCTRANS",
-   "isin": "NGABCTRANS01",
-   "type": "Corporate Actions",
-   "title": "ABC TRANSPORT PLC - NOTICE OF EMERGENCY BOARD MEETING",
-   "cat": "board",
-   "created": "2026-10-16T13:35:04Z",
-   "date": "October 16th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48086_ABC_TRANSPORT_PLC-NOTICE_OF_EMERGENCY_BOARD_MEETING_CORPORATE_ACTIONS_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "DANGOTE CEMENT PLC",
-   "ticker": "DANGCEM",
-   "isin": "NGDANGCEM008",
-   "type": "Board Meeting (BM)",
-   "title": "DANGOTE CEMENT PLC - NOTICES OF BOARD MEETING (BM) - NOTICE",
-   "cat": "board",
-   "created": "2026-10-15T13:55:01Z",
-   "date": "October 15th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48085_DANGOTE_CEMENT_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_OCTOBER_2026.pdf",
    "local": ""
   }
  ]
