@@ -1,8 +1,20 @@
 {
  "source": "https://ngxgroup.com/exchange/data/corporate-disclosures/",
- "fetched_at": "2026-12-25T12:05:27Z",
+ "fetched_at": "2026-12-25T23:13:52Z",
  "count": 500,
  "items": [
+  {
+   "company": "VITAFOAM NIGERIA PLC",
+   "ticker": "VITAFOAM",
+   "isin": "NGVITAFOAM00",
+   "type": "Financial Statements",
+   "title": "VITAFOAM NIGERIA PLC - QUARTER 5 - FINANCIAL STATEMENT FOR 2026",
+   "cat": "governance",
+   "created": "2026-12-25T21:41:40Z",
+   "date": "December 25th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48550_VITAFOAM_NIGERIA_PLC-_QUARTER_5_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_DECEMBER_2026.pdf",
+   "local": "pdfs/48550_VITAFOAM_NIGERIA_PLC-_QUARTER_5_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_DECEMBER_2026.pdf"
+  },
   {
    "company": "BRICLINKS AFRICA PLC",
    "ticker": "BAPLC",
@@ -721,7 +733,7 @@
    "created": "2026-12-10T16:15:02Z",
    "date": "December 10th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/47_Custodian_Investment_Plc_-_Earnings_forecast_(Q1,_2027)_(NGX).pdf",
-   "local": "pdfs/47_Custodian_Investment_Plc_-_Earnings_forecast__Q1__2027___NGX_.pdf"
+   "local": ""
   },
   {
    "company": "ELLAH LAKES PLC.",
@@ -5989,18 +6001,6 @@
    "created": "2026-10-16T19:06:14Z",
    "date": "October 16th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48095_TRANSCORP_HOTELS_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "NIGERIAN EXCHANGE GROUP PLC",
-   "ticker": "NGXGROUP",
-   "isin": "NGNGXGROUP09",
-   "type": "DirectorsDealings",
-   "title": "NIGERIAN EXCHANGE GROUP PLC - DIRECTORS DEALINGS",
-   "cat": "insider",
-   "created": "2026-10-16T18:25:02Z",
-   "date": "October 16th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/236_Mr._Sehinde_Adenagbe_-_Share_Dealing_Notification.pdf",
    "local": ""
   }
  ]
