@@ -1,8 +1,20 @@
 {
  "source": "https://ngxgroup.com/exchange/data/corporate-disclosures/",
- "fetched_at": "2026-12-24T19:03:30Z",
+ "fetched_at": "2026-12-25T12:05:27Z",
  "count": 500,
  "items": [
+  {
+   "company": "BRICLINKS AFRICA PLC",
+   "ticker": "BAPLC",
+   "isin": "NGBAPLC00002",
+   "type": "Corporate Actions",
+   "title": "BRICLINKS AFRICA PLC - NOTICE OF CHANGE OF REGISTRAR NGX",
+   "cat": "governance",
+   "created": "2026-12-25T07:55:05Z",
+   "date": "December 25th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48549_BRICLINKS_AFRICA_PLC-NOTICE_OF_CHANGE_OF_REGISTRAR_NGX_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+   "local": "pdfs/48549_BRICLINKS_AFRICA_PLC-NOTICE_OF_CHANGE_OF_REGISTRAR_NGX_CORPORATE_ACTIONS_DECEMBER_2026.pdf"
+  },
   {
    "company": "AVA CAPITAL PLC",
    "ticker": "AVACAP",
@@ -721,7 +733,7 @@
    "created": "2026-12-10T15:50:02Z",
    "date": "December 10th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48498_ELLAH_LAKES_PLC.-PRESS_RELEASE_-_BIG_PARTNERSHIP_STATEMENT__CORPORATE_ACTIONS_DECEMBER_2026.pdf",
-   "local": "pdfs/48498_ELLAH_LAKES_PLC.-PRESS_RELEASE_-_BIG_PARTNERSHIP_STATEMENT__CORPORATE_ACTIONS_DECEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "THE OKOMU OIL PALM COMPANY PLC",
@@ -5989,18 +6001,6 @@
    "created": "2026-10-16T18:25:02Z",
    "date": "October 16th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/236_Mr._Sehinde_Adenagbe_-_Share_Dealing_Notification.pdf",
-   "local": ""
-  },
-  {
-   "company": "SFS REAL ESTATE INVESTMENT TRUST",
-   "ticker": "SFSREIT",
-   "isin": "NGSKYESHELT8",
-   "type": "Financial Statements",
-   "title": "SFS REAL ESTATE INVESTMENT TRUST- QUARTER 3 - FINANCIAL STATEMENT FOR 2026",
-   "cat": "governance",
-   "created": "2026-10-16T15:16:19Z",
-   "date": "October 16th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48090_SFS_REAL_ESTATE_INVESTMENT_TRUST-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
    "local": ""
   }
  ]
