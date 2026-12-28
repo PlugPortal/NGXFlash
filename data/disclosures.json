@@ -1,8 +1,20 @@
 {
  "source": "https://ngxgroup.com/exchange/data/corporate-disclosures/",
- "fetched_at": "2026-12-25T23:13:52Z",
+ "fetched_at": "2026-12-28T14:06:37Z",
  "count": 500,
  "items": [
+  {
+   "company": "MTN NIGERIA COMMUNICATIONS PLC",
+   "ticker": "MTNN",
+   "isin": "NGMTNN000002",
+   "type": "Corporate Actions",
+   "title": "MTN Nigeria receives NCC approval for 2100 and 3500MHz spectrum transfer",
+   "cat": "governance",
+   "created": "2026-12-28T07:33:56Z",
+   "date": "December 28th 2026",
+   "url": "https://doclib.ngxgroup.com/Listings-site/corporate-disclosure-site/Documents/Final_Approval_for_the_Transfer_of_Spectrum_.pdf",
+   "local": "pdfs/Final_Approval_for_the_Transfer_of_Spectrum_.pdf"
+  },
   {
    "company": "VITAFOAM NIGERIA PLC",
    "ticker": "VITAFOAM",
@@ -721,7 +733,7 @@
    "created": "2026-12-10T16:25:01Z",
    "date": "December 10th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/242_Earnings_Forecast_Q1_2027.pdf",
-   "local": "pdfs/242_Earnings_Forecast_Q1_2027.pdf"
+   "local": ""
   },
   {
    "company": "CUSTODIAN INVESTMENT PLC",
@@ -5989,18 +6001,6 @@
    "created": "2026-10-19T09:45:03Z",
    "date": "October 19th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48096_TRANSCORP_HOTELS_PLC-TRANSCORP_HOTELS_PLC_-_PRESS_RELEASE_ON_Q3_2026_FINANCIALS__CORPORATE_ACTIONS_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "TRANSCORP HOTELS PLC",
-   "ticker": "TRANSCOHOT",
-   "isin": "NGTRANSHOTL1",
-   "type": "Financial Statements",
-   "title": "TRANSCORP HOTELS PLC - QUARTER 3 - FINANCIAL STATEMENT FOR 2026",
-   "cat": "governance",
-   "created": "2026-10-16T19:06:14Z",
-   "date": "October 16th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48095_TRANSCORP_HOTELS_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
    "local": ""
   }
  ]
