@@ -1,8 +1,32 @@
 {
  "source": "https://ngxgroup.com/exchange/data/corporate-disclosures/",
- "fetched_at": "2026-12-29T13:27:41Z",
+ "fetched_at": "2026-12-29T20:58:38Z",
  "count": 500,
  "items": [
+  {
+   "company": "DAAR COMMUNICATIONS PLC",
+   "ticker": "DAARCOMM",
+   "isin": "NGDAARCOMM01",
+   "type": "Corporate Actions",
+   "title": "DAAR COMMUNICATIONS PLC - CLOSED PERIOD DISCLOSURE",
+   "cat": "governance",
+   "created": "2026-12-29T14:25:01Z",
+   "date": "December 29th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48559_DAAR_COMMUNICATIONS_PLC-CLOSED_PERIOD_DISCLOSURE_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+   "local": "pdfs/48559_DAAR_COMMUNICATIONS_PLC-CLOSED_PERIOD_DISCLOSURE_CORPORATE_ACTIONS_DECEMBER_2026.pdf"
+  },
+  {
+   "company": "GEREGU POWER PLC",
+   "ticker": "GEREGU",
+   "isin": "NGGEREGU0000",
+   "type": "Corporate Actions",
+   "title": "GEREGU POWER PLC - CLOSED PERIOD DISCLOSURE",
+   "cat": "governance",
+   "created": "2026-12-29T13:55:03Z",
+   "date": "December 29th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48558_GEREGU_POWER_PLC-CLOSED_PERIOD_DISCLOSURE_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+   "local": "pdfs/48558_GEREGU_POWER_PLC-CLOSED_PERIOD_DISCLOSURE_CORPORATE_ACTIONS_DECEMBER_2026.pdf"
+  },
   {
    "company": "BUA CEMENT PLC",
    "ticker": "BUACEMENT",
@@ -709,7 +733,7 @@
    "created": "2026-12-11T16:15:04Z",
    "date": "December 11th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48500_STERLING_FINANCIAL_HOLDINGS_COMPANY_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_DECEMBER_2026.pdf",
-   "local": "pdfs/48500_STERLING_FINANCIAL_HOLDINGS_COMPANY_PLC-_NOTICES_OF_BOARD_MEETING__BM__-_NOTICE_BOARD_MEETING__BM__DECEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "ABBEY BANK PLC",
@@ -721,7 +745,7 @@
    "created": "2026-12-11T16:15:03Z",
    "date": "December 11th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48499_ABBEY_BANK_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_DECEMBER_2026.pdf",
-   "local": "pdfs/48499_ABBEY_BANK_PLC-_NOTICES_OF_BOARD_MEETING__BM__-_NOTICE_BOARD_MEETING__BM__DECEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "INTERNATIONAL ENERGY INSURANCE PLC",
@@ -5977,30 +6001,6 @@
    "created": "2026-10-20T10:30:32Z",
    "date": "October 20th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/NEWGOLD_-_QUARTERLY_UNAUDITED_FINANCIAL_STAEMENTS_FOR_30September2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "LASACO ASSURANCE PLC.",
-   "ticker": "LASACO",
-   "isin": "NGLASACO0002",
-   "type": "Financial Statements",
-   "title": "LASACO ASSURANCE PLC.- QUARTER 3 - FINANCIAL STATEMENT FOR 2026",
-   "cat": "governance",
-   "created": "2026-10-19T14:56:23Z",
-   "date": "October 19th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48101_LASACO_ASSURANCE_PLC.-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "FTN COCOA PROCESSORS PLC",
-   "ticker": "FTNCOCOA",
-   "isin": "NGFTNCOCOA02",
-   "type": "Corporate Actions",
-   "title": "FTN COCOA PROCESSORS PLC - AGM RESOLUTION",
-   "cat": "governance",
-   "created": "2026-10-19T14:56:21Z",
-   "date": "October 19th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48100_FTN_COCOA_PROCESSORS_PLC-AGM_RESOLUTION_CORPORATE_ACTIONS_OCTOBER_2026.pdf",
    "local": ""
   }
  ]
