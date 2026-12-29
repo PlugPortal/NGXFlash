@@ -1,8 +1,80 @@
 {
  "source": "https://ngxgroup.com/exchange/data/corporate-disclosures/",
- "fetched_at": "2026-12-28T14:06:37Z",
+ "fetched_at": "2026-12-29T13:27:41Z",
  "count": 500,
  "items": [
+  {
+   "company": "BUA CEMENT PLC",
+   "ticker": "BUACEMENT",
+   "isin": "NGBUACEMENT3",
+   "type": "Corporate Actions",
+   "title": "BUA CEMENT PLC - NOTICE OF CLOSED PERIOD",
+   "cat": "governance",
+   "created": "2026-12-29T13:06:29Z",
+   "date": "December 29th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/BUA_CEMENT_-_NOTICE_OF_CLOSED_PERIOD_DEC_2026.pdf",
+   "local": "pdfs/BUA_CEMENT_-_NOTICE_OF_CLOSED_PERIOD_DEC_2026.pdf"
+  },
+  {
+   "company": "PRESTIGE ASSURANCE PLC",
+   "ticker": "PRESTIGE",
+   "isin": "NGPRESTIGE00",
+   "type": "Corporate Actions",
+   "title": "PRESTIGE ASSURANCE PLC - NOTICE OF BOARD MEETING AND CLOSED PERIOD",
+   "cat": "board",
+   "created": "2026-12-29T11:40:05Z",
+   "date": "December 29th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48557_PRESTIGE_ASSURANCE_PLC-NOTICE_OF_BOARD_MEETING_AND_CLOSED_PERIOD_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+   "local": "pdfs/48557_PRESTIGE_ASSURANCE_PLC-NOTICE_OF_BOARD_MEETING_AND_CLOSED_PERIOD_CORPORATE_ACTIONS_DECEMBER_2026.pdf"
+  },
+  {
+   "company": "NASCON Allied Industries Plc",
+   "ticker": "NASCON",
+   "isin": "NGNASCON0005",
+   "type": "Corporate Actions",
+   "title": "NASCON ALLIED INDUSTRIES PLC - NOTICE OF CLOSED PERIOD",
+   "cat": "governance",
+   "created": "2026-12-29T09:45:04Z",
+   "date": "December 29th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48556_NASCON_ALLIED_INDUSTRIES_PLC-NOTICE_OF_CLOSED_PERIOD_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+   "local": "pdfs/48556_NASCON_ALLIED_INDUSTRIES_PLC-NOTICE_OF_CLOSED_PERIOD_CORPORATE_ACTIONS_DECEMBER_2026.pdf"
+  },
+  {
+   "company": "AFRICA PRUDENTIAL PLC",
+   "ticker": "AFRIPRUD",
+   "isin": "NGAFRIPRUD04",
+   "type": "Corporate Actions",
+   "title": "AFRICA PRUDENTIAL PLC - NOTICE OF CLOSED PERIOD",
+   "cat": "governance",
+   "created": "2026-12-29T09:45:03Z",
+   "date": "December 29th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48555_AFRICA_PRUDENTIAL_PLC-NOTICE_OF_CLOSED_PERIOD_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+   "local": "pdfs/48555_AFRICA_PRUDENTIAL_PLC-NOTICE_OF_CLOSED_PERIOD_CORPORATE_ACTIONS_DECEMBER_2026.pdf"
+  },
+  {
+   "company": "ZENITH BANK PLC",
+   "ticker": "ZENITHBANK",
+   "isin": "NGZENITHBNK9",
+   "type": "DirectorsDealings",
+   "title": "ZENITH BANK PLC - DIRECTORS DEALINGS",
+   "cat": "insider",
+   "created": "2026-12-29T08:15:02Z",
+   "date": "December 29th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/198_ZBPLC_Notification_of_Share_Dealing_Quantum_ZS.pdf",
+   "local": "pdfs/198_ZBPLC_Notification_of_Share_Dealing_Quantum_ZS.pdf"
+  },
+  {
+   "company": "VITAFOAM NIGERIA PLC",
+   "ticker": "VITAFOAM",
+   "isin": "NGVITAFOAM00",
+   "type": "Corporate Actions",
+   "title": "VITAFOAM NIGERIA PLC - CORPORATE ACTIONS",
+   "cat": "governance",
+   "created": "2026-12-29T07:55:08Z",
+   "date": "December 29th 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48551_VITAFOAM_NIGERIA_PLC-CORPORATE_ACTIONS_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+   "local": "pdfs/48551_VITAFOAM_NIGERIA_PLC-CORPORATE_ACTIONS_CORPORATE_ACTIONS_DECEMBER_2026.pdf"
+  },
   {
    "company": "MTN NIGERIA COMMUNICATIONS PLC",
    "ticker": "MTNN",
@@ -661,7 +733,7 @@
    "created": "2026-12-11T15:30:04Z",
    "date": "December 11th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/88_NGX-Q1_2027_Forecast.pdf",
-   "local": "pdfs/88_NGX-Q1_2027_Forecast.pdf"
+   "local": ""
   },
   {
    "company": "GUINEA INSURANCE PLC.",
@@ -673,7 +745,7 @@
    "created": "2026-12-11T12:55:04Z",
    "date": "December 11th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/80_EARNING_FORECAST-MARCH_31,_2027.pdf",
-   "local": "pdfs/80_EARNING_FORECAST-MARCH_31__2027.pdf"
+   "local": ""
   },
   {
    "company": "ETERNA PLC.",
@@ -685,7 +757,7 @@
    "created": "2026-12-10T20:40:04Z",
    "date": "December 10th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/61_Eterna_PLC_Q1_2027_Earnings_Forecast.pdf",
-   "local": "pdfs/61_Eterna_PLC_Q1_2027_Earnings_Forecast.pdf"
+   "local": ""
   },
   {
    "company": "CONSOLIDATED HALLMARK HOLDINGS PLC",
@@ -697,7 +769,7 @@
    "created": "2026-12-10T18:40:05Z",
    "date": "December 10th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/249_CHH_Q1_2027_Earning_Forecast.pdf",
-   "local": "pdfs/249_CHH_Q1_2027_Earning_Forecast.pdf"
+   "local": ""
   },
   {
    "company": "LEARN AFRICA PLC",
@@ -709,7 +781,7 @@
    "created": "2026-12-10T16:30:33Z",
    "date": "December 10th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/98_Learn_Africa_Plc_-_Q4_Earning_Forecast.pdf",
-   "local": "pdfs/98_Learn_Africa_Plc_-_Q4_Earning_Forecast.pdf"
+   "local": ""
   },
   {
    "company": "JAIZ BANK PLC",
@@ -721,7 +793,7 @@
    "created": "2026-12-10T16:30:01Z",
    "date": "December 10th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/209_NOTIFICATION_OF_SHARE_DEALING_BY_INSIDERS.pdf",
-   "local": "pdfs/209_NOTIFICATION_OF_SHARE_DEALING_BY_INSIDERS.pdf"
+   "local": ""
   },
   {
    "company": "GEREGU POWER PLC",
@@ -5929,78 +6001,6 @@
    "created": "2026-10-19T14:56:21Z",
    "date": "October 19th 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48100_FTN_COCOA_PROCESSORS_PLC-AGM_RESOLUTION_CORPORATE_ACTIONS_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "VERITAS KAPITAL ASSURANCE PLC",
-   "ticker": "VERITASKAP",
-   "isin": "NGUNITYKAP04",
-   "type": "Corporate Actions",
-   "title": "VERITAS KAPITAL ASSURANCE PLC - RESOLUTIONS AT THE 49TH ANNUAL GENERAL MEETING - VKAP",
-   "cat": "governance",
-   "created": "2026-10-19T14:30:03Z",
-   "date": "October 19th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48098_VERITAS_KAPITAL_ASSURANCE_PLC-RESOLUTIONS_AT_THE_49TH_ANNUAL_GENERAL_MEETING_-_VKAP_CORPORATE_ACTIONS_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "SFS REAL ESTATE INVESTMENT TRUST",
-   "ticker": "SFSREIT",
-   "isin": "NGSKYESHELT8",
-   "type": "Corporate Actions",
-   "title": "SFS REAL ESTATE INVESTMENT TRUST-SFS REIT KEY PERFORMANCE METRICS",
-   "cat": "governance",
-   "created": "2026-10-19T10:50:01Z",
-   "date": "October 19th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48091_SFS_REAL_ESTATE_INVESTMENT_TRUST-SFS_REIT_KEY_PERFORMANCE_METRICS_CORPORATE_ACTIONS_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "CORONATION INSURANCE PLC",
-   "ticker": "WAPIC",
-   "isin": "NGWAPIC00004",
-   "type": "Board Meeting (BM)",
-   "title": "CORONATION INSURANCE PLC - NOTICES OF BOARD MEETING (BM) - NOTICE",
-   "cat": "board",
-   "created": "2026-10-19T10:45:07Z",
-   "date": "October 19th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48094_CORONATION_INSURANCE_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "FORTIS GLOBAL INSURANCE PLC",
-   "ticker": "FTGINSURE",
-   "isin": "NGSTDINSURE7",
-   "type": "Board Meeting (BM)",
-   "title": "FORTIS GLOBAL INSURANCE PLC - NOTICES OF BOARD MEETING (BM) - NOTICE",
-   "cat": "board",
-   "created": "2026-10-19T10:45:05Z",
-   "date": "October 19th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48093_FORTIS_GLOBAL_INSURANCE_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "Caverton Offshore Support Group Plc",
-   "ticker": "CAVERTON",
-   "isin": "NGCAVERTON07",
-   "type": "Board Meeting (BM)",
-   "title": "CAVERTON OFFSHORE SUPPORT GROUP PLC - NOTICES OF BOARD MEETING (BM) - NOTICE",
-   "cat": "board",
-   "created": "2026-10-19T10:45:04Z",
-   "date": "October 19th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48087_CAVERTON_OFFSHORE_SUPPORT_GROUP_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "TRANSCORP HOTELS PLC",
-   "ticker": "TRANSCOHOT",
-   "isin": "NGTRANSHOTL1",
-   "type": "Corporate Actions",
-   "title": "TRANSCORP HOTELS PLC - PRESS RELEASE ON Q3 2026 FINANCIALS",
-   "cat": "governance",
-   "created": "2026-10-19T09:45:03Z",
-   "date": "October 19th 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48096_TRANSCORP_HOTELS_PLC-TRANSCORP_HOTELS_PLC_-_PRESS_RELEASE_ON_Q3_2026_FINANCIALS__CORPORATE_ACTIONS_OCTOBER_2026.pdf",
    "local": ""
   }
  ]
