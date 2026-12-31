@@ -1,8 +1,92 @@
 {
  "source": "https://ngxgroup.com/exchange/data/corporate-disclosures/",
- "fetched_at": "2026-12-31T12:59:57Z",
+ "fetched_at": "2026-12-31T20:29:48Z",
  "count": 500,
  "items": [
+  {
+   "company": "ABBEY BANK PLC",
+   "ticker": "ABBEYBANK",
+   "isin": "NGABBEY00001",
+   "type": "DirectorsDealings",
+   "title": "ABBEY BANK PLC - DIRECTORS DEALINGS",
+   "cat": "insider",
+   "created": "2026-12-31T18:20:05Z",
+   "date": "December 31st 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/3_Notification_of_insider_share_dealing_Jotani_30_11_266.pdf",
+   "local": "pdfs/3_Notification_of_insider_share_dealing_Jotani_30_11_266.pdf"
+  },
+  {
+   "company": "ABBEY BANK PLC",
+   "ticker": "ABBEYBANK",
+   "isin": "NGABBEY00001",
+   "type": "DirectorsDealings",
+   "title": "ABBEY BANK PLC - DIRECTORS DEALINGS",
+   "cat": "insider",
+   "created": "2026-12-31T18:15:10Z",
+   "date": "December 31st 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/3_Notification_of_insider_share_dealing_Archetype_30_11_266.pdf",
+   "local": "pdfs/3_Notification_of_insider_share_dealing_Archetype_30_11_266.pdf"
+  },
+  {
+   "company": "AXA Mansard Insurance Plc",
+   "ticker": "MANSARD",
+   "isin": "NGGTASSURE05",
+   "type": "Corporate Actions",
+   "title": "AXA MANSARD INSURANCE PLC - AXA MANSARD CLOSED PERIOD DECEMBER 2025",
+   "cat": "governance",
+   "created": "2026-12-31T18:00:05Z",
+   "date": "December 31st 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48599_AXA_MANSARD_INSURANCE_PLC-AXA_MANSARD_CLOSED_PERIOD_DECEMBER_2025_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+   "local": "pdfs/48599_AXA_MANSARD_INSURANCE_PLC-AXA_MANSARD_CLOSED_PERIOD_DECEMBER_2025_CORPORATE_ACTIONS_DECEMBER_2026.pdf"
+  },
+  {
+   "company": "IKEJA HOTEL PLC",
+   "ticker": "IKEJAHOTEL",
+   "isin": "NGIKEJAHOTL7",
+   "type": "Corporate Actions",
+   "title": "IKEJA HOTEL PLC - NOTICE OF CLOSE PERIOD",
+   "cat": "governance",
+   "created": "2026-12-31T17:55:03Z",
+   "date": "December 31st 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48598_IKEJA_HOTEL_PLC-IKEJA_HOTEL_PLC_-_NOTICE_OF_CLOSE_PERIOD_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+   "local": "pdfs/48598_IKEJA_HOTEL_PLC-IKEJA_HOTEL_PLC_-_NOTICE_OF_CLOSE_PERIOD_CORPORATE_ACTIONS_DECEMBER_2026.pdf"
+  },
+  {
+   "company": "ARADEL HOLDINGS PLC",
+   "ticker": "ARADEL",
+   "isin": "NGARADEL0004",
+   "type": "Board Meeting (BM)",
+   "title": "ARADEL HOLDINGS PLC - NOTICES OF BOARD MEETING (BM) - NOTICE",
+   "cat": "board",
+   "created": "2026-12-31T13:40:03Z",
+   "date": "December 31st 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48597_ARADEL_HOLDINGS_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_DECEMBER_2026.pdf",
+   "local": "pdfs/48597_ARADEL_HOLDINGS_PLC-_NOTICES_OF_BOARD_MEETING__BM__-_NOTICE_BOARD_MEETING__BM__DECEMBER_2026.pdf"
+  },
+  {
+   "company": "LIVINGTRUST MORTGAGE BANK PLC",
+   "ticker": "LIVINGTRUST",
+   "isin": "NGOMOMORBNK6",
+   "type": "Board Meeting (BM)",
+   "title": "LIVINGTRUST MORTGAGE BANK PLC - NOTICES OF BOARD MEETING (BM) - NOTICE",
+   "cat": "board",
+   "created": "2026-12-31T13:35:04Z",
+   "date": "December 31st 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48596_LIVINGTRUST_MORTGAGE_BANK_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_DECEMBER_2026.pdf",
+   "local": "pdfs/48596_LIVINGTRUST_MORTGAGE_BANK_PLC-_NOTICES_OF_BOARD_MEETING__BM__-_NOTICE_BOARD_MEETING__BM__DECEMBER_2026.pdf"
+  },
+  {
+   "company": "BUA FOODS PLC",
+   "ticker": "BUAFOODS",
+   "isin": "NGBUAFOODS04",
+   "type": "Board Meeting (BM)",
+   "title": "BUA FOODS PLC - NOTICES OF BOARD MEETING (BM) - NOTICE",
+   "cat": "board",
+   "created": "2026-12-31T13:35:03Z",
+   "date": "December 31st 2026",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48594_BUA_FOODS_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_DECEMBER_2026.pdf",
+   "local": "pdfs/48594_BUA_FOODS_PLC-_NOTICES_OF_BOARD_MEETING__BM__-_NOTICE_BOARD_MEETING__BM__DECEMBER_2026.pdf"
+  },
   {
    "company": "LIVESTOCK FEEDS PLC.",
    "ticker": "LIVESTOCK",
@@ -649,7 +733,7 @@
    "created": "2026-12-23T12:50:05Z",
    "date": "December 23rd 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48541_PZ_CUSSONS_NIGERIA_PLC-PZCN-_Q2_FY27_MARKET_ANNOUNCEMENT_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
-   "local": "pdfs/48541_PZ_CUSSONS_NIGERIA_PLC-PZCN-_Q2_FY27_MARKET_ANNOUNCEMENT_CORPORATE_ACTIONS_DECEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "DANGOTE PETROLEUM REFINERY AND PETROCHEMICALS FZE",
@@ -661,7 +745,7 @@
    "created": "2026-12-23T09:12:13Z",
    "date": "December 23rd 2026",
    "url": "https://doclib.ngxgroup.com/Listings-site/corporate-disclosure-site/Documents/DPRP_Free_Float_Announcement_.pdf",
-   "local": "pdfs/DPRP_Free_Float_Announcement_.pdf"
+   "local": ""
   },
   {
    "company": "DANGOTE CEMENT PLC",
@@ -673,7 +757,7 @@
    "created": "2026-12-23T08:45:02Z",
    "date": "December 23rd 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/50_Notification_of_Insider_Dealing_-_DEVAKUMAR_VICTOR_GNANADOSS_EDWIN_-_NGX_approved.pdf",
-   "local": "pdfs/50_Notification_of_Insider_Dealing_-_DEVAKUMAR_VICTOR_GNANADOSS_EDWIN_-_NGX_approved.pdf"
+   "local": ""
   },
   {
    "company": "HBM NIGERIA PLC",
@@ -685,7 +769,7 @@
    "created": "2026-12-23T07:45:05Z",
    "date": "December 23rd 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48540_HBM_NIGERIA_PLC-CLOSED_PERIOD_NOTIFICATION_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
-   "local": "pdfs/48540_HBM_NIGERIA_PLC-CLOSED_PERIOD_NOTIFICATION_CORPORATE_ACTIONS_DECEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "AIICO INSURANCE PLC.",
@@ -697,7 +781,7 @@
    "created": "2026-12-22T16:10:01Z",
    "date": "December 22nd 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48537_AIICO_INSURANCE_PLC.-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_DECEMBER_2026.pdf",
-   "local": "pdfs/48537_AIICO_INSURANCE_PLC.-_NOTICES_OF_BOARD_MEETING__BM__-_NOTICE_BOARD_MEETING__BM__DECEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "DANGOTE PETROLEUM REFINERY AND PETROCHEMICALS FZE",
@@ -709,7 +793,7 @@
    "created": "2026-12-22T15:35:02Z",
    "date": "December 22nd 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48536_DANGOTE_PETROLEUM_REFINERY_AND_PETROCHEMICALS_FZE-NOTIFICATION_OF_CLOSED_PERIOD_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
-   "local": "pdfs/48536_DANGOTE_PETROLEUM_REFINERY_AND_PETROCHEMICALS_FZE-NOTIFICATION_OF_CLOSED_PERIOD_CORPORATE_ACTIONS_DECEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "PZ CUSSONS NIGERIA PLC",
@@ -721,7 +805,7 @@
    "created": "2026-12-22T15:16:32Z",
    "date": "December 22nd 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48535_PZ_CUSSONS_NIGERIA_PLC-_QUARTER_2_-_FINANCIAL_STATEMENT_FOR_2027_FINANCIAL_STATEMENTS_DECEMBER_2026.pdf",
-   "local": "pdfs/48535_PZ_CUSSONS_NIGERIA_PLC-_QUARTER_2_-_FINANCIAL_STATEMENT_FOR_2027_FINANCIAL_STATEMENTS_DECEMBER_2026.pdf"
+   "local": ""
   },
   {
    "company": "MUTUAL BENEFITS ASSURANCE PLC.",
@@ -5917,90 +6001,6 @@
    "created": "2026-10-23T17:21:28Z",
    "date": "October 23rd 2026",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48150_FCMB_GROUP_PLC-FCMB_GROUP_PLC_-_OUTCOME_OF_BOARD_MEETING_CORPORATE_ACTIONS_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "FORTIS GLOBAL INSURANCE PLC",
-   "ticker": "FTGINSURE",
-   "isin": "NGSTDINSURE7",
-   "type": "Corporate Actions",
-   "title": "FORTIS GLOBAL INSURANCE PLC - BOARD MEETING RESOLUTION",
-   "cat": "board",
-   "created": "2026-10-23T17:10:12Z",
-   "date": "October 23rd 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/FORTIS_GLOBAL_-_BOARD_MEETING_RESOLUTION.pdf",
-   "local": ""
-  },
-  {
-   "company": "CORONATION INSURANCE PLC",
-   "ticker": "WAPIC",
-   "isin": "NGWAPIC00004",
-   "type": "Corporate Actions",
-   "title": "CORONATION INSURANCE PLC - CAUTIONARY NOTICE AND UPDATE ON PROPOSED SCHEME OF ARRANGEMENT",
-   "cat": "governance",
-   "created": "2026-10-23T17:04:24Z",
-   "date": "October 23rd 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/CORONATON_INSURANCE_PLC_SCHEME_OF_ARRANGEMENT_UPDATE_AND_CAUTIONARY_NOTICE.pdf",
-   "local": ""
-  },
-  {
-   "company": "ABBEY BANK PLC",
-   "ticker": "ABBEYBANK",
-   "isin": "NGABBEY00001",
-   "type": "Corporate Actions",
-   "title": "ABBEY BANK PLC - RESOLUTION APPROVING Q3 UFS",
-   "cat": "governance",
-   "created": "2026-10-23T16:45:02Z",
-   "date": "October 23rd 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48148_ABBEY_BANK_PLC-RESOLUTION_APPROVING_Q3_UFS_CORPORATE_ACTIONS_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "TotalEnergies Marketing Nigeria Plc",
-   "ticker": "TOTAL",
-   "isin": "NGTOTAL00001",
-   "type": "Financial Statements",
-   "title": "TOTALENERGIES MARKETING NIGERIA PLC - QUARTER 3 - FINANCIAL STATEMENT FOR 2026",
-   "cat": "governance",
-   "created": "2026-10-23T16:36:21Z",
-   "date": "October 23rd 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48149_TOTALENERGIES_MARKETING_NIGERIA_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "UNILEVER NIGERIA PLC.",
-   "ticker": "UNILEVER",
-   "isin": "NGUNILEVER07",
-   "type": "Corporate Actions",
-   "title": "UNILEVER NIGERIA PLC - NOTIFICATION OF RETIREMENT OF DIRECTOR",
-   "cat": "governance",
-   "created": "2026-10-23T16:00:02Z",
-   "date": "October 23rd 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48143_UNILEVER_NIGERIA_PLC.-UNILEVER_NIGERIA_PLC_-_NOTIFICATION_OF_RETIREMENT_OF_DIRECTOR_CORPORATE_ACTIONS_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "Airtel Africa Plc",
-   "ticker": "AIRTELAFRI",
-   "isin": "GB00BKDRYJ47",
-   "type": "Corporate Actions",
-   "title": "AIRTEL AFRICA PLC - NOTICE OF RESULTS FOR HALF YEAR ENDED 30 SEPTEMBER, 2026",
-   "cat": "governance",
-   "created": "2026-10-23T15:55:03Z",
-   "date": "October 23rd 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48146_AIRTEL_AFRICA_PLC-NOTICE_OF_RESULTS_FOR_HALF_YEAR_ENDED_30_SEPTEMBER,_2026_CORPORATE_ACTIONS_OCTOBER_2026.pdf",
-   "local": ""
-  },
-  {
-   "company": "AFRICA PRUDENTIAL PLC",
-   "ticker": "AFRIPRUD",
-   "isin": "NGAFRIPRUD04",
-   "type": "Financial Statements",
-   "title": "AFRICA PRUDENTIAL PLC - QUARTER 3 - FINANCIAL STATEMENT FOR 2026",
-   "cat": "governance",
-   "created": "2026-10-23T15:06:23Z",
-   "date": "October 23rd 2026",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48144_AFRICA_PRUDENTIAL_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
    "local": ""
   }
  ]
